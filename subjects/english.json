@@ -9,174 +9,250 @@
       "example": "How are you? 😊 — I am happy.",
       "question_bank": [
         {
-          "type": "fill",
-          "question": "Lengkapi jawaban berdasarkan materi: Which word means lapar?",
-          "answer": "hungry",
-          "explanation": "Jawaban yang tepat: hungry. Pelajari kembali bagian Unit 1 • Feelings."
-        },
-        {
-          "type": "fill",
-          "question": "Tulis istilah atau jawaban yang paling tepat: Which word means mengantuk?",
-          "answer": "sleepy",
-          "explanation": "Jawaban yang tepat: sleepy. Pelajari kembali bagian Unit 1 • Feelings."
+          "type": "mc",
+          "question": "Look at the face. How does the boy feel?",
+          "options": [
+            "happy",
+            "sad",
+            "angry"
+          ],
+          "answer": "happy",
+          "visual": "😀",
+          "visual_caption": "A big smile",
+          "explanation": "A smiling face shows happy."
         },
         {
           "type": "mc",
-          "question": "Perhatikan materi pada bab ini. Which word means mengantuk?",
-          "answer": "sleepy",
+          "question": "Look at the face. How does the girl feel?",
           "options": [
             "sleepy",
-            "hungry",
-            "scared"
+            "scared",
+            "hungry"
           ],
-          "explanation": "Ingat kembali materi Unit 1 • Feelings. Jawaban yang tepat adalah: sleepy."
+          "answer": "sleepy",
+          "visual": "🥱",
+          "visual_caption": "Yawning and sleepy",
+          "explanation": "A yawn can show that someone is sleepy."
         },
         {
           "type": "mc",
-          "question": "Manakah jawaban yang benar untuk soal berikut? Which word means mengantuk?",
-          "answer": "sleepy",
+          "question": "Look at the face. How does he feel?",
+          "options": [
+            "angry",
+            "cold",
+            "happy"
+          ],
+          "answer": "angry",
+          "visual": "😠",
+          "visual_caption": "An angry face",
+          "explanation": "The face shows anger."
+        },
+        {
+          "type": "mc",
+          "question": "Look at the picture. How does she feel?",
+          "options": [
+            "sick",
+            "happy",
+            "hot"
+          ],
+          "answer": "sick",
+          "visual": "🤒",
+          "visual_caption": "She has a fever",
+          "explanation": "Sick means tidak sehat."
+        },
+        {
+          "type": "mc",
+          "question": "Look at the picture. How does the boy feel?",
+          "options": [
+            "cold",
+            "hot",
+            "scared"
+          ],
+          "answer": "cold",
+          "visual": "🥶",
+          "visual_caption": "He feels very cold",
+          "explanation": "Cold means dingin."
+        },
+        {
+          "type": "mc",
+          "question": "Look at the picture. How does the child feel?",
+          "options": [
+            "hungry",
+            "sleepy",
+            "angry"
+          ],
+          "answer": "hungry",
+          "visual": "🍽️😋",
+          "visual_caption": "Ready to eat",
+          "explanation": "Hungry means lapar."
+        },
+        {
+          "type": "mc",
+          "question": "Look at the face. How does the child feel?",
+          "options": [
+            "scared",
+            "happy",
+            "sick"
+          ],
+          "answer": "scared",
+          "visual": "😨",
+          "visual_caption": "A frightened face",
+          "explanation": "Scared means takut."
+        },
+        {
+          "type": "mc",
+          "question": "Look at the picture. How does the girl feel?",
+          "options": [
+            "hot",
+            "cold",
+            "sad"
+          ],
+          "answer": "hot",
+          "visual": "🥵",
+          "visual_caption": "She feels hot",
+          "explanation": "Hot means panas."
+        },
+        {
+          "type": "mc",
+          "question": "Read: Ben lost his toy. He is not smiling. How does Ben feel?",
+          "options": [
+            "sad",
+            "happy",
+            "hungry"
+          ],
+          "answer": "sad",
+          "visual": "🧒 🧸❌",
+          "visual_caption": "Ben cannot find his toy",
+          "explanation": "The story says Ben lost his toy and is not smiling."
+        },
+        {
+          "type": "mc",
+          "question": "Read: Ana is yawning. She wants to go to bed. How does Ana feel?",
           "options": [
             "sleepy",
-            "hungry",
-            "scared"
-          ],
-          "explanation": "Ingat kembali materi Unit 1 • Feelings. Jawaban yang tepat adalah: sleepy."
-        },
-        {
-          "type": "fill",
-          "question": "Jawablah tanpa melihat catatan: Which word means mengantuk?",
-          "answer": "sleepy",
-          "explanation": "Jawaban yang tepat: sleepy. Pelajari kembali bagian Unit 1 • Feelings."
-        },
-        {
-          "type": "mc",
-          "question": "Bacalah dengan teliti, lalu jawab: How are you? 😊",
-          "answer": "I am happy.",
-          "options": [
-            "I am happy.",
-            "I am sad.",
-            "I am angry."
-          ],
-          "explanation": "Ingat kembali materi Unit 1 • Feelings. Jawaban yang tepat adalah: I am happy.."
-        },
-        {
-          "type": "fill",
-          "question": "Isilah dengan jawaban yang tepat: Which word means mengantuk?",
-          "answer": "sleepy",
-          "explanation": "Jawaban yang tepat: sleepy. Pelajari kembali bagian Unit 1 • Feelings."
-        },
-        {
-          "type": "mc",
-          "question": "Untuk menguji pemahamanmu, Which word means lapar?",
-          "answer": "hungry",
-          "options": [
-            "cold",
-            "hungry",
+            "angry",
             "hot"
           ],
-          "explanation": "Ingat kembali materi Unit 1 • Feelings. Jawaban yang tepat adalah: hungry."
-        },
-        {
-          "type": "mc",
-          "question": "Bacalah dengan teliti, lalu jawab: Which word means lapar?",
-          "answer": "hungry",
-          "options": [
-            "cold",
-            "hungry",
-            "hot"
-          ],
-          "explanation": "Ingat kembali materi Unit 1 • Feelings. Jawaban yang tepat adalah: hungry."
-        },
-        {
-          "type": "fill",
-          "question": "Tuliskan jawaban singkat untuk pertanyaan berikut: Which word means mengantuk?",
           "answer": "sleepy",
-          "explanation": "Jawaban yang tepat: sleepy. Pelajari kembali bagian Unit 1 • Feelings."
+          "visual": "👧 🥱 🛏️",
+          "visual_caption": "Ana is ready to sleep",
+          "explanation": "Yawning and wanting bed show sleepy."
         },
         {
           "type": "fill",
-          "question": "Isilah dengan jawaban yang tepat: How are you? 😊",
-          "answer": "I am happy.",
-          "explanation": "Jawaban yang tepat: I am happy.. Pelajari kembali bagian Unit 1 • Feelings."
-        },
-        {
-          "type": "fill",
-          "question": "Tuliskan jawaban singkat untuk pertanyaan berikut: Which word means lapar?",
-          "answer": "hungry",
-          "explanation": "Jawaban yang tepat: hungry. Pelajari kembali bagian Unit 1 • Feelings."
-        },
-        {
-          "type": "fill",
-          "question": "Jawablah tanpa melihat catatan: How are you? 😊",
-          "answer": "I am happy.",
-          "explanation": "Jawaban yang tepat: I am happy.. Pelajari kembali bagian Unit 1 • Feelings."
-        },
-        {
-          "type": "fill",
-          "question": "Lengkapi jawaban berdasarkan materi: How are you? 😊",
-          "answer": "I am happy.",
-          "explanation": "Jawaban yang tepat: I am happy.. Pelajari kembali bagian Unit 1 • Feelings."
-        },
-        {
-          "type": "fill",
-          "question": "Tulis istilah atau jawaban yang paling tepat: Which word means lapar?",
-          "answer": "hungry",
-          "explanation": "Jawaban yang tepat: hungry. Pelajari kembali bagian Unit 1 • Feelings."
-        },
-        {
-          "type": "mc",
-          "question": "Perhatikan materi pada bab ini. How are you? 😊",
-          "answer": "I am happy.",
-          "options": [
-            "I am happy.",
-            "I am sad.",
-            "I am angry."
+          "question": "Write the feeling: 😊",
+          "answer": "happy",
+          "accepted_answers": [
+            "happy",
+            "glad"
           ],
-          "explanation": "Ingat kembali materi Unit 1 • Feelings. Jawaban yang tepat adalah: I am happy.."
+          "visual": "😊",
+          "visual_caption": "A smiling face",
+          "explanation": "The correct answer is happy."
         },
         {
-          "type": "mc",
-          "question": "Untuk menguji pemahamanmu, Which word means mengantuk?",
+          "type": "fill",
+          "question": "Write the feeling: 😢",
+          "answer": "sad",
+          "accepted_answers": [
+            "sad",
+            "unhappy"
+          ],
+          "visual": "😢",
+          "visual_caption": "A crying face",
+          "explanation": "The correct answer is sad."
+        },
+        {
+          "type": "fill",
+          "question": "Write the feeling: 😴",
           "answer": "sleepy",
-          "options": [
+          "accepted_answers": [
             "sleepy",
-            "hungry",
-            "scared"
+            "tired"
           ],
-          "explanation": "Ingat kembali materi Unit 1 • Feelings. Jawaban yang tepat adalah: sleepy."
+          "visual": "😴",
+          "visual_caption": "A sleepy face",
+          "explanation": "The correct answer is sleepy."
         },
         {
-          "type": "mc",
-          "question": "Manakah jawaban yang benar untuk soal berikut? How are you? 😊",
-          "answer": "I am happy.",
-          "options": [
-            "I am happy.",
-            "I am sad.",
-            "I am angry."
+          "type": "fill",
+          "question": "Write the feeling: 😠",
+          "answer": "angry",
+          "accepted_answers": [
+            "angry",
+            "mad"
           ],
-          "explanation": "Ingat kembali materi Unit 1 • Feelings. Jawaban yang tepat adalah: I am happy.."
+          "visual": "😠",
+          "visual_caption": "An angry face",
+          "explanation": "The correct answer is angry."
         },
         {
-          "type": "mc",
-          "question": "Pilih jawaban yang paling tepat: Which word means lapar?",
-          "answer": "hungry",
-          "options": [
-            "cold",
-            "hungry",
+          "type": "fill",
+          "question": "Write the feeling: 🤒",
+          "answer": "sick",
+          "accepted_answers": [
+            "sick",
+            "ill"
+          ],
+          "visual": "🤒",
+          "visual_caption": "A sick face",
+          "explanation": "The correct answer is sick."
+        },
+        {
+          "type": "fill",
+          "question": "Write the feeling: 🥵",
+          "answer": "hot",
+          "accepted_answers": [
             "hot"
           ],
-          "explanation": "Ingat kembali materi Unit 1 • Feelings. Jawaban yang tepat adalah: hungry."
+          "visual": "🥵",
+          "visual_caption": "Feeling hot",
+          "explanation": "The correct answer is hot."
         },
         {
-          "type": "mc",
-          "question": "Pilih jawaban yang paling tepat: How are you? 😊",
-          "answer": "I am happy.",
-          "options": [
-            "I am happy.",
-            "I am sad.",
-            "I am angry."
+          "type": "fill",
+          "question": "Write the feeling: 🥶",
+          "answer": "cold",
+          "accepted_answers": [
+            "cold"
           ],
-          "explanation": "Ingat kembali materi Unit 1 • Feelings. Jawaban yang tepat adalah: I am happy.."
+          "visual": "🥶",
+          "visual_caption": "Feeling cold",
+          "explanation": "The correct answer is cold."
+        },
+        {
+          "type": "fill",
+          "question": "Write the feeling: 😨",
+          "answer": "scared",
+          "accepted_answers": [
+            "scared",
+            "afraid"
+          ],
+          "visual": "😨",
+          "visual_caption": "A scared face",
+          "explanation": "The correct answer is scared."
+        },
+        {
+          "type": "fill",
+          "question": "Read: Tom has not eaten breakfast. His stomach feels empty. He is ____.",
+          "answer": "hungry",
+          "accepted_answers": [
+            "hungry"
+          ],
+          "visual": "🥣➡️🧒",
+          "visual_caption": "Tom needs food",
+          "explanation": "He has not eaten, so he is hungry."
+        },
+        {
+          "type": "fill",
+          "question": "Read the dialogue: Mum: “How are you?” Rina: “I am happy.” What feeling does Rina say?",
+          "answer": "happy",
+          "accepted_answers": [
+            "happy"
+          ],
+          "visual": "👩‍👧 💬 😊",
+          "visual_caption": "How are you? — I am happy.",
+          "explanation": "Rina answers, “I am happy.”"
         }
       ]
     },
@@ -187,173 +263,259 @@
       "question_bank": [
         {
           "type": "mc",
-          "question": "Manakah jawaban yang benar untuk soal berikut? Where do you cook?",
+          "question": "Where do you cook food?",
+          "options": [
+            "in the kitchen",
+            "in the bedroom",
+            "in the bathroom"
+          ],
           "answer": "in the kitchen",
+          "visual": "🍳 🥘",
+          "visual_caption": "Cooking place",
+          "explanation": "We cook in the kitchen."
+        },
+        {
+          "type": "mc",
+          "question": "Where do you sleep at night?",
+          "options": [
+            "in the bedroom",
+            "in the dining room",
+            "in the kitchen"
+          ],
+          "answer": "in the bedroom",
+          "visual": "🛏️ 🌙",
+          "visual_caption": "A bed in the bedroom",
+          "explanation": "We sleep in the bedroom."
+        },
+        {
+          "type": "mc",
+          "question": "Where do you brush your teeth?",
+          "options": [
+            "in the bathroom",
+            "in the living room",
+            "in the kitchen"
+          ],
+          "answer": "in the bathroom",
+          "visual": "🪥 🚿",
+          "visual_caption": "Toothbrush and sink",
+          "explanation": "We brush our teeth in the bathroom."
+        },
+        {
+          "type": "mc",
+          "question": "Where do you watch TV on a sofa?",
+          "options": [
+            "in the living room",
+            "in the bathroom",
+            "in the bedroom"
+          ],
+          "answer": "in the living room",
+          "visual": "📺 🛋️",
+          "visual_caption": "A sofa and television",
+          "explanation": "We often watch TV in the living room."
+        },
+        {
+          "type": "mc",
+          "question": "Where does the family eat dinner at a table?",
+          "options": [
+            "in the dining room",
+            "in the bathroom",
+            "in the bedroom"
+          ],
+          "answer": "in the dining room",
+          "visual": "🍽️ 🪑",
+          "visual_caption": "A dining table",
+          "explanation": "The dining room is for meals."
+        },
+        {
+          "type": "mc",
+          "question": "Read: Donny is making soup. There is a stove and a pan. Where is Donny?",
+          "options": [
+            "in the kitchen",
+            "in the bedroom",
+            "in the living room"
+          ],
+          "answer": "in the kitchen",
+          "visual": "👦 🍲 🍳",
+          "visual_caption": "Donny is cooking soup",
+          "explanation": "A stove and pan are in the kitchen."
+        },
+        {
+          "type": "mc",
+          "question": "Read: Sita is sleeping. She is on her bed. Where is Sita?",
+          "options": [
+            "in the bedroom",
+            "in the dining room",
+            "in the bathroom"
+          ],
+          "answer": "in the bedroom",
+          "visual": "👧 🛏️",
+          "visual_caption": "Sita is sleeping",
+          "explanation": "A bed for sleeping is in the bedroom."
+        },
+        {
+          "type": "mc",
+          "question": "Read: Dad is taking a shower. Where is Dad?",
           "options": [
             "in the bathroom",
             "in the kitchen",
             "in the living room"
           ],
-          "explanation": "Ingat kembali materi Unit 2 • Our House. Jawaban yang tepat adalah: in the kitchen."
-        },
-        {
-          "type": "fill",
-          "question": "Jawablah tanpa melihat catatan: Where do you sleep?",
-          "answer": "in the bedroom",
-          "explanation": "Jawaban yang tepat: in the bedroom. Pelajari kembali bagian Unit 2 • Our House."
+          "answer": "in the bathroom",
+          "visual": "🚿 🧼",
+          "visual_caption": "Dad is taking a shower",
+          "explanation": "A shower is in the bathroom."
         },
         {
           "type": "mc",
-          "question": "Perhatikan materi pada bab ini. Where do you sleep?",
-          "answer": "in the bedroom",
+          "question": "Read: The family is sitting on a sofa and watching a film. Where are they?",
           "options": [
-            "in the bedroom",
+            "in the living room",
             "in the kitchen",
             "in the bathroom"
           ],
-          "explanation": "Ingat kembali materi Unit 2 • Our House. Jawaban yang tepat adalah: in the bedroom."
+          "answer": "in the living room",
+          "visual": "👨‍👩‍👧‍👦 🛋️ 📺",
+          "visual_caption": "The family watches together",
+          "explanation": "A sofa and TV are in the living room."
         },
         {
           "type": "mc",
-          "question": "Perhatikan materi pada bab ini. Where do you cook?",
-          "answer": "in the kitchen",
+          "question": "Read: We have plates, spoons, and a dining table. Where are we?",
           "options": [
-            "in the bathroom",
+            "in the dining room",
+            "in the bedroom",
+            "in the bathroom"
+          ],
+          "answer": "in the dining room",
+          "visual": "🍽️ 🥄",
+          "visual_caption": "Plates and dining table",
+          "explanation": "The dining room is where the family eats."
+        },
+        {
+          "type": "fill",
+          "question": "Complete: Where do you cook? I cook in the _____.",
+          "answer": "kitchen",
+          "accepted_answers": [
+            "kitchen",
+            "the kitchen",
+            "in the kitchen"
+          ],
+          "visual": "🍳",
+          "visual_caption": "Cooking room",
+          "explanation": "The correct answer is kitchen."
+        },
+        {
+          "type": "fill",
+          "question": "Complete: Where do you sleep? I sleep in the _____.",
+          "answer": "bedroom",
+          "accepted_answers": [
+            "bedroom",
+            "the bedroom",
+            "in the bedroom"
+          ],
+          "visual": "🛏️",
+          "visual_caption": "Sleeping room",
+          "explanation": "The correct answer is bedroom."
+        },
+        {
+          "type": "fill",
+          "question": "Complete: Where do you brush your teeth? In the _____.",
+          "answer": "bathroom",
+          "accepted_answers": [
+            "bathroom",
+            "the bathroom",
+            "in the bathroom"
+          ],
+          "visual": "🪥",
+          "visual_caption": "Room with a sink",
+          "explanation": "The correct answer is bathroom."
+        },
+        {
+          "type": "fill",
+          "question": "Complete: Where do you watch TV? In the _____ room.",
+          "answer": "living",
+          "accepted_answers": [
+            "living"
+          ],
+          "visual": "📺 🛋️",
+          "visual_caption": "Living room",
+          "explanation": "The correct answer is living."
+        },
+        {
+          "type": "fill",
+          "question": "Complete: Where do you eat dinner? In the _____ room.",
+          "answer": "dining",
+          "accepted_answers": [
+            "dining"
+          ],
+          "visual": "🍽️",
+          "visual_caption": "Dining room",
+          "explanation": "The correct answer is dining."
+        },
+        {
+          "type": "fill",
+          "question": "Read: “Where is Donny?” “He is in the kitchen.” Where is Donny?",
+          "answer": "in the kitchen",
+          "accepted_answers": [
             "in the kitchen",
+            "kitchen",
+            "the kitchen"
+          ],
+          "visual": "👦 ➜ 🍳",
+          "visual_caption": "Where is Donny? — He is in the kitchen.",
+          "explanation": "The answer in the dialogue is in the kitchen."
+        },
+        {
+          "type": "fill",
+          "question": "Read: “Where is Mira?” “She is in the bedroom.” Write the room.",
+          "answer": "bedroom",
+          "accepted_answers": [
+            "bedroom",
+            "the bedroom",
+            "in the bedroom"
+          ],
+          "visual": "👧 ➜ 🛏️",
+          "visual_caption": "Mira is in the bedroom",
+          "explanation": "The room is bedroom."
+        },
+        {
+          "type": "fill",
+          "question": "Read: Ali washes his hands and takes a bath. He is in the _____.",
+          "answer": "bathroom",
+          "accepted_answers": [
+            "bathroom",
+            "the bathroom",
+            "in the bathroom"
+          ],
+          "visual": "🧼 🚿",
+          "visual_caption": "Ali takes a bath",
+          "explanation": "Bathing takes place in the bathroom."
+        },
+        {
+          "type": "fill",
+          "question": "Read: The plates are on the table. The family is ready for lunch. They are in the _____.",
+          "answer": "dining room",
+          "accepted_answers": [
+            "dining room",
+            "the dining room",
+            "in the dining room"
+          ],
+          "visual": "🍛 🍽️ 👨‍👩‍👧",
+          "visual_caption": "Family lunch",
+          "explanation": "They eat in the dining room."
+        },
+        {
+          "type": "fill",
+          "question": "Write the room: 🛋️ + 📺",
+          "answer": "living room",
+          "accepted_answers": [
+            "living room",
+            "the living room",
             "in the living room"
           ],
-          "explanation": "Ingat kembali materi Unit 2 • Our House. Jawaban yang tepat adalah: in the kitchen."
-        },
-        {
-          "type": "fill",
-          "question": "Jawablah tanpa melihat catatan: Where do you cook?",
-          "answer": "in the kitchen",
-          "explanation": "Jawaban yang tepat: in the kitchen. Pelajari kembali bagian Unit 2 • Our House."
-        },
-        {
-          "type": "mc",
-          "question": "Untuk menguji pemahamanmu, Where do you brush your teeth?",
-          "answer": "in the bathroom",
-          "options": [
-            "in the bathroom",
-            "in the dining room",
-            "in the bedroom"
-          ],
-          "explanation": "Ingat kembali materi Unit 2 • Our House. Jawaban yang tepat adalah: in the bathroom."
-        },
-        {
-          "type": "fill",
-          "question": "Isilah dengan jawaban yang tepat: Where do you cook?",
-          "answer": "in the kitchen",
-          "explanation": "Jawaban yang tepat: in the kitchen. Pelajari kembali bagian Unit 2 • Our House."
-        },
-        {
-          "type": "mc",
-          "question": "Pilih jawaban yang paling tepat: Where do you brush your teeth?",
-          "answer": "in the bathroom",
-          "options": [
-            "in the bathroom",
-            "in the dining room",
-            "in the bedroom"
-          ],
-          "explanation": "Ingat kembali materi Unit 2 • Our House. Jawaban yang tepat adalah: in the bathroom."
-        },
-        {
-          "type": "fill",
-          "question": "Tuliskan jawaban singkat untuk pertanyaan berikut: Where do you brush your teeth?",
-          "answer": "in the bathroom",
-          "explanation": "Jawaban yang tepat: in the bathroom. Pelajari kembali bagian Unit 2 • Our House."
-        },
-        {
-          "type": "fill",
-          "question": "Lengkapi jawaban berdasarkan materi: Where do you brush your teeth?",
-          "answer": "in the bathroom",
-          "explanation": "Jawaban yang tepat: in the bathroom. Pelajari kembali bagian Unit 2 • Our House."
-        },
-        {
-          "type": "fill",
-          "question": "Lengkapi jawaban berdasarkan materi: Where do you sleep?",
-          "answer": "in the bedroom",
-          "explanation": "Jawaban yang tepat: in the bedroom. Pelajari kembali bagian Unit 2 • Our House."
-        },
-        {
-          "type": "mc",
-          "question": "Bacalah dengan teliti, lalu jawab: Where do you sleep?",
-          "answer": "in the bedroom",
-          "options": [
-            "in the bedroom",
-            "in the kitchen",
-            "in the bathroom"
-          ],
-          "explanation": "Ingat kembali materi Unit 2 • Our House. Jawaban yang tepat adalah: in the bedroom."
-        },
-        {
-          "type": "fill",
-          "question": "Tulis istilah atau jawaban yang paling tepat: Where do you brush your teeth?",
-          "answer": "in the bathroom",
-          "explanation": "Jawaban yang tepat: in the bathroom. Pelajari kembali bagian Unit 2 • Our House."
-        },
-        {
-          "type": "mc",
-          "question": "Pilih jawaban yang paling tepat: Where do you sleep?",
-          "answer": "in the bedroom",
-          "options": [
-            "in the bedroom",
-            "in the kitchen",
-            "in the bathroom"
-          ],
-          "explanation": "Ingat kembali materi Unit 2 • Our House. Jawaban yang tepat adalah: in the bedroom."
-        },
-        {
-          "type": "fill",
-          "question": "Isilah dengan jawaban yang tepat: Where do you sleep?",
-          "answer": "in the bedroom",
-          "explanation": "Jawaban yang tepat: in the bedroom. Pelajari kembali bagian Unit 2 • Our House."
-        },
-        {
-          "type": "mc",
-          "question": "Manakah jawaban yang benar untuk soal berikut? Where do you sleep?",
-          "answer": "in the bedroom",
-          "options": [
-            "in the bedroom",
-            "in the kitchen",
-            "in the bathroom"
-          ],
-          "explanation": "Ingat kembali materi Unit 2 • Our House. Jawaban yang tepat adalah: in the bedroom."
-        },
-        {
-          "type": "mc",
-          "question": "Bacalah dengan teliti, lalu jawab: Where do you brush your teeth?",
-          "answer": "in the bathroom",
-          "options": [
-            "in the bathroom",
-            "in the dining room",
-            "in the bedroom"
-          ],
-          "explanation": "Ingat kembali materi Unit 2 • Our House. Jawaban yang tepat adalah: in the bathroom."
-        },
-        {
-          "type": "fill",
-          "question": "Tuliskan jawaban singkat untuk pertanyaan berikut: Where do you cook?",
-          "answer": "in the kitchen",
-          "explanation": "Jawaban yang tepat: in the kitchen. Pelajari kembali bagian Unit 2 • Our House."
-        },
-        {
-          "type": "fill",
-          "question": "Tulis istilah atau jawaban yang paling tepat: Where do you cook?",
-          "answer": "in the kitchen",
-          "explanation": "Jawaban yang tepat: in the kitchen. Pelajari kembali bagian Unit 2 • Our House."
-        },
-        {
-          "type": "mc",
-          "question": "Untuk menguji pemahamanmu, Where do you cook?",
-          "answer": "in the kitchen",
-          "options": [
-            "in the bathroom",
-            "in the kitchen",
-            "in the living room"
-          ],
-          "explanation": "Ingat kembali materi Unit 2 • Our House. Jawaban yang tepat adalah: in the kitchen."
+          "visual": "🛋️ 📺",
+          "visual_caption": "Sofa and television",
+          "explanation": "The correct answer is living room."
         }
       ]
     },
@@ -364,173 +526,244 @@
       "question_bank": [
         {
           "type": "mc",
-          "question": "Untuk menguji pemahamanmu, 🌧️ What is the weather like?",
-          "answer": "rainy",
+          "question": "Look at the sky. What is the weather like?",
+          "options": [
+            "sunny",
+            "rainy",
+            "foggy"
+          ],
+          "answer": "sunny",
+          "visual": "☀️ 🌤️",
+          "visual_caption": "The sun is shining",
+          "explanation": "The correct answer is sunny."
+        },
+        {
+          "type": "mc",
+          "question": "Look at the sky. What is the weather like?",
+          "options": [
+            "cloudy",
+            "windy",
+            "sunny"
+          ],
+          "answer": "cloudy",
+          "visual": "☁️ ☁️",
+          "visual_caption": "Clouds cover the sky",
+          "explanation": "The correct answer is cloudy."
+        },
+        {
+          "type": "mc",
+          "question": "Look at the trees. What is the weather like?",
           "options": [
             "windy",
             "rainy",
+            "foggy"
+          ],
+          "answer": "windy",
+          "visual": "🌳🍃💨",
+          "visual_caption": "Leaves are blown by the wind",
+          "explanation": "The correct answer is windy."
+        },
+        {
+          "type": "mc",
+          "question": "Look at the picture. What is the weather like?",
+          "options": [
+            "rainy",
+            "sunny",
             "cloudy"
           ],
-          "explanation": "Ingat kembali materi Unit 3 • Weather and Seasons. Jawaban yang tepat adalah: rainy."
-        },
-        {
-          "type": "fill",
-          "question": "Isilah dengan jawaban yang tepat: ☀️ What is the weather like?",
-          "answer": "sunny",
-          "explanation": "Jawaban yang tepat: sunny. Pelajari kembali bagian Unit 3 • Weather and Seasons."
-        },
-        {
-          "type": "mc",
-          "question": "Pilih jawaban yang paling tepat: Which season is cold and snowy?",
-          "answer": "winter",
-          "options": [
-            "summer",
-            "spring",
-            "winter"
-          ],
-          "explanation": "Ingat kembali materi Unit 3 • Weather and Seasons. Jawaban yang tepat adalah: winter."
-        },
-        {
-          "type": "fill",
-          "question": "Lengkapi jawaban berdasarkan materi: Which season is cold and snowy?",
-          "answer": "winter",
-          "explanation": "Jawaban yang tepat: winter. Pelajari kembali bagian Unit 3 • Weather and Seasons."
-        },
-        {
-          "type": "fill",
-          "question": "Tulis istilah atau jawaban yang paling tepat: 🌧️ What is the weather like?",
           "answer": "rainy",
-          "explanation": "Jawaban yang tepat: rainy. Pelajari kembali bagian Unit 3 • Weather and Seasons."
+          "visual": "🌧️ ☔",
+          "visual_caption": "Rain is falling",
+          "explanation": "The correct answer is rainy."
         },
         {
           "type": "mc",
-          "question": "Pilih jawaban yang paling tepat: ☀️ What is the weather like?",
-          "answer": "sunny",
+          "question": "Look at the picture. What is the weather like?",
           "options": [
-            "sunny",
-            "rainy",
-            "foggy"
-          ],
-          "explanation": "Ingat kembali materi Unit 3 • Weather and Seasons. Jawaban yang tepat adalah: sunny."
-        },
-        {
-          "type": "fill",
-          "question": "Jawablah tanpa melihat catatan: 🌧️ What is the weather like?",
-          "answer": "rainy",
-          "explanation": "Jawaban yang tepat: rainy. Pelajari kembali bagian Unit 3 • Weather and Seasons."
-        },
-        {
-          "type": "mc",
-          "question": "Perhatikan materi pada bab ini. ☀️ What is the weather like?",
-          "answer": "sunny",
-          "options": [
-            "sunny",
-            "rainy",
-            "foggy"
-          ],
-          "explanation": "Ingat kembali materi Unit 3 • Weather and Seasons. Jawaban yang tepat adalah: sunny."
-        },
-        {
-          "type": "mc",
-          "question": "Bacalah dengan teliti, lalu jawab: ☀️ What is the weather like?",
-          "answer": "sunny",
-          "options": [
-            "sunny",
-            "rainy",
-            "foggy"
-          ],
-          "explanation": "Ingat kembali materi Unit 3 • Weather and Seasons. Jawaban yang tepat adalah: sunny."
-        },
-        {
-          "type": "mc",
-          "question": "Bacalah dengan teliti, lalu jawab: Which season is cold and snowy?",
-          "answer": "winter",
-          "options": [
-            "summer",
-            "spring",
-            "winter"
-          ],
-          "explanation": "Ingat kembali materi Unit 3 • Weather and Seasons. Jawaban yang tepat adalah: winter."
-        },
-        {
-          "type": "fill",
-          "question": "Tulis istilah atau jawaban yang paling tepat: Which season is cold and snowy?",
-          "answer": "winter",
-          "explanation": "Jawaban yang tepat: winter. Pelajari kembali bagian Unit 3 • Weather and Seasons."
-        },
-        {
-          "type": "mc",
-          "question": "Untuk menguji pemahamanmu, Which season is cold and snowy?",
-          "answer": "winter",
-          "options": [
-            "summer",
-            "spring",
-            "winter"
-          ],
-          "explanation": "Ingat kembali materi Unit 3 • Weather and Seasons. Jawaban yang tepat adalah: winter."
-        },
-        {
-          "type": "fill",
-          "question": "Tuliskan jawaban singkat untuk pertanyaan berikut: 🌧️ What is the weather like?",
-          "answer": "rainy",
-          "explanation": "Jawaban yang tepat: rainy. Pelajari kembali bagian Unit 3 • Weather and Seasons."
-        },
-        {
-          "type": "fill",
-          "question": "Lengkapi jawaban berdasarkan materi: ☀️ What is the weather like?",
-          "answer": "sunny",
-          "explanation": "Jawaban yang tepat: sunny. Pelajari kembali bagian Unit 3 • Weather and Seasons."
-        },
-        {
-          "type": "fill",
-          "question": "Isilah dengan jawaban yang tepat: 🌧️ What is the weather like?",
-          "answer": "rainy",
-          "explanation": "Jawaban yang tepat: rainy. Pelajari kembali bagian Unit 3 • Weather and Seasons."
-        },
-        {
-          "type": "mc",
-          "question": "Manakah jawaban yang benar untuk soal berikut? ☀️ What is the weather like?",
-          "answer": "sunny",
-          "options": [
-            "sunny",
-            "rainy",
-            "foggy"
-          ],
-          "explanation": "Ingat kembali materi Unit 3 • Weather and Seasons. Jawaban yang tepat adalah: sunny."
-        },
-        {
-          "type": "mc",
-          "question": "Perhatikan materi pada bab ini. 🌧️ What is the weather like?",
-          "answer": "rainy",
-          "options": [
+            "foggy",
             "windy",
-            "rainy",
-            "cloudy"
+            "sunny"
           ],
-          "explanation": "Ingat kembali materi Unit 3 • Weather and Seasons. Jawaban yang tepat adalah: rainy."
-        },
-        {
-          "type": "fill",
-          "question": "Jawablah tanpa melihat catatan: ☀️ What is the weather like?",
-          "answer": "sunny",
-          "explanation": "Jawaban yang tepat: sunny. Pelajari kembali bagian Unit 3 • Weather and Seasons."
+          "answer": "foggy",
+          "visual": "🌫️ 🌁",
+          "visual_caption": "It is hard to see far away",
+          "explanation": "The correct answer is foggy."
         },
         {
           "type": "mc",
-          "question": "Manakah jawaban yang benar untuk soal berikut? 🌧️ What is the weather like?",
-          "answer": "rainy",
+          "question": "Which season is often cold and snowy?",
           "options": [
-            "windy",
-            "rainy",
-            "cloudy"
+            "winter",
+            "summer",
+            "spring"
           ],
-          "explanation": "Ingat kembali materi Unit 3 • Weather and Seasons. Jawaban yang tepat adalah: rainy."
+          "answer": "winter",
+          "visual": "❄️ ☃️",
+          "visual_caption": "Snow and cold weather",
+          "explanation": "The correct answer is winter."
+        },
+        {
+          "type": "mc",
+          "question": "Which season is hot and sunny?",
+          "options": [
+            "summer",
+            "winter",
+            "fall"
+          ],
+          "answer": "summer",
+          "visual": "🏖️ ☀️",
+          "visual_caption": "A hot sunny season",
+          "explanation": "The correct answer is summer."
+        },
+        {
+          "type": "mc",
+          "question": "Which season has flowers blooming?",
+          "options": [
+            "spring",
+            "winter",
+            "fall"
+          ],
+          "answer": "spring",
+          "visual": "🌷🌼🦋",
+          "visual_caption": "Flowers bloom",
+          "explanation": "The correct answer is spring."
+        },
+        {
+          "type": "mc",
+          "question": "Which season has leaves changing color and falling?",
+          "options": [
+            "fall",
+            "summer",
+            "spring"
+          ],
+          "answer": "fall",
+          "visual": "🍂 🍁",
+          "visual_caption": "Leaves fall from trees",
+          "explanation": "The correct answer is fall."
+        },
+        {
+          "type": "mc",
+          "question": "Read: It is raining. Mia takes an umbrella before going out. What is the weather like?",
+          "options": [
+            "rainy",
+            "sunny",
+            "foggy"
+          ],
+          "answer": "rainy",
+          "visual": "👧 ☔ 🌧️",
+          "visual_caption": "Mia uses an umbrella",
+          "explanation": "The story says it is raining."
         },
         {
           "type": "fill",
-          "question": "Tuliskan jawaban singkat untuk pertanyaan berikut: Which season is cold and snowy?",
+          "question": "Write the weather: ☀️",
+          "answer": "sunny",
+          "accepted_answers": [
+            "sunny"
+          ],
+          "visual": "☀️",
+          "visual_caption": "The sun is shining",
+          "explanation": "The correct answer is sunny."
+        },
+        {
+          "type": "fill",
+          "question": "Write the weather: ☁️",
+          "answer": "cloudy",
+          "accepted_answers": [
+            "cloudy"
+          ],
+          "visual": "☁️☁️",
+          "visual_caption": "Clouds in the sky",
+          "explanation": "The correct answer is cloudy."
+        },
+        {
+          "type": "fill",
+          "question": "Write the weather: 🍃💨",
+          "answer": "windy",
+          "accepted_answers": [
+            "windy"
+          ],
+          "visual": "🍃💨",
+          "visual_caption": "The wind is blowing",
+          "explanation": "The correct answer is windy."
+        },
+        {
+          "type": "fill",
+          "question": "Write the weather: 🌧️",
+          "answer": "rainy",
+          "accepted_answers": [
+            "rainy"
+          ],
+          "visual": "🌧️",
+          "visual_caption": "Rain is falling",
+          "explanation": "The correct answer is rainy."
+        },
+        {
+          "type": "fill",
+          "question": "Write the weather: 🌫️",
+          "answer": "foggy",
+          "accepted_answers": [
+            "foggy"
+          ],
+          "visual": "🌫️",
+          "visual_caption": "Fog in the air",
+          "explanation": "The correct answer is foggy."
+        },
+        {
+          "type": "fill",
+          "question": "Write the season: ❄️☃️",
           "answer": "winter",
-          "explanation": "Jawaban yang tepat: winter. Pelajari kembali bagian Unit 3 • Weather and Seasons."
+          "accepted_answers": [
+            "winter"
+          ],
+          "visual": "❄️☃️",
+          "visual_caption": "Cold and snowy season",
+          "explanation": "The correct answer is winter."
+        },
+        {
+          "type": "fill",
+          "question": "Write the season: 🏖️☀️",
+          "answer": "summer",
+          "accepted_answers": [
+            "summer"
+          ],
+          "visual": "🏖️☀️",
+          "visual_caption": "Hot and sunny season",
+          "explanation": "The correct answer is summer."
+        },
+        {
+          "type": "fill",
+          "question": "Write the season: 🌸🌷",
+          "answer": "spring",
+          "accepted_answers": [
+            "spring"
+          ],
+          "visual": "🌸🌷",
+          "visual_caption": "Flowers bloom",
+          "explanation": "The correct answer is spring."
+        },
+        {
+          "type": "fill",
+          "question": "Write the season: 🍂🍁",
+          "answer": "fall",
+          "accepted_answers": [
+            "fall",
+            "autumn"
+          ],
+          "visual": "🍂🍁",
+          "visual_caption": "Leaves fall in autumn",
+          "explanation": "The correct answer is fall."
+        },
+        {
+          "type": "fill",
+          "question": "Read: The sky is full of clouds. You cannot see the sun. Write the weather.",
+          "answer": "cloudy",
+          "accepted_answers": [
+            "cloudy"
+          ],
+          "visual": "☁️ ☁️ ☁️",
+          "visual_caption": "Clouds cover the sky",
+          "explanation": "The correct answer is cloudy."
         }
       ]
     },
@@ -541,173 +774,249 @@
       "question_bank": [
         {
           "type": "mc",
-          "question": "Perhatikan materi pada bab ini. 3:00 is ...",
-          "answer": "three o’clock",
+          "question": "Look at the clock. What time is it?",
           "options": [
             "three o’clock",
-            "half past three",
-            "quarter past three"
+            "six o’clock",
+            "nine o’clock"
           ],
-          "explanation": "Ingat kembali materi Unit 4 • Telling Time. Jawaban yang tepat adalah: three o’clock."
-        },
-        {
-          "type": "fill",
-          "question": "Lengkapi jawaban berdasarkan materi: 3:00 is ...",
           "answer": "three o’clock",
-          "explanation": "Jawaban yang tepat: three o’clock. Pelajari kembali bagian Unit 4 • Telling Time."
-        },
-        {
-          "type": "fill",
-          "question": "Tuliskan jawaban singkat untuk pertanyaan berikut: 4:15 is ...",
-          "answer": "quarter past four",
-          "explanation": "Jawaban yang tepat: quarter past four. Pelajari kembali bagian Unit 4 • Telling Time."
+          "visual": "🕒",
+          "visual_caption": "3:00",
+          "explanation": "The correct answer is three o’clock."
         },
         {
           "type": "mc",
-          "question": "Pilih jawaban yang paling tepat: 3:00 is ...",
-          "answer": "three o’clock",
+          "question": "Look at the clock. What time is it?",
           "options": [
+            "six o’clock",
             "three o’clock",
-            "half past three",
-            "quarter past three"
+            "twelve o’clock"
           ],
-          "explanation": "Ingat kembali materi Unit 4 • Telling Time. Jawaban yang tepat adalah: three o’clock."
-        },
-        {
-          "type": "fill",
-          "question": "Jawablah tanpa melihat catatan: 7:30 is ...",
-          "answer": "half past seven",
-          "explanation": "Jawaban yang tepat: half past seven. Pelajari kembali bagian Unit 4 • Telling Time."
+          "answer": "six o’clock",
+          "visual": "🕕",
+          "visual_caption": "6:00",
+          "explanation": "The correct answer is six o’clock."
         },
         {
           "type": "mc",
-          "question": "Untuk menguji pemahamanmu, 7:30 is ...",
-          "answer": "half past seven",
+          "question": "Look at the clock. What time is it?",
           "options": [
+            "nine o’clock",
             "seven o’clock",
-            "half past seven",
-            "quarter to seven"
-          ],
-          "explanation": "Ingat kembali materi Unit 4 • Telling Time. Jawaban yang tepat adalah: half past seven."
-        },
-        {
-          "type": "mc",
-          "question": "Bacalah dengan teliti, lalu jawab: 3:00 is ...",
-          "answer": "three o’clock",
-          "options": [
-            "three o’clock",
-            "half past three",
-            "quarter past three"
-          ],
-          "explanation": "Ingat kembali materi Unit 4 • Telling Time. Jawaban yang tepat adalah: three o’clock."
-        },
-        {
-          "type": "fill",
-          "question": "Lengkapi jawaban berdasarkan materi: 4:15 is ...",
-          "answer": "quarter past four",
-          "explanation": "Jawaban yang tepat: quarter past four. Pelajari kembali bagian Unit 4 • Telling Time."
-        },
-        {
-          "type": "fill",
-          "question": "Tuliskan jawaban singkat untuk pertanyaan berikut: 7:30 is ...",
-          "answer": "half past seven",
-          "explanation": "Jawaban yang tepat: half past seven. Pelajari kembali bagian Unit 4 • Telling Time."
-        },
-        {
-          "type": "mc",
-          "question": "Manakah jawaban yang benar untuk soal berikut? 7:30 is ...",
-          "answer": "half past seven",
-          "options": [
-            "seven o’clock",
-            "half past seven",
-            "quarter to seven"
-          ],
-          "explanation": "Ingat kembali materi Unit 4 • Telling Time. Jawaban yang tepat adalah: half past seven."
-        },
-        {
-          "type": "mc",
-          "question": "Perhatikan materi pada bab ini. 7:30 is ...",
-          "answer": "half past seven",
-          "options": [
-            "seven o’clock",
-            "half past seven",
-            "quarter to seven"
-          ],
-          "explanation": "Ingat kembali materi Unit 4 • Telling Time. Jawaban yang tepat adalah: half past seven."
-        },
-        {
-          "type": "fill",
-          "question": "Jawablah tanpa melihat catatan: 3:00 is ...",
-          "answer": "three o’clock",
-          "explanation": "Jawaban yang tepat: three o’clock. Pelajari kembali bagian Unit 4 • Telling Time."
-        },
-        {
-          "type": "mc",
-          "question": "Manakah jawaban yang benar untuk soal berikut? 3:00 is ...",
-          "answer": "three o’clock",
-          "options": [
-            "three o’clock",
-            "half past three",
-            "quarter past three"
-          ],
-          "explanation": "Ingat kembali materi Unit 4 • Telling Time. Jawaban yang tepat adalah: three o’clock."
-        },
-        {
-          "type": "mc",
-          "question": "Bacalah dengan teliti, lalu jawab: 4:15 is ...",
-          "answer": "quarter past four",
-          "options": [
-            "quarter to four",
-            "quarter past four",
             "four o’clock"
           ],
-          "explanation": "Ingat kembali materi Unit 4 • Telling Time. Jawaban yang tepat adalah: quarter past four."
+          "answer": "nine o’clock",
+          "visual": "🕘",
+          "visual_caption": "9:00",
+          "explanation": "The correct answer is nine o’clock."
         },
         {
           "type": "mc",
-          "question": "Untuk menguji pemahamanmu, 4:15 is ...",
-          "answer": "quarter past four",
+          "question": "What time is 4:15?",
           "options": [
-            "quarter to four",
             "quarter past four",
-            "four o’clock"
+            "half past four",
+            "quarter to four"
           ],
-          "explanation": "Ingat kembali materi Unit 4 • Telling Time. Jawaban yang tepat adalah: quarter past four."
+          "answer": "quarter past four",
+          "visual": "🕓",
+          "visual_caption": "4:15 — 15 minutes past four",
+          "explanation": "The correct answer is quarter past four."
+        },
+        {
+          "type": "mc",
+          "question": "What time is 7:30?",
+          "options": [
+            "half past seven",
+            "quarter past seven",
+            "seven o’clock"
+          ],
+          "answer": "half past seven",
+          "visual": "🕢",
+          "visual_caption": "7:30 — 30 minutes past seven",
+          "explanation": "The correct answer is half past seven."
+        },
+        {
+          "type": "mc",
+          "question": "What time is 5:45?",
+          "options": [
+            "quarter to six",
+            "quarter past five",
+            "half past five"
+          ],
+          "answer": "quarter to six",
+          "visual": "🕕",
+          "visual_caption": "5:45 — 15 minutes to six",
+          "explanation": "The correct answer is quarter to six."
+        },
+        {
+          "type": "mc",
+          "question": "What time is 2:00?",
+          "options": [
+            "two o’clock",
+            "half past two",
+            "quarter to two"
+          ],
+          "answer": "two o’clock",
+          "visual": "🕑",
+          "visual_caption": "2:00",
+          "explanation": "The correct answer is two o’clock."
+        },
+        {
+          "type": "mc",
+          "question": "What time is 10:15?",
+          "options": [
+            "quarter past ten",
+            "quarter to ten",
+            "half past ten"
+          ],
+          "answer": "quarter past ten",
+          "visual": "🕙",
+          "visual_caption": "10:15",
+          "explanation": "The correct answer is quarter past ten."
+        },
+        {
+          "type": "mc",
+          "question": "What time is 8:30?",
+          "options": [
+            "half past eight",
+            "eight o’clock",
+            "quarter to eight"
+          ],
+          "answer": "half past eight",
+          "visual": "🕣",
+          "visual_caption": "8:30",
+          "explanation": "The correct answer is half past eight."
+        },
+        {
+          "type": "mc",
+          "question": "Read: The clock shows 6:45. It is fifteen minutes before seven. What time is it?",
+          "options": [
+            "quarter to seven",
+            "quarter past six",
+            "half past six"
+          ],
+          "answer": "quarter to seven",
+          "visual": "🕖",
+          "visual_caption": "6:45",
+          "explanation": "The correct answer is quarter to seven."
         },
         {
           "type": "fill",
-          "question": "Isilah dengan jawaban yang tepat: 3:00 is ...",
+          "question": "Write the time in words: 3:00",
           "answer": "three o’clock",
-          "explanation": "Jawaban yang tepat: three o’clock. Pelajari kembali bagian Unit 4 • Telling Time."
-        },
-        {
-          "type": "fill",
-          "question": "Tulis istilah atau jawaban yang paling tepat: 7:30 is ...",
-          "answer": "half past seven",
-          "explanation": "Jawaban yang tepat: half past seven. Pelajari kembali bagian Unit 4 • Telling Time."
-        },
-        {
-          "type": "fill",
-          "question": "Isilah dengan jawaban yang tepat: 7:30 is ...",
-          "answer": "half past seven",
-          "explanation": "Jawaban yang tepat: half past seven. Pelajari kembali bagian Unit 4 • Telling Time."
-        },
-        {
-          "type": "fill",
-          "question": "Tulis istilah atau jawaban yang paling tepat: 4:15 is ...",
-          "answer": "quarter past four",
-          "explanation": "Jawaban yang tepat: quarter past four. Pelajari kembali bagian Unit 4 • Telling Time."
-        },
-        {
-          "type": "mc",
-          "question": "Pilih jawaban yang paling tepat: 4:15 is ...",
-          "answer": "quarter past four",
-          "options": [
-            "quarter to four",
-            "quarter past four",
-            "four o’clock"
+          "accepted_answers": [
+            "three o’clock",
+            "three o'clock",
+            "3 o'clock"
           ],
-          "explanation": "Ingat kembali materi Unit 4 • Telling Time. Jawaban yang tepat adalah: quarter past four."
+          "visual": "🕒",
+          "visual_caption": "3:00",
+          "explanation": "The correct answer is three o’clock."
+        },
+        {
+          "type": "fill",
+          "question": "Write the time in words: 6:00",
+          "answer": "six o’clock",
+          "accepted_answers": [
+            "six o’clock",
+            "six o'clock",
+            "6 o'clock"
+          ],
+          "visual": "🕕",
+          "visual_caption": "6:00",
+          "explanation": "The correct answer is six o’clock."
+        },
+        {
+          "type": "fill",
+          "question": "Write the time in words: 9:00",
+          "answer": "nine o’clock",
+          "accepted_answers": [
+            "nine o’clock",
+            "nine o'clock",
+            "9 o'clock"
+          ],
+          "visual": "🕘",
+          "visual_caption": "9:00",
+          "explanation": "The correct answer is nine o’clock."
+        },
+        {
+          "type": "fill",
+          "question": "Write the time in words: 4:15",
+          "answer": "quarter past four",
+          "accepted_answers": [
+            "quarter past four"
+          ],
+          "visual": "🕓",
+          "visual_caption": "4:15",
+          "explanation": "The correct answer is quarter past four."
+        },
+        {
+          "type": "fill",
+          "question": "Write the time in words: 7:30",
+          "answer": "half past seven",
+          "accepted_answers": [
+            "half past seven"
+          ],
+          "visual": "🕢",
+          "visual_caption": "7:30",
+          "explanation": "The correct answer is half past seven."
+        },
+        {
+          "type": "fill",
+          "question": "Write the time in words: 5:45",
+          "answer": "quarter to six",
+          "accepted_answers": [
+            "quarter to six"
+          ],
+          "visual": "🕕",
+          "visual_caption": "5:45",
+          "explanation": "The correct answer is quarter to six."
+        },
+        {
+          "type": "fill",
+          "question": "Complete: 2:30 is half past _____.",
+          "answer": "two",
+          "accepted_answers": [
+            "two"
+          ],
+          "visual": "🕝",
+          "visual_caption": "2:30",
+          "explanation": "The correct answer is two."
+        },
+        {
+          "type": "fill",
+          "question": "Complete: 11:15 is quarter past _____.",
+          "answer": "eleven",
+          "accepted_answers": [
+            "eleven"
+          ],
+          "visual": "🕚",
+          "visual_caption": "11:15",
+          "explanation": "The correct answer is eleven."
+        },
+        {
+          "type": "fill",
+          "question": "Complete: 8:45 is quarter to _____.",
+          "answer": "nine",
+          "accepted_answers": [
+            "nine"
+          ],
+          "visual": "🕘",
+          "visual_caption": "8:45",
+          "explanation": "The correct answer is nine."
+        },
+        {
+          "type": "fill",
+          "question": "Read: The school clock shows 1:30. Write the time in English.",
+          "answer": "half past one",
+          "accepted_answers": [
+            "half past one"
+          ],
+          "visual": "🏫 🕜",
+          "visual_caption": "1:30 — half past one",
+          "explanation": "The correct answer is half past one."
         }
       ]
     },
@@ -718,477 +1027,912 @@
       "question_bank": [
         {
           "type": "mc",
-          "question": "Untuk menguji pemahamanmu, 🚗 What are these?",
+          "question": "What toy can fly in the wind?",
+          "options": [
+            "kite",
+            "yo-yo",
+            "toy car"
+          ],
+          "answer": "kite",
+          "visual": "🪁",
+          "visual_caption": "A kite",
+          "explanation": "The correct answer is kite."
+        },
+        {
+          "type": "mc",
+          "question": "What can you play on a screen?",
+          "options": [
+            "video games",
+            "comic books",
+            "balloons"
+          ],
+          "answer": "video games",
+          "visual": "🎮",
+          "visual_caption": "Video games",
+          "explanation": "The correct answer is video games."
+        },
+        {
+          "type": "mc",
+          "question": "What do you play with on a board?",
+          "options": [
+            "board games",
+            "rockets",
+            "kites"
+          ],
+          "answer": "board games",
+          "visual": "🎲♟️",
+          "visual_caption": "Board games",
+          "explanation": "The correct answer is board games."
+        },
+        {
+          "type": "mc",
+          "question": "What are these?",
+          "options": [
+            "toy cars",
+            "balloons",
+            "yo-yos"
+          ],
           "answer": "toy cars",
+          "visual": "🚗🚙",
+          "visual_caption": "Small toy vehicles",
+          "explanation": "The correct answer is toy cars."
+        },
+        {
+          "type": "mc",
+          "question": "What are these books with pictures and stories?",
+          "options": [
+            "comic books",
+            "video games",
+            "board games"
+          ],
+          "answer": "comic books",
+          "visual": "📚💥",
+          "visual_caption": "Comic books",
+          "explanation": "The correct answer is comic books."
+        },
+        {
+          "type": "mc",
+          "question": "What toy goes up and down on a string?",
+          "options": [
+            "yo-yo",
+            "kite",
+            "rocket"
+          ],
+          "answer": "yo-yo",
+          "visual": "🪀",
+          "visual_caption": "A yo-yo",
+          "explanation": "The correct answer is yo-yo."
+        },
+        {
+          "type": "mc",
+          "question": "What are these colorful things at a party?",
           "options": [
             "balloons",
             "toy cars",
             "comic books"
           ],
-          "explanation": "Ingat kembali materi Unit 5 • In a Toy Store. Jawaban yang tepat adalah: toy cars."
-        },
-        {
-          "type": "mc",
-          "question": "Bacalah dengan teliti, lalu jawab: 🎈 What are these?",
           "answer": "balloons",
-          "options": [
-            "rockets",
-            "balloons",
-            "board games"
-          ],
-          "explanation": "Ingat kembali materi Unit 5 • In a Toy Store. Jawaban yang tepat adalah: balloons."
-        },
-        {
-          "type": "fill",
-          "question": "Lengkapi jawaban berdasarkan materi: 🪁 What is this?",
-          "answer": "kite",
-          "explanation": "Jawaban yang tepat: kite. Pelajari kembali bagian Unit 5 • In a Toy Store."
-        },
-        {
-          "type": "fill",
-          "question": "Jawablah tanpa melihat catatan: 🪁 What is this?",
-          "answer": "kite",
-          "explanation": "Jawaban yang tepat: kite. Pelajari kembali bagian Unit 5 • In a Toy Store."
+          "visual": "🎈🎈",
+          "visual_caption": "Balloons",
+          "explanation": "The correct answer is balloons."
         },
         {
           "type": "mc",
-          "question": "Manakah jawaban yang benar untuk soal berikut? 🚗 What are these?",
-          "answer": "toy cars",
+          "question": "What is this?",
           "options": [
+            "rocket",
+            "kite",
+            "yo-yo"
+          ],
+          "answer": "rocket",
+          "visual": "🚀",
+          "visual_caption": "A rocket",
+          "explanation": "The correct answer is rocket."
+        },
+        {
+          "type": "mc",
+          "question": "Read: Ben goes to a toy store. He wants a toy that flies high when the wind blows. What does he buy?",
+          "options": [
+            "kite",
+            "toy car",
+            "yo-yo"
+          ],
+          "answer": "kite",
+          "visual": "👦 🏬 🪁",
+          "visual_caption": "Ben wants a flying toy",
+          "explanation": "A kite flies in the wind."
+        },
+        {
+          "type": "mc",
+          "question": "Read: Lina chooses a game with a board and pieces. What does she choose?",
+          "options": [
+            "board games",
             "balloons",
-            "toy cars",
             "comic books"
           ],
-          "explanation": "Ingat kembali materi Unit 5 • In a Toy Store. Jawaban yang tepat adalah: toy cars."
+          "answer": "board games",
+          "visual": "👧 🎲 ♟️",
+          "visual_caption": "A game with a board and pieces",
+          "explanation": "She chooses board games."
         },
         {
-          "type": "mc",
-          "question": "Perhatikan materi pada bab ini. 🪁 What is this?",
+          "type": "fill",
+          "question": "Write the toy: 🪁",
           "answer": "kite",
-          "options": [
-            "kite",
-            "rocket",
-            "yo-yo"
+          "accepted_answers": [
+            "kite"
           ],
-          "explanation": "Ingat kembali materi Unit 5 • In a Toy Store. Jawaban yang tepat adalah: kite."
+          "visual": "🪁",
+          "visual_caption": "A kite",
+          "explanation": "The correct answer is kite."
         },
         {
-          "type": "mc",
-          "question": "Manakah jawaban yang benar untuk soal berikut? 🪁 What is this?",
-          "answer": "kite",
-          "options": [
-            "kite",
-            "rocket",
-            "yo-yo"
+          "type": "fill",
+          "question": "Write the toy: 🎮",
+          "answer": "video games",
+          "accepted_answers": [
+            "video games",
+            "video game"
           ],
-          "explanation": "Ingat kembali materi Unit 5 • In a Toy Store. Jawaban yang tepat adalah: kite."
+          "visual": "🎮",
+          "visual_caption": "Video games",
+          "explanation": "The correct answer is video games."
         },
         {
-          "type": "mc",
-          "question": "Pilih jawaban yang paling tepat: 🎈 What are these?",
-          "answer": "balloons",
-          "options": [
-            "rockets",
-            "balloons",
-            "board games"
+          "type": "fill",
+          "question": "Write the toy: 🎲♟️",
+          "answer": "board games",
+          "accepted_answers": [
+            "board games",
+            "board game"
           ],
-          "explanation": "Ingat kembali materi Unit 5 • In a Toy Store. Jawaban yang tepat adalah: balloons."
+          "visual": "🎲♟️",
+          "visual_caption": "Board games",
+          "explanation": "The correct answer is board games."
         },
         {
-          "type": "mc",
-          "question": "Perhatikan materi pada bab ini. 🚗 What are these?",
+          "type": "fill",
+          "question": "Write the toy: 🚗🚙",
           "answer": "toy cars",
-          "options": [
-            "balloons",
+          "accepted_answers": [
             "toy cars",
-            "comic books"
+            "toy car"
           ],
-          "explanation": "Ingat kembali materi Unit 5 • In a Toy Store. Jawaban yang tepat adalah: toy cars."
+          "visual": "🚗🚙",
+          "visual_caption": "Toy cars",
+          "explanation": "The correct answer is toy cars."
         },
         {
-          "type": "mc",
-          "question": "Pilih jawaban yang paling tepat: 🪁 What is this?",
-          "answer": "kite",
-          "options": [
-            "kite",
-            "rocket",
+          "type": "fill",
+          "question": "Write the toy: 📚💥",
+          "answer": "comic books",
+          "accepted_answers": [
+            "comic books",
+            "comic book"
+          ],
+          "visual": "📚💥",
+          "visual_caption": "Comic books",
+          "explanation": "The correct answer is comic books."
+        },
+        {
+          "type": "fill",
+          "question": "Write the toy: 🪀",
+          "answer": "yo-yos",
+          "accepted_answers": [
+            "yo-yos",
+            "yo-yos",
             "yo-yo"
           ],
-          "explanation": "Ingat kembali materi Unit 5 • In a Toy Store. Jawaban yang tepat adalah: kite."
+          "visual": "🪀",
+          "visual_caption": "Yo-yos",
+          "explanation": "The correct answer is yo-yos."
         },
         {
           "type": "fill",
-          "question": "Isilah dengan jawaban yang tepat: 🪁 What is this?",
-          "answer": "kite",
-          "explanation": "Jawaban yang tepat: kite. Pelajari kembali bagian Unit 5 • In a Toy Store."
-        },
-        {
-          "type": "fill",
-          "question": "Tuliskan jawaban singkat untuk pertanyaan berikut: 🎈 What are these?",
+          "question": "Write the toy: 🎈🎈",
           "answer": "balloons",
-          "explanation": "Jawaban yang tepat: balloons. Pelajari kembali bagian Unit 5 • In a Toy Store."
-        },
-        {
-          "type": "mc",
-          "question": "Untuk menguji pemahamanmu, 🎈 What are these?",
-          "answer": "balloons",
-          "options": [
-            "rockets",
+          "accepted_answers": [
             "balloons",
-            "board games"
+            "balloon"
           ],
-          "explanation": "Ingat kembali materi Unit 5 • In a Toy Store. Jawaban yang tepat adalah: balloons."
+          "visual": "🎈🎈",
+          "visual_caption": "Balloons",
+          "explanation": "The correct answer is balloons."
         },
         {
           "type": "fill",
-          "question": "Jawablah tanpa melihat catatan: 🚗 What are these?",
-          "answer": "toy cars",
-          "explanation": "Jawaban yang tepat: toy cars. Pelajari kembali bagian Unit 5 • In a Toy Store."
+          "question": "Write the toy: 🚀",
+          "answer": "rockets",
+          "accepted_answers": [
+            "rockets",
+            "rocket"
+          ],
+          "visual": "🚀",
+          "visual_caption": "Rockets",
+          "explanation": "The correct answer is rockets."
+        },
+        {
+          "type": "fill",
+          "question": "Read: There are many colorful balloons at the birthday party. Write the toy name.",
+          "answer": "balloons",
+          "accepted_answers": [
+            "balloons",
+            "balloon"
+          ],
+          "visual": "🎂🎈🎈",
+          "visual_caption": "Colorful things at a party",
+          "explanation": "The correct answer is balloons."
+        },
+        {
+          "type": "fill",
+          "question": "Read: A small toy moves on four wheels. It is a _____.",
+          "answer": "toy car",
+          "accepted_answers": [
+            "toy car",
+            "toy cars"
+          ],
+          "visual": "🚗",
+          "visual_caption": "A toy with four wheels",
+          "explanation": "The correct answer is toy car."
+        }
+      ]
+    },
+    {
+      "title": "Vocabulary Tambahan • Phonics Review",
+      "material": "VOCABULARY TAMBAHAN DARI BUKU (Phonics & Review Words)\n\n1. Word families:\n- ot: dot-to-dot (menghubungkan titik), pot (panci)\n- ox: fox (rubah), box (kotak)\n- ock: clock (jam), rock (batu)\n- at: cat (kucing), hat (topi)\n- an: can (kaleng), van (mobil van)\n- ad: sad (sedih), dad (ayah)\n\n2. Additional vocabulary:\nmonkey (monyet), notebook (buku catatan), octopus (gurita), parrot (burung beo), question (pertanyaan), rabbit (kelinci), snake (ular), turtle (kura-kura), umbrella (payung), violin (biola), walk (berjalan), yo-yo (yoyo), zebra (zebra), yard (halaman), sick (sakit), racket (raket), water (air), nine (sembilan), pink (merah muda), hot (panas), knock (mengetuk), socks (kaus kaki), paddle (pemukul pingpong), candy (permen), bat (tongkat pemukul).\n\n3. Sight words:\nto, it's, a.\n\nCatatan: daftar ini ditambahkan sebagai Vocabulary Review terpisah agar tidak tercampur dengan lima unit utama pada kisi-kisi.",
+      "example": "ot — pot | ox — fox | ock — clock | at — cat | an — can | ad — sad",
+      "question_bank": [
+        {
+          "type": "mc",
+          "question": "Which picture shows a pot?",
+          "options": [
+            "pot",
+            "box",
+            "hat"
+          ],
+          "answer": "pot",
+          "visual": "🍲",
+          "visual_caption": "A cooking pot",
+          "explanation": "The correct answer is pot."
         },
         {
           "type": "mc",
-          "question": "Bacalah dengan teliti, lalu jawab: 🪁 What is this?",
-          "answer": "kite",
+          "question": "Which animal is a fox?",
           "options": [
-            "kite",
-            "rocket",
-            "yo-yo"
+            "fox",
+            "rabbit",
+            "monkey"
           ],
-          "explanation": "Ingat kembali materi Unit 5 • In a Toy Store. Jawaban yang tepat adalah: kite."
+          "answer": "fox",
+          "visual": "🦊",
+          "visual_caption": "Fox",
+          "explanation": "The correct answer is fox."
+        },
+        {
+          "type": "mc",
+          "question": "What is this?",
+          "options": [
+            "clock",
+            "rock",
+            "can"
+          ],
+          "answer": "clock",
+          "visual": "⏰",
+          "visual_caption": "A clock",
+          "explanation": "The correct answer is clock."
+        },
+        {
+          "type": "mc",
+          "question": "Which word means 'batu'?",
+          "options": [
+            "rock",
+            "box",
+            "sock"
+          ],
+          "answer": "rock",
+          "visual": "🪨",
+          "visual_caption": "Rock means batu",
+          "explanation": "The correct answer is rock."
+        },
+        {
+          "type": "mc",
+          "question": "Which animal is a monkey?",
+          "options": [
+            "monkey",
+            "turtle",
+            "zebra"
+          ],
+          "answer": "monkey",
+          "visual": "🐒",
+          "visual_caption": "Monkey",
+          "explanation": "The correct answer is monkey."
+        },
+        {
+          "type": "mc",
+          "question": "Which one is a notebook?",
+          "options": [
+            "notebook",
+            "umbrella",
+            "violin"
+          ],
+          "answer": "notebook",
+          "visual": "📓",
+          "visual_caption": "Notebook",
+          "explanation": "The correct answer is notebook."
+        },
+        {
+          "type": "mc",
+          "question": "Which animal has eight arms?",
+          "options": [
+            "octopus",
+            "rabbit",
+            "parrot"
+          ],
+          "answer": "octopus",
+          "visual": "🐙",
+          "visual_caption": "Octopus",
+          "explanation": "The correct answer is octopus."
+        },
+        {
+          "type": "mc",
+          "question": "Which animal can repeat sounds and has colorful feathers?",
+          "options": [
+            "parrot",
+            "snake",
+            "fox"
+          ],
+          "answer": "parrot",
+          "visual": "🦜",
+          "visual_caption": "Parrot",
+          "explanation": "The correct answer is parrot."
+        },
+        {
+          "type": "mc",
+          "question": "Which word means 'payung'?",
+          "options": [
+            "umbrella",
+            "racket",
+            "violin"
+          ],
+          "answer": "umbrella",
+          "visual": "☂️",
+          "visual_caption": "Umbrella means payung",
+          "explanation": "The correct answer is umbrella."
+        },
+        {
+          "type": "mc",
+          "question": "Which one is pink?",
+          "options": [
+            "pink",
+            "yard",
+            "water"
+          ],
+          "answer": "pink",
+          "visual": "🩷",
+          "visual_caption": "Pink is a color",
+          "explanation": "The correct answer is pink."
         },
         {
           "type": "fill",
-          "question": "Tuliskan jawaban singkat untuk pertanyaan berikut: 🚗 What are these?",
-          "answer": "toy cars",
-          "explanation": "Jawaban yang tepat: toy cars. Pelajari kembali bagian Unit 5 • In a Toy Store."
+          "question": "Write the word: 🐈",
+          "answer": "cat",
+          "accepted_answers": [
+            "cat"
+          ],
+          "visual": "🐈",
+          "visual_caption": "Cat",
+          "explanation": "The correct answer is cat."
         },
         {
           "type": "fill",
-          "question": "Isilah dengan jawaban yang tepat: 🚗 What are these?",
-          "answer": "toy cars",
-          "explanation": "Jawaban yang tepat: toy cars. Pelajari kembali bagian Unit 5 • In a Toy Store."
+          "question": "Write the word: 🎩",
+          "answer": "hat",
+          "accepted_answers": [
+            "hat"
+          ],
+          "visual": "🎩",
+          "visual_caption": "Hat",
+          "explanation": "The correct answer is hat."
         },
         {
           "type": "fill",
-          "question": "Tulis istilah atau jawaban yang paling tepat: 🚗 What are these?",
-          "answer": "toy cars",
-          "explanation": "Jawaban yang tepat: toy cars. Pelajari kembali bagian Unit 5 • In a Toy Store."
+          "question": "Write the word: 🥫",
+          "answer": "can",
+          "accepted_answers": [
+            "can"
+          ],
+          "visual": "🥫",
+          "visual_caption": "Can",
+          "explanation": "The correct answer is can."
         },
         {
           "type": "fill",
-          "question": "Lengkapi jawaban berdasarkan materi: 🎈 What are these?",
-          "answer": "balloons",
-          "explanation": "Jawaban yang tepat: balloons. Pelajari kembali bagian Unit 5 • In a Toy Store."
+          "question": "Write the word: 🚐",
+          "answer": "van",
+          "accepted_answers": [
+            "van"
+          ],
+          "visual": "🚐",
+          "visual_caption": "Van",
+          "explanation": "The correct answer is van."
         },
         {
           "type": "fill",
-          "question": "Tulis istilah atau jawaban yang paling tepat: 🎈 What are these?",
-          "answer": "balloons",
-          "explanation": "Jawaban yang tepat: balloons. Pelajari kembali bagian Unit 5 • In a Toy Store."
+          "question": "Write the word: 😔",
+          "answer": "sad",
+          "accepted_answers": [
+            "sad"
+          ],
+          "visual": "😔",
+          "visual_caption": "Sad",
+          "explanation": "The correct answer is sad."
+        },
+        {
+          "type": "fill",
+          "question": "Write the word: 👨",
+          "answer": "dad",
+          "accepted_answers": [
+            "dad"
+          ],
+          "visual": "👨",
+          "visual_caption": "Dad",
+          "explanation": "The correct answer is dad."
+        },
+        {
+          "type": "fill",
+          "question": "What is the English word for 'kelinci'?",
+          "answer": "rabbit",
+          "accepted_answers": [
+            "rabbit"
+          ],
+          "visual": "🐇",
+          "visual_caption": "Rabbit means kelinci",
+          "explanation": "The correct answer is rabbit."
+        },
+        {
+          "type": "fill",
+          "question": "What is the English word for 'ular'?",
+          "answer": "snake",
+          "accepted_answers": [
+            "snake"
+          ],
+          "visual": "🐍",
+          "visual_caption": "Snake means ular",
+          "explanation": "The correct answer is snake."
+        },
+        {
+          "type": "fill",
+          "question": "Complete the word: cl__k (a clock).",
+          "answer": "clock",
+          "accepted_answers": [
+            "clock"
+          ],
+          "visual": "⏰",
+          "visual_caption": "The missing letters are oc",
+          "explanation": "The correct answer is clock."
+        },
+        {
+          "type": "fill",
+          "question": "Write the word for 'kaus kaki'.",
+          "answer": "socks",
+          "accepted_answers": [
+            "socks",
+            "sock"
+          ],
+          "visual": "🧦",
+          "visual_caption": "Socks means kaus kaki",
+          "explanation": "The correct answer is socks."
         }
       ]
     }
   ],
   "semester_exam": [
     {
-      "type": "fill",
-      "question": "Jawablah tanpa melihat catatan: Where do you sleep?",
-      "answer": "in the bedroom",
-      "options": null,
-      "explanation": "Jawaban yang tepat: in the bedroom. Pelajari kembali bagian Unit 2 • Our House.",
-      "chapter": "Unit 2 • Our House"
-    },
-    {
-      "type": "fill",
-      "question": "Jawablah tanpa melihat catatan: 7:30 is ...",
-      "answer": "half past seven",
-      "options": null,
-      "explanation": "Jawaban yang tepat: half past seven. Pelajari kembali bagian Unit 4 • Telling Time.",
-      "chapter": "Unit 4 • Telling Time"
-    },
-    {
       "type": "mc",
-      "question": "Untuk menguji pemahamanmu, 🌧️ What is the weather like?",
-      "answer": "rainy",
+      "question": "What toy can fly in the wind?",
       "options": [
-        "windy",
-        "rainy",
-        "cloudy"
+        "kite",
+        "yo-yo",
+        "toy car"
       ],
-      "explanation": "Ingat kembali materi Unit 3 • Weather and Seasons. Jawaban yang tepat adalah: rainy.",
-      "chapter": "Unit 3 • Weather and Seasons"
-    },
-    {
-      "type": "mc",
-      "question": "Bacalah dengan teliti, lalu jawab: 🎈 What are these?",
-      "answer": "balloons",
-      "options": [
-        "rockets",
-        "balloons",
-        "board games"
-      ],
-      "explanation": "Ingat kembali materi Unit 5 • In a Toy Store. Jawaban yang tepat adalah: balloons.",
+      "answer": "kite",
+      "visual": "🪁",
+      "visual_caption": "A kite",
+      "explanation": "The correct answer is kite.",
       "chapter": "Unit 5 • In a Toy Store"
     },
     {
-      "type": "fill",
-      "question": "Lengkapi jawaban berdasarkan materi: Which word means lapar?",
-      "answer": "hungry",
-      "options": null,
-      "explanation": "Jawaban yang tepat: hungry. Pelajari kembali bagian Unit 1 • Feelings.",
-      "chapter": "Unit 1 • Feelings"
-    },
-    {
-      "type": "fill",
-      "question": "Isilah dengan jawaban yang tepat: Where do you cook?",
-      "answer": "in the kitchen",
-      "options": null,
-      "explanation": "Jawaban yang tepat: in the kitchen. Pelajari kembali bagian Unit 2 • Our House.",
-      "chapter": "Unit 2 • Our House"
-    },
-    {
-      "type": "fill",
-      "question": "Jawablah tanpa melihat catatan: Which word means mengantuk?",
-      "answer": "sleepy",
-      "options": null,
-      "explanation": "Jawaban yang tepat: sleepy. Pelajari kembali bagian Unit 1 • Feelings.",
-      "chapter": "Unit 1 • Feelings"
-    },
-    {
       "type": "mc",
-      "question": "Perhatikan materi pada bab ini. Where do you cook?",
-      "answer": "in the kitchen",
-      "options": [
-        "in the bathroom",
-        "in the kitchen",
-        "in the living room"
-      ],
-      "explanation": "Ingat kembali materi Unit 2 • Our House. Jawaban yang tepat adalah: in the kitchen.",
-      "chapter": "Unit 2 • Our House"
-    },
-    {
-      "type": "mc",
-      "question": "Pilih jawaban yang paling tepat: ☀️ What is the weather like?",
-      "answer": "sunny",
+      "question": "Look at the sky. What is the weather like?",
       "options": [
         "sunny",
         "rainy",
         "foggy"
       ],
-      "explanation": "Ingat kembali materi Unit 3 • Weather and Seasons. Jawaban yang tepat adalah: sunny.",
-      "chapter": "Unit 3 • Weather and Seasons"
-    },
-    {
-      "type": "mc",
-      "question": "Manakah jawaban yang benar untuk soal berikut? Which word means mengantuk?",
-      "answer": "sleepy",
-      "options": [
-        "sleepy",
-        "hungry",
-        "scared"
-      ],
-      "explanation": "Ingat kembali materi Unit 1 • Feelings. Jawaban yang tepat adalah: sleepy.",
-      "chapter": "Unit 1 • Feelings"
-    },
-    {
-      "type": "mc",
-      "question": "Perhatikan materi pada bab ini. Which word means mengantuk?",
-      "answer": "sleepy",
-      "options": [
-        "sleepy",
-        "hungry",
-        "scared"
-      ],
-      "explanation": "Ingat kembali materi Unit 1 • Feelings. Jawaban yang tepat adalah: sleepy.",
-      "chapter": "Unit 1 • Feelings"
-    },
-    {
-      "type": "fill",
-      "question": "Lengkapi jawaban berdasarkan materi: Which season is cold and snowy?",
-      "answer": "winter",
-      "options": null,
-      "explanation": "Jawaban yang tepat: winter. Pelajari kembali bagian Unit 3 • Weather and Seasons.",
-      "chapter": "Unit 3 • Weather and Seasons"
-    },
-    {
-      "type": "fill",
-      "question": "Jawablah tanpa melihat catatan: Where do you cook?",
-      "answer": "in the kitchen",
-      "options": null,
-      "explanation": "Jawaban yang tepat: in the kitchen. Pelajari kembali bagian Unit 2 • Our House.",
-      "chapter": "Unit 2 • Our House"
-    },
-    {
-      "type": "mc",
-      "question": "Perhatikan materi pada bab ini. Where do you sleep?",
-      "answer": "in the bedroom",
-      "options": [
-        "in the bedroom",
-        "in the kitchen",
-        "in the bathroom"
-      ],
-      "explanation": "Ingat kembali materi Unit 2 • Our House. Jawaban yang tepat adalah: in the bedroom.",
-      "chapter": "Unit 2 • Our House"
-    },
-    {
-      "type": "mc",
-      "question": "Manakah jawaban yang benar untuk soal berikut? 🚗 What are these?",
-      "answer": "toy cars",
-      "options": [
-        "balloons",
-        "toy cars",
-        "comic books"
-      ],
-      "explanation": "Ingat kembali materi Unit 5 • In a Toy Store. Jawaban yang tepat adalah: toy cars.",
-      "chapter": "Unit 5 • In a Toy Store"
-    },
-    {
-      "type": "fill",
-      "question": "Tulis istilah atau jawaban yang paling tepat: Which word means mengantuk?",
-      "answer": "sleepy",
-      "options": null,
-      "explanation": "Jawaban yang tepat: sleepy. Pelajari kembali bagian Unit 1 • Feelings.",
-      "chapter": "Unit 1 • Feelings"
-    },
-    {
-      "type": "mc",
-      "question": "Untuk menguji pemahamanmu, 🚗 What are these?",
-      "answer": "toy cars",
-      "options": [
-        "balloons",
-        "toy cars",
-        "comic books"
-      ],
-      "explanation": "Ingat kembali materi Unit 5 • In a Toy Store. Jawaban yang tepat adalah: toy cars.",
-      "chapter": "Unit 5 • In a Toy Store"
-    },
-    {
-      "type": "fill",
-      "question": "Tulis istilah atau jawaban yang paling tepat: 🌧️ What is the weather like?",
-      "answer": "rainy",
-      "options": null,
-      "explanation": "Jawaban yang tepat: rainy. Pelajari kembali bagian Unit 3 • Weather and Seasons.",
-      "chapter": "Unit 3 • Weather and Seasons"
-    },
-    {
-      "type": "fill",
-      "question": "Isilah dengan jawaban yang tepat: ☀️ What is the weather like?",
       "answer": "sunny",
-      "options": null,
-      "explanation": "Jawaban yang tepat: sunny. Pelajari kembali bagian Unit 3 • Weather and Seasons.",
+      "visual": "☀️ 🌤️",
+      "visual_caption": "The sun is shining",
+      "explanation": "The correct answer is sunny.",
       "chapter": "Unit 3 • Weather and Seasons"
     },
     {
       "type": "fill",
-      "question": "Lengkapi jawaban berdasarkan materi: 🪁 What is this?",
-      "answer": "kite",
-      "options": null,
-      "explanation": "Jawaban yang tepat: kite. Pelajari kembali bagian Unit 5 • In a Toy Store.",
-      "chapter": "Unit 5 • In a Toy Store"
-    },
-    {
-      "type": "mc",
-      "question": "Bacalah dengan teliti, lalu jawab: How are you? 😊",
-      "answer": "I am happy.",
-      "options": [
-        "I am happy.",
-        "I am sad.",
-        "I am angry."
-      ],
-      "explanation": "Ingat kembali materi Unit 1 • Feelings. Jawaban yang tepat adalah: I am happy..",
-      "chapter": "Unit 1 • Feelings"
-    },
-    {
-      "type": "fill",
-      "question": "Lengkapi jawaban berdasarkan materi: 3:00 is ...",
+      "question": "Write the time in words: 3:00",
       "answer": "three o’clock",
-      "options": null,
-      "explanation": "Jawaban yang tepat: three o’clock. Pelajari kembali bagian Unit 4 • Telling Time.",
+      "accepted_answers": [
+        "three o’clock",
+        "three o'clock",
+        "3 o'clock"
+      ],
+      "visual": "🕒",
+      "visual_caption": "3:00",
+      "explanation": "The correct answer is three o’clock.",
       "chapter": "Unit 4 • Telling Time"
     },
     {
+      "type": "fill",
+      "question": "Write the word: 🎩",
+      "answer": "hat",
+      "accepted_answers": [
+        "hat"
+      ],
+      "visual": "🎩",
+      "visual_caption": "Hat",
+      "explanation": "The correct answer is hat.",
+      "chapter": "Vocabulary Tambahan • Phonics Review"
+    },
+    {
+      "type": "fill",
+      "question": "Complete: Where do you sleep? I sleep in the _____.",
+      "answer": "bedroom",
+      "accepted_answers": [
+        "bedroom",
+        "the bedroom",
+        "in the bedroom"
+      ],
+      "visual": "🛏️",
+      "visual_caption": "Sleeping room",
+      "explanation": "The correct answer is bedroom.",
+      "chapter": "Unit 2 • Our House"
+    },
+    {
       "type": "mc",
-      "question": "Manakah jawaban yang benar untuk soal berikut? Where do you cook?",
-      "answer": "in the kitchen",
+      "question": "What is this?",
+      "options": [
+        "clock",
+        "rock",
+        "can"
+      ],
+      "answer": "clock",
+      "visual": "⏰",
+      "visual_caption": "A clock",
+      "explanation": "The correct answer is clock.",
+      "chapter": "Vocabulary Tambahan • Phonics Review"
+    },
+    {
+      "type": "fill",
+      "question": "Write the toy: 🎮",
+      "answer": "video games",
+      "accepted_answers": [
+        "video games",
+        "video game"
+      ],
+      "visual": "🎮",
+      "visual_caption": "Video games",
+      "explanation": "The correct answer is video games.",
+      "chapter": "Unit 5 • In a Toy Store"
+    },
+    {
+      "type": "fill",
+      "question": "Complete: Where do you cook? I cook in the _____.",
+      "answer": "kitchen",
+      "accepted_answers": [
+        "kitchen",
+        "the kitchen",
+        "in the kitchen"
+      ],
+      "visual": "🍳",
+      "visual_caption": "Cooking room",
+      "explanation": "The correct answer is kitchen.",
+      "chapter": "Unit 2 • Our House"
+    },
+    {
+      "type": "mc",
+      "question": "Look at the face. How does he feel?",
+      "options": [
+        "angry",
+        "cold",
+        "happy"
+      ],
+      "answer": "angry",
+      "visual": "😠",
+      "visual_caption": "An angry face",
+      "explanation": "The face shows anger.",
+      "chapter": "Unit 1 • Feelings"
+    },
+    {
+      "type": "mc",
+      "question": "Look at the trees. What is the weather like?",
+      "options": [
+        "windy",
+        "rainy",
+        "foggy"
+      ],
+      "answer": "windy",
+      "visual": "🌳🍃💨",
+      "visual_caption": "Leaves are blown by the wind",
+      "explanation": "The correct answer is windy.",
+      "chapter": "Unit 3 • Weather and Seasons"
+    },
+    {
+      "type": "mc",
+      "question": "Look at the face. How does the boy feel?",
+      "options": [
+        "happy",
+        "sad",
+        "angry"
+      ],
+      "answer": "happy",
+      "visual": "😀",
+      "visual_caption": "A big smile",
+      "explanation": "A smiling face shows happy.",
+      "chapter": "Unit 1 • Feelings"
+    },
+    {
+      "type": "fill",
+      "question": "Write the feeling: 😊",
+      "answer": "happy",
+      "accepted_answers": [
+        "happy",
+        "glad"
+      ],
+      "visual": "😊",
+      "visual_caption": "A smiling face",
+      "explanation": "The correct answer is happy.",
+      "chapter": "Unit 1 • Feelings"
+    },
+    {
+      "type": "fill",
+      "question": "Write the weather: ☁️",
+      "answer": "cloudy",
+      "accepted_answers": [
+        "cloudy"
+      ],
+      "visual": "☁️☁️",
+      "visual_caption": "Clouds in the sky",
+      "explanation": "The correct answer is cloudy.",
+      "chapter": "Unit 3 • Weather and Seasons"
+    },
+    {
+      "type": "mc",
+      "question": "Which animal is a fox?",
+      "options": [
+        "fox",
+        "rabbit",
+        "monkey"
+      ],
+      "answer": "fox",
+      "visual": "🦊",
+      "visual_caption": "Fox",
+      "explanation": "The correct answer is fox.",
+      "chapter": "Vocabulary Tambahan • Phonics Review"
+    },
+    {
+      "type": "mc",
+      "question": "Look at the sky. What is the weather like?",
+      "options": [
+        "cloudy",
+        "windy",
+        "sunny"
+      ],
+      "answer": "cloudy",
+      "visual": "☁️ ☁️",
+      "visual_caption": "Clouds cover the sky",
+      "explanation": "The correct answer is cloudy.",
+      "chapter": "Unit 3 • Weather and Seasons"
+    },
+    {
+      "type": "mc",
+      "question": "Where do you brush your teeth?",
       "options": [
         "in the bathroom",
-        "in the kitchen",
-        "in the living room"
+        "in the living room",
+        "in the kitchen"
       ],
-      "explanation": "Ingat kembali materi Unit 2 • Our House. Jawaban yang tepat adalah: in the kitchen.",
+      "answer": "in the bathroom",
+      "visual": "🪥 🚿",
+      "visual_caption": "Toothbrush and sink",
+      "explanation": "We brush our teeth in the bathroom.",
       "chapter": "Unit 2 • Our House"
     },
     {
       "type": "mc",
-      "question": "Pilih jawaban yang paling tepat: 3:00 is ...",
-      "answer": "three o’clock",
+      "question": "Which picture shows a pot?",
       "options": [
-        "three o’clock",
-        "half past three",
-        "quarter past three"
+        "pot",
+        "box",
+        "hat"
       ],
-      "explanation": "Ingat kembali materi Unit 4 • Telling Time. Jawaban yang tepat adalah: three o’clock.",
+      "answer": "pot",
+      "visual": "🍲",
+      "visual_caption": "A cooking pot",
+      "explanation": "The correct answer is pot.",
+      "chapter": "Vocabulary Tambahan • Phonics Review"
+    },
+    {
+      "type": "mc",
+      "question": "Where do you cook food?",
+      "options": [
+        "in the kitchen",
+        "in the bedroom",
+        "in the bathroom"
+      ],
+      "answer": "in the kitchen",
+      "visual": "🍳 🥘",
+      "visual_caption": "Cooking place",
+      "explanation": "We cook in the kitchen.",
+      "chapter": "Unit 2 • Our House"
+    },
+    {
+      "type": "mc",
+      "question": "Look at the clock. What time is it?",
+      "options": [
+        "six o’clock",
+        "three o’clock",
+        "twelve o’clock"
+      ],
+      "answer": "six o’clock",
+      "visual": "🕕",
+      "visual_caption": "6:00",
+      "explanation": "The correct answer is six o’clock.",
       "chapter": "Unit 4 • Telling Time"
     },
     {
-      "type": "fill",
-      "question": "Isilah dengan jawaban yang tepat: 🪁 What is this?",
-      "answer": "kite",
-      "options": null,
-      "explanation": "Jawaban yang tepat: kite. Pelajari kembali bagian Unit 5 • In a Toy Store.",
+      "type": "mc",
+      "question": "What do you play with on a board?",
+      "options": [
+        "board games",
+        "rockets",
+        "kites"
+      ],
+      "answer": "board games",
+      "visual": "🎲♟️",
+      "visual_caption": "Board games",
+      "explanation": "The correct answer is board games.",
       "chapter": "Unit 5 • In a Toy Store"
     },
     {
       "type": "mc",
-      "question": "Pilih jawaban yang paling tepat: Which season is cold and snowy?",
-      "answer": "winter",
+      "question": "Look at the clock. What time is it?",
       "options": [
-        "summer",
-        "spring",
-        "winter"
+        "three o’clock",
+        "six o’clock",
+        "nine o’clock"
       ],
-      "explanation": "Ingat kembali materi Unit 3 • Weather and Seasons. Jawaban yang tepat adalah: winter.",
+      "answer": "three o’clock",
+      "visual": "🕒",
+      "visual_caption": "3:00",
+      "explanation": "The correct answer is three o’clock.",
+      "chapter": "Unit 4 • Telling Time"
+    },
+    {
+      "type": "fill",
+      "question": "Write the feeling: 😢",
+      "answer": "sad",
+      "accepted_answers": [
+        "sad",
+        "unhappy"
+      ],
+      "visual": "😢",
+      "visual_caption": "A crying face",
+      "explanation": "The correct answer is sad.",
+      "chapter": "Unit 1 • Feelings"
+    },
+    {
+      "type": "mc",
+      "question": "Look at the face. How does the girl feel?",
+      "options": [
+        "sleepy",
+        "scared",
+        "hungry"
+      ],
+      "answer": "sleepy",
+      "visual": "🥱",
+      "visual_caption": "Yawning and sleepy",
+      "explanation": "A yawn can show that someone is sleepy.",
+      "chapter": "Unit 1 • Feelings"
+    },
+    {
+      "type": "mc",
+      "question": "Look at the clock. What time is it?",
+      "options": [
+        "nine o’clock",
+        "seven o’clock",
+        "four o’clock"
+      ],
+      "answer": "nine o’clock",
+      "visual": "🕘",
+      "visual_caption": "9:00",
+      "explanation": "The correct answer is nine o’clock.",
+      "chapter": "Unit 4 • Telling Time"
+    },
+    {
+      "type": "fill",
+      "question": "Write the time in words: 6:00",
+      "answer": "six o’clock",
+      "accepted_answers": [
+        "six o’clock",
+        "six o'clock",
+        "6 o'clock"
+      ],
+      "visual": "🕕",
+      "visual_caption": "6:00",
+      "explanation": "The correct answer is six o’clock.",
+      "chapter": "Unit 4 • Telling Time"
+    },
+    {
+      "type": "fill",
+      "question": "Write the weather: ☀️",
+      "answer": "sunny",
+      "accepted_answers": [
+        "sunny"
+      ],
+      "visual": "☀️",
+      "visual_caption": "The sun is shining",
+      "explanation": "The correct answer is sunny.",
       "chapter": "Unit 3 • Weather and Seasons"
     },
     {
-      "type": "mc",
-      "question": "Perhatikan materi pada bab ini. 3:00 is ...",
-      "answer": "three o’clock",
-      "options": [
-        "three o’clock",
-        "half past three",
-        "quarter past three"
+      "type": "fill",
+      "question": "Write the word: 🐈",
+      "answer": "cat",
+      "accepted_answers": [
+        "cat"
       ],
-      "explanation": "Ingat kembali materi Unit 4 • Telling Time. Jawaban yang tepat adalah: three o’clock.",
-      "chapter": "Unit 4 • Telling Time"
+      "visual": "🐈",
+      "visual_caption": "Cat",
+      "explanation": "The correct answer is cat.",
+      "chapter": "Vocabulary Tambahan • Phonics Review"
     },
     {
-      "type": "fill",
-      "question": "Tuliskan jawaban singkat untuk pertanyaan berikut: 4:15 is ...",
-      "answer": "quarter past four",
-      "options": null,
-      "explanation": "Jawaban yang tepat: quarter past four. Pelajari kembali bagian Unit 4 • Telling Time.",
-      "chapter": "Unit 4 • Telling Time"
-    },
-    {
-      "type": "fill",
-      "question": "Jawablah tanpa melihat catatan: 🪁 What is this?",
-      "answer": "kite",
-      "options": null,
-      "explanation": "Jawaban yang tepat: kite. Pelajari kembali bagian Unit 5 • In a Toy Store.",
+      "type": "mc",
+      "question": "What can you play on a screen?",
+      "options": [
+        "video games",
+        "comic books",
+        "balloons"
+      ],
+      "answer": "video games",
+      "visual": "🎮",
+      "visual_caption": "Video games",
+      "explanation": "The correct answer is video games.",
       "chapter": "Unit 5 • In a Toy Store"
     },
     {
       "type": "mc",
-      "question": "Untuk menguji pemahamanmu, 7:30 is ...",
-      "answer": "half past seven",
+      "question": "Where do you sleep at night?",
       "options": [
-        "seven o’clock",
-        "half past seven",
-        "quarter to seven"
+        "in the bedroom",
+        "in the dining room",
+        "in the kitchen"
       ],
-      "explanation": "Ingat kembali materi Unit 4 • Telling Time. Jawaban yang tepat adalah: half past seven.",
-      "chapter": "Unit 4 • Telling Time"
+      "answer": "in the bedroom",
+      "visual": "🛏️ 🌙",
+      "visual_caption": "A bed in the bedroom",
+      "explanation": "We sleep in the bedroom.",
+      "chapter": "Unit 2 • Our House"
+    },
+    {
+      "type": "fill",
+      "question": "Write the toy: 🪁",
+      "answer": "kite",
+      "accepted_answers": [
+        "kite"
+      ],
+      "visual": "🪁",
+      "visual_caption": "A kite",
+      "explanation": "The correct answer is kite.",
+      "chapter": "Unit 5 • In a Toy Store"
     }
   ]
 }

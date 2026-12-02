@@ -9,174 +9,267 @@
       "example": "Flip Horizontal membalik gambar ke arah mendatar. Resize mengubah ukuran, bukan memotong gambar.",
       "question_bank": [
         {
-          "type": "fill",
-          "question": "Isilah dengan jawaban yang tepat: Resize digunakan untuk ...",
-          "answer": "mengubah ukuran gambar",
-          "explanation": "Jawaban yang tepat: mengubah ukuran gambar. Pelajari kembali bagian Bab 1 • Efek Gambar dan Memotong."
-        },
-        {
-          "type": "fill",
-          "question": "Lengkapi jawaban berdasarkan materi: Efek rotate digunakan untuk ...",
-          "answer": "memutar gambar",
-          "explanation": "Jawaban yang tepat: memutar gambar. Pelajari kembali bagian Bab 1 • Efek Gambar dan Memotong."
-        },
-        {
           "type": "mc",
-          "question": "Untuk menguji pemahamanmu, Skew membuat gambar menjadi ...",
-          "answer": "miring",
+          "question": "Perhatikan dua gambar segitiga berikut. Gambar kanan merupakan hasil ....",
           "options": [
-            "miring",
-            "terhapus",
-            "berwarna"
+            "Flip horizontal",
+            "Rotate 90°",
+            "Resize"
           ],
-          "explanation": "Ingat kembali materi Bab 1 • Efek Gambar dan Memotong. Jawaban yang tepat adalah: miring."
-        },
-        {
-          "type": "fill",
-          "question": "Tulis istilah atau jawaban yang paling tepat: Ikon Select digunakan untuk ...",
-          "answer": "memilih bagian gambar",
-          "explanation": "Jawaban yang tepat: memilih bagian gambar. Pelajari kembali bagian Bab 1 • Efek Gambar dan Memotong."
-        },
-        {
-          "type": "fill",
-          "question": "Tulis istilah atau jawaban yang paling tepat: Resize digunakan untuk ...",
-          "answer": "mengubah ukuran gambar",
-          "explanation": "Jawaban yang tepat: mengubah ukuran gambar. Pelajari kembali bagian Bab 1 • Efek Gambar dan Memotong."
-        },
-        {
-          "type": "fill",
-          "question": "Tuliskan jawaban singkat untuk pertanyaan berikut: Skew membuat gambar menjadi ...",
-          "answer": "miring",
-          "explanation": "Jawaban yang tepat: miring. Pelajari kembali bagian Bab 1 • Efek Gambar dan Memotong."
+          "answer": "Flip horizontal",
+          "visual": "🔺  ↔️  ◀️",
+          "visual_caption": "Bentuk dibalik ke arah berlawanan",
+          "explanation": "Jawaban yang tepat: Flip horizontal."
         },
         {
           "type": "mc",
-          "question": "Pilih jawaban yang paling tepat: Resize digunakan untuk ...",
-          "answer": "mengubah ukuran gambar",
+          "question": "Jika gambar diputar seperempat putaran ke kanan, efek yang digunakan adalah ....",
           "options": [
+            "Flip vertical",
+            "Rotate 90°",
+            "Skew"
+          ],
+          "answer": "Rotate 90°",
+          "visual": "🖼️ ↻",
+          "visual_caption": "Arah gambar berubah karena diputar",
+          "explanation": "Jawaban yang tepat: Rotate 90°."
+        },
+        {
+          "type": "mc",
+          "question": "Rani ingin membuat foto menjadi lebih kecil tanpa memotong bagian gambar. Ia memilih ....",
+          "options": [
+            "Crop",
+            "Resize",
+            "Eraser"
+          ],
+          "answer": "Resize",
+          "visual": "🖼️  ➜  ▫️",
+          "visual_caption": "Ukuran gambar berubah, seluruh gambar tetap ada",
+          "explanation": "Jawaban yang tepat: Resize."
+        },
+        {
+          "type": "mc",
+          "question": "Gambar tampak condong seperti jajaran genjang. Efek yang mungkin digunakan adalah ....",
+          "options": [
+            "Skew",
+            "Rotate",
+            "Fill"
+          ],
+          "answer": "Skew",
+          "visual": "🟦  ➜  ▱",
+          "visual_caption": "Skew membuat gambar tampak miring atau condong",
+          "explanation": "Jawaban yang tepat: Skew."
+        },
+        {
+          "type": "mc",
+          "question": "Perhatikan ikon gunting. Perintah yang paling sesuai untuk mengambil bagian gambar terpilih adalah ....",
+          "options": [
+            "Cut",
+            "Rotate",
+            "Resize"
+          ],
+          "answer": "Cut",
+          "visual": "✂️",
+          "visual_caption": "Cut memotong/mengambil bagian yang dipilih",
+          "explanation": "Jawaban yang tepat: Cut."
+        },
+        {
+          "type": "mc",
+          "question": "Untuk memilih bagian gambar berbentuk bebas, alat yang sesuai adalah ....",
+          "options": [
+            "Free-form selection",
+            "Text",
+            "Magnifier"
+          ],
+          "answer": "Free-form selection",
+          "visual": "🖱️〰️",
+          "visual_caption": "Free-form selection memilih area dengan bentuk bebas",
+          "explanation": "Jawaban yang tepat: Free-form selection."
+        },
+        {
+          "type": "mc",
+          "question": "Bima ingin menyisakan hanya bagian tengah foto dan membuang pinggirnya. Ia menggunakan ....",
+          "options": [
+            "Crop",
+            "Skew",
+            "Flip"
+          ],
+          "answer": "Crop",
+          "visual": "🖼️ ⬚ ✂️",
+          "visual_caption": "Crop memotong bagian tepi sehingga area yang diinginkan tersisa",
+          "explanation": "Jawaban yang tepat: Crop."
+        },
+        {
+          "type": "mc",
+          "question": "Apa perbedaan utama Resize dan Crop?",
+          "options": [
+            "Resize mengubah ukuran; Crop membuang bagian tepi",
+            "Resize memutar; Crop mewarnai",
+            "Keduanya selalu menghapus seluruh gambar"
+          ],
+          "answer": "Resize mengubah ukuran; Crop membuang bagian tepi",
+          "visual": "↔️ Resize   ✂️ Crop",
+          "visual_caption": "Resize mengubah ukuran keseluruhan gambar, sedangkan Crop memotong bagian gambar",
+          "explanation": "Jawaban yang tepat: Resize mengubah ukuran; Crop membuang bagian tepi."
+        },
+        {
+          "type": "mc",
+          "question": "Setelah menyeleksi gambar, Dito ingin memindahkan hasil potongan ke tempat lain. Urutan perintah yang tepat adalah ....",
+          "options": [
+            "Cut lalu Paste",
+            "Rotate lalu Skew",
+            "Fill lalu Eraser"
+          ],
+          "answer": "Cut lalu Paste",
+          "visual": "✂️  ➜  📋",
+          "visual_caption": "Cut mengambil bagian terpilih dan Paste menempelkan hasilnya",
+          "explanation": "Jawaban yang tepat: Cut lalu Paste."
+        },
+        {
+          "type": "mc",
+          "question": "Perhatikan bentuk sebelum dan sesudah. Sisi gambar tampak miring, tetapi tidak sekadar diputar. Efeknya adalah ....",
+          "options": [
+            "Skew",
+            "Flip",
+            "Crop"
+          ],
+          "answer": "Skew",
+          "visual": "🟦  ➜  ▱",
+          "visual_caption": "Skew mengubah kemiringan/condong gambar",
+          "explanation": "Jawaban yang tepat: Skew."
+        },
+        {
+          "type": "fill",
+          "question": "Apa nama efek untuk membalik gambar seperti bayangan cermin?",
+          "answer": "Flip",
+          "accepted_answers": [
+            "flip",
+            "membalik",
+            "efek flip"
+          ],
+          "visual": "🪞 ↔️",
+          "visual_caption": "Membalik gambar seperti cermin",
+          "explanation": "Jawaban yang tepat: Flip."
+        },
+        {
+          "type": "fill",
+          "question": "Apa nama perintah untuk memutar gambar?",
+          "answer": "Rotate",
+          "accepted_answers": [
+            "rotate",
+            "rotasi",
+            "memutar"
+          ],
+          "visual": "🔄",
+          "visual_caption": "Rotate berarti memutar gambar",
+          "explanation": "Jawaban yang tepat: Rotate."
+        },
+        {
+          "type": "fill",
+          "question": "Apa fungsi Resize pada gambar?",
+          "answer": "Mengubah ukuran gambar",
+          "accepted_answers": [
             "mengubah ukuran gambar",
-            "mewarnai gambar",
-            "menulis teks"
+            "mengubah ukuran",
+            "memperbesar atau memperkecil gambar",
+            "memperkecil atau memperbesar ukuran gambar"
           ],
-          "explanation": "Ingat kembali materi Bab 1 • Efek Gambar dan Memotong. Jawaban yang tepat adalah: mengubah ukuran gambar."
+          "visual": "↕️ 🖼️",
+          "visual_caption": "Resize digunakan untuk memperbesar atau memperkecil ukuran",
+          "explanation": "Jawaban yang tepat: Mengubah ukuran gambar."
         },
         {
           "type": "fill",
-          "question": "Lengkapi jawaban berdasarkan materi: Skew membuat gambar menjadi ...",
-          "answer": "miring",
-          "explanation": "Jawaban yang tepat: miring. Pelajari kembali bagian Bab 1 • Efek Gambar dan Memotong."
+          "question": "Efek apa yang membuat gambar tampak miring atau condong?",
+          "answer": "Skew",
+          "accepted_answers": [
+            "skew",
+            "memiringkan gambar",
+            "membuat gambar miring"
+          ],
+          "visual": "📐 ▱",
+          "visual_caption": "Skew membuat gambar tampak condong",
+          "explanation": "Jawaban yang tepat: Skew."
         },
         {
           "type": "fill",
-          "question": "Jawablah tanpa melihat catatan: Resize digunakan untuk ...",
-          "answer": "mengubah ukuran gambar",
-          "explanation": "Jawaban yang tepat: mengubah ukuran gambar. Pelajari kembali bagian Bab 1 • Efek Gambar dan Memotong."
-        },
-        {
-          "type": "mc",
-          "question": "Bacalah dengan teliti, lalu jawab: Efek rotate digunakan untuk ...",
-          "answer": "memutar gambar",
-          "options": [
-            "membalik gambar",
-            "memutar gambar",
-            "menghapus gambar"
+          "question": "Apa nama perintah untuk memotong bagian gambar yang tidak diperlukan?",
+          "answer": "Crop",
+          "accepted_answers": [
+            "crop",
+            "memotong gambar",
+            "pemotongan gambar"
           ],
-          "explanation": "Ingat kembali materi Bab 1 • Efek Gambar dan Memotong. Jawaban yang tepat adalah: memutar gambar."
+          "visual": "✂️ 🖼️",
+          "visual_caption": "Crop digunakan untuk memotong bagian gambar",
+          "explanation": "Jawaban yang tepat: Crop."
         },
         {
-          "type": "mc",
-          "question": "Manakah jawaban yang benar untuk soal berikut? Resize digunakan untuk ...",
-          "answer": "mengubah ukuran gambar",
-          "options": [
-            "mengubah ukuran gambar",
-            "mewarnai gambar",
-            "menulis teks"
-          ],
-          "explanation": "Ingat kembali materi Bab 1 • Efek Gambar dan Memotong. Jawaban yang tepat adalah: mengubah ukuran gambar."
-        },
-        {
-          "type": "mc",
-          "question": "Perhatikan materi pada bab ini. Resize digunakan untuk ...",
-          "answer": "mengubah ukuran gambar",
-          "options": [
-            "mengubah ukuran gambar",
-            "mewarnai gambar",
-            "menulis teks"
-          ],
-          "explanation": "Ingat kembali materi Bab 1 • Efek Gambar dan Memotong. Jawaban yang tepat adalah: mengubah ukuran gambar."
-        },
-        {
-          "type": "mc",
-          "question": "Manakah jawaban yang benar untuk soal berikut? Efek rotate digunakan untuk ...",
-          "answer": "memutar gambar",
-          "options": [
-            "membalik gambar",
-            "memutar gambar",
-            "menghapus gambar"
-          ],
-          "explanation": "Ingat kembali materi Bab 1 • Efek Gambar dan Memotong. Jawaban yang tepat adalah: memutar gambar."
-        },
-        {
-          "type": "mc",
-          "question": "Bacalah dengan teliti, lalu jawab: Skew membuat gambar menjadi ...",
-          "answer": "miring",
-          "options": [
-            "miring",
-            "terhapus",
-            "berwarna"
-          ],
-          "explanation": "Ingat kembali materi Bab 1 • Efek Gambar dan Memotong. Jawaban yang tepat adalah: miring."
-        },
-        {
-          "type": "mc",
-          "question": "Perhatikan materi pada bab ini. Ikon Select digunakan untuk ...",
-          "answer": "memilih bagian gambar",
-          "options": [
+          "type": "fill",
+          "question": "Apa fungsi Select pada Paint?",
+          "answer": "Memilih bagian gambar",
+          "accepted_answers": [
             "memilih bagian gambar",
-            "menghapus semua gambar",
-            "memperbesar layar"
+            "menyeleksi bagian gambar",
+            "memilih area gambar"
           ],
-          "explanation": "Ingat kembali materi Bab 1 • Efek Gambar dan Memotong. Jawaban yang tepat adalah: memilih bagian gambar."
+          "visual": "🖱️ ▧",
+          "visual_caption": "Select digunakan untuk memilih area gambar",
+          "explanation": "Jawaban yang tepat: Memilih bagian gambar."
         },
         {
           "type": "fill",
-          "question": "Isilah dengan jawaban yang tepat: Ikon Select digunakan untuk ...",
-          "answer": "memilih bagian gambar",
-          "explanation": "Jawaban yang tepat: memilih bagian gambar. Pelajari kembali bagian Bab 1 • Efek Gambar dan Memotong."
-        },
-        {
-          "type": "mc",
-          "question": "Pilih jawaban yang paling tepat: Efek rotate digunakan untuk ...",
-          "answer": "memutar gambar",
-          "options": [
-            "membalik gambar",
-            "memutar gambar",
-            "menghapus gambar"
+          "question": "Apa fungsi Paste setelah kita melakukan Cut?",
+          "answer": "Menempelkan hasil potongan",
+          "accepted_answers": [
+            "menempelkan hasil potongan",
+            "menempelkan bagian yang dipotong",
+            "menempelkan hasil cut"
           ],
-          "explanation": "Ingat kembali materi Bab 1 • Efek Gambar dan Memotong. Jawaban yang tepat adalah: memutar gambar."
+          "visual": "📋 ➜ 🖼️",
+          "visual_caption": "Paste menempelkan bagian yang sudah dipotong/disalin",
+          "explanation": "Jawaban yang tepat: Menempelkan hasil potongan."
         },
         {
           "type": "fill",
-          "question": "Tuliskan jawaban singkat untuk pertanyaan berikut: Ikon Select digunakan untuk ...",
-          "answer": "memilih bagian gambar",
-          "explanation": "Jawaban yang tepat: memilih bagian gambar. Pelajari kembali bagian Bab 1 • Efek Gambar dan Memotong."
-        },
-        {
-          "type": "mc",
-          "question": "Untuk menguji pemahamanmu, Ikon Select digunakan untuk ...",
-          "answer": "memilih bagian gambar",
-          "options": [
-            "memilih bagian gambar",
-            "menghapus semua gambar",
-            "memperbesar layar"
+          "question": "Jika ingin mengambil area dengan bentuk bebas, pilih ....",
+          "answer": "Free-form selection",
+          "accepted_answers": [
+            "free-form selection",
+            "seleksi bentuk bebas",
+            "pilihan bentuk bebas"
           ],
-          "explanation": "Ingat kembali materi Bab 1 • Efek Gambar dan Memotong. Jawaban yang tepat adalah: memilih bagian gambar."
+          "visual": "〰️ 🖱️",
+          "visual_caption": "Free-form selection untuk memilih area dengan bentuk bebas",
+          "explanation": "Jawaban yang tepat: Free-form selection."
         },
         {
           "type": "fill",
-          "question": "Jawablah tanpa melihat catatan: Efek rotate digunakan untuk ...",
-          "answer": "memutar gambar",
-          "explanation": "Jawaban yang tepat: memutar gambar. Pelajari kembali bagian Bab 1 • Efek Gambar dan Memotong."
+          "question": "Apa yang berubah saat gambar di-rotate?",
+          "answer": "Arah atau posisi putaran gambar",
+          "accepted_answers": [
+            "arah atau posisi putaran gambar",
+            "arah gambar",
+            "posisi putaran gambar",
+            "arah gambar berubah"
+          ],
+          "visual": "🔄",
+          "visual_caption": "Rotate mengubah arah putaran gambar",
+          "explanation": "Jawaban yang tepat: Arah atau posisi putaran gambar."
+        },
+        {
+          "type": "fill",
+          "question": "Apa perbedaan Crop dan Resize? Sebutkan singkat.",
+          "answer": "Crop memotong bagian gambar, Resize mengubah ukuran gambar",
+          "accepted_answers": [
+            "crop memotong bagian gambar resize mengubah ukuran gambar",
+            "crop memotong gambar resize mengubah ukuran",
+            "crop membuang bagian gambar resize memperbesar atau memperkecil gambar",
+            "crop memotong resize mengubah ukuran"
+          ],
+          "visual": "✂️  ↔️",
+          "visual_caption": "Crop membuang bagian yang tidak diperlukan, sedangkan Resize mengubah ukuran gambar",
+          "explanation": "Jawaban yang tepat: Crop memotong bagian gambar, Resize mengubah ukuran gambar."
         }
       ]
     },
@@ -186,478 +279,696 @@
       "example": "Gunakan Eraser untuk menghapus bagian yang salah. Gunakan Text untuk menambahkan nama pada gambar.",
       "question_bank": [
         {
-          "type": "fill",
-          "question": "Jawablah tanpa melihat catatan: Ikon Eraser digunakan untuk ...",
-          "answer": "menghapus gambar",
-          "explanation": "Jawaban yang tepat: menghapus gambar. Pelajari kembali bagian Bab 2 • Ikon Paint."
-        },
-        {
-          "type": "fill",
-          "question": "Tuliskan jawaban singkat untuk pertanyaan berikut: Ikon Text digunakan untuk ...",
-          "answer": "menulis teks",
-          "explanation": "Jawaban yang tepat: menulis teks. Pelajari kembali bagian Bab 2 • Ikon Paint."
-        },
-        {
-          "type": "fill",
-          "question": "Tulis istilah atau jawaban yang paling tepat: Ikon Text digunakan untuk ...",
-          "answer": "menulis teks",
-          "explanation": "Jawaban yang tepat: menulis teks. Pelajari kembali bagian Bab 2 • Ikon Paint."
-        },
-        {
-          "type": "fill",
-          "question": "Isilah dengan jawaban yang tepat: Ikon Text digunakan untuk ...",
-          "answer": "menulis teks",
-          "explanation": "Jawaban yang tepat: menulis teks. Pelajari kembali bagian Bab 2 • Ikon Paint."
+          "type": "mc",
+          "question": "Lihat ikon ember cat. Ikon ini digunakan untuk ....",
+          "options": [
+            "Mengisi area dengan warna",
+            "Menghapus gambar",
+            "Memperbesar tampilan"
+          ],
+          "answer": "Mengisi area dengan warna",
+          "visual": "🪣🎨",
+          "visual_caption": "Ikon Fill with color/ember cat mengisi area tertutup dengan warna",
+          "explanation": "Jawaban yang tepat: Mengisi area dengan warna."
         },
         {
           "type": "mc",
-          "question": "Manakah jawaban yang benar untuk soal berikut? Ikon Magnifier digunakan untuk ...",
-          "answer": "memperbesar tampilan",
+          "question": "Ikon penghapus pada Paint digunakan untuk ....",
           "options": [
-            "mewarnai",
+            "Menghapus bagian gambar",
+            "Memutar gambar",
+            "Menulis teks"
+          ],
+          "answer": "Menghapus bagian gambar",
+          "visual": "🧽",
+          "visual_caption": "Eraser menghapus bagian gambar",
+          "explanation": "Jawaban yang tepat: Menghapus bagian gambar."
+        },
+        {
+          "type": "mc",
+          "question": "Farel ingin melihat bagian gambar lebih dekat. Ia memilih ikon ....",
+          "options": [
+            "Magnifier",
+            "Text",
+            "Eraser"
+          ],
+          "answer": "Magnifier",
+          "visual": "🔍",
+          "visual_caption": "Magnifier memperbesar tampilan untuk melihat detail",
+          "explanation": "Jawaban yang tepat: Magnifier."
+        },
+        {
+          "type": "mc",
+          "question": "Ikon huruf A pada Paint biasanya digunakan untuk ....",
+          "options": [
+            "Menambahkan tulisan",
+            "Menghapus warna",
+            "Memotong gambar"
+          ],
+          "answer": "Menambahkan tulisan",
+          "visual": "🔤 A",
+          "visual_caption": "Text digunakan untuk menambahkan teks pada gambar",
+          "explanation": "Jawaban yang tepat: Menambahkan tulisan."
+        },
+        {
+          "type": "mc",
+          "question": "Perhatikan ikon pensil. Alat ini digunakan untuk ....",
+          "options": [
+            "Menggambar garis bebas",
+            "Mengisi seluruh area",
+            "Memperbesar tampilan"
+          ],
+          "answer": "Menggambar garis bebas",
+          "visual": "✏️",
+          "visual_caption": "Pencil digunakan untuk menggambar garis bebas",
+          "explanation": "Jawaban yang tepat: Menggambar garis bebas."
+        },
+        {
+          "type": "mc",
+          "question": "Jika ingin mewarnai area tertutup dengan satu warna, pilih ....",
+          "options": [
+            "Fill with color",
+            "Magnifier",
+            "Text"
+          ],
+          "answer": "Fill with color",
+          "visual": "🪣",
+          "visual_caption": "Fill with color mengisi area dengan warna pilihan",
+          "explanation": "Jawaban yang tepat: Fill with color."
+        },
+        {
+          "type": "mc",
+          "question": "Ikon mana yang tepat untuk menghapus coretan yang salah?",
+          "options": [
+            "Eraser",
+            "Text",
+            "Pencil"
+          ],
+          "answer": "Eraser",
+          "visual": "🧽 ❌",
+          "visual_caption": "Eraser menghapus bagian gambar",
+          "explanation": "Jawaban yang tepat: Eraser."
+        },
+        {
+          "type": "mc",
+          "question": "Ikon mana yang membantu melihat detail kecil pada gambar?",
+          "options": [
+            "Magnifier",
+            "Fill",
+            "Rotate"
+          ],
+          "answer": "Magnifier",
+          "visual": "🔍 🔎",
+          "visual_caption": "Magnifier memperbesar tampilan gambar",
+          "explanation": "Jawaban yang tepat: Magnifier."
+        },
+        {
+          "type": "mc",
+          "question": "Nina ingin menulis judul 'KUCING' pada gambarnya. Alat yang digunakan adalah ....",
+          "options": [
+            "Text",
+            "Eraser",
+            "Resize"
+          ],
+          "answer": "Text",
+          "visual": "🖼️ + Aa",
+          "visual_caption": "Text menambahkan tulisan pada gambar",
+          "explanation": "Jawaban yang tepat: Text."
+        },
+        {
+          "type": "mc",
+          "question": "Saat memakai Text, Farel dapat mengetik tulisan di dalam ....",
+          "options": [
+            "Kotak teks",
+            "Penghapus",
+            "Palet warna"
+          ],
+          "answer": "Kotak teks",
+          "visual": "🅰️ ▭",
+          "visual_caption": "Tulisan diketik di area/kotak teks",
+          "explanation": "Jawaban yang tepat: Kotak teks."
+        },
+        {
+          "type": "fill",
+          "question": "Apa fungsi ikon Fill with color atau ember cat?",
+          "answer": "Mengisi area dengan warna",
+          "accepted_answers": [
+            "mengisi area dengan warna",
+            "memberi warna pada area tertutup",
+            "mewarnai area tertutup",
+            "mengisi bidang dengan warna"
+          ],
+          "visual": "🪣🎨",
+          "visual_caption": "Fill with color mengisi area tertutup dengan warna yang dipilih",
+          "explanation": "Jawaban yang tepat: Mengisi area dengan warna."
+        },
+        {
+          "type": "fill",
+          "question": "Apa nama ikon untuk menghapus bagian gambar?",
+          "answer": "Eraser",
+          "accepted_answers": [
+            "eraser",
+            "penghapus",
+            "ikon penghapus"
+          ],
+          "visual": "🧽",
+          "visual_caption": "Eraser berarti penghapus",
+          "explanation": "Jawaban yang tepat: Eraser."
+        },
+        {
+          "type": "fill",
+          "question": "Apa fungsi ikon Magnifier?",
+          "answer": "Memperbesar tampilan gambar",
+          "accepted_answers": [
+            "memperbesar tampilan gambar",
             "memperbesar tampilan",
-            "memotong"
+            "melihat gambar lebih dekat",
+            "memperbesar untuk melihat detail"
           ],
-          "explanation": "Ingat kembali materi Bab 2 • Ikon Paint. Jawaban yang tepat adalah: memperbesar tampilan."
-        },
-        {
-          "type": "mc",
-          "question": "Bacalah dengan teliti, lalu jawab: Ikon Eraser digunakan untuk ...",
-          "answer": "menghapus gambar",
-          "options": [
-            "menghapus gambar",
-            "memperbesar gambar",
-            "menulis teks"
-          ],
-          "explanation": "Ingat kembali materi Bab 2 • Ikon Paint. Jawaban yang tepat adalah: menghapus gambar."
-        },
-        {
-          "type": "mc",
-          "question": "Untuk menguji pemahamanmu, Ikon Text digunakan untuk ...",
-          "answer": "menulis teks",
-          "options": [
-            "memutar gambar",
-            "menulis teks",
-            "menghapus gambar"
-          ],
-          "explanation": "Ingat kembali materi Bab 2 • Ikon Paint. Jawaban yang tepat adalah: menulis teks."
+          "visual": "🔍",
+          "visual_caption": "Magnifier membantu melihat detail dengan tampilan lebih besar",
+          "explanation": "Jawaban yang tepat: Memperbesar tampilan gambar."
         },
         {
           "type": "fill",
-          "question": "Isilah dengan jawaban yang tepat: Ikon Magnifier digunakan untuk ...",
-          "answer": "memperbesar tampilan",
-          "explanation": "Jawaban yang tepat: memperbesar tampilan. Pelajari kembali bagian Bab 2 • Ikon Paint."
+          "question": "Apa fungsi ikon Text?",
+          "answer": "Menambahkan tulisan pada gambar",
+          "accepted_answers": [
+            "menambahkan tulisan pada gambar",
+            "menulis teks pada gambar",
+            "menambahkan teks",
+            "menulis"
+          ],
+          "visual": "🔤 A",
+          "visual_caption": "Text digunakan untuk menambahkan tulisan",
+          "explanation": "Jawaban yang tepat: Menambahkan tulisan pada gambar."
         },
         {
           "type": "fill",
-          "question": "Tuliskan jawaban singkat untuk pertanyaan berikut: Ikon Fill digunakan untuk ...",
-          "answer": "memberi warna pada area",
-          "explanation": "Jawaban yang tepat: memberi warna pada area. Pelajari kembali bagian Bab 2 • Ikon Paint."
-        },
-        {
-          "type": "mc",
-          "question": "Perhatikan materi pada bab ini. Ikon Text digunakan untuk ...",
-          "answer": "menulis teks",
-          "options": [
-            "memutar gambar",
-            "menulis teks",
-            "menghapus gambar"
+          "question": "Apa fungsi ikon Pencil?",
+          "answer": "Menggambar garis bebas",
+          "accepted_answers": [
+            "menggambar garis bebas",
+            "membuat garis",
+            "menggambar dengan pensil"
           ],
-          "explanation": "Ingat kembali materi Bab 2 • Ikon Paint. Jawaban yang tepat adalah: menulis teks."
-        },
-        {
-          "type": "mc",
-          "question": "Manakah jawaban yang benar untuk soal berikut? Ikon Eraser digunakan untuk ...",
-          "answer": "menghapus gambar",
-          "options": [
-            "menghapus gambar",
-            "memperbesar gambar",
-            "menulis teks"
-          ],
-          "explanation": "Ingat kembali materi Bab 2 • Ikon Paint. Jawaban yang tepat adalah: menghapus gambar."
-        },
-        {
-          "type": "mc",
-          "question": "Bacalah dengan teliti, lalu jawab: Ikon Fill digunakan untuk ...",
-          "answer": "memberi warna pada area",
-          "options": [
-            "memberi warna pada area",
-            "memotong gambar",
-            "memperbesar gambar"
-          ],
-          "explanation": "Ingat kembali materi Bab 2 • Ikon Paint. Jawaban yang tepat adalah: memberi warna pada area."
+          "visual": "✏️",
+          "visual_caption": "Pencil digunakan untuk menggambar garis bebas",
+          "explanation": "Jawaban yang tepat: Menggambar garis bebas."
         },
         {
           "type": "fill",
-          "question": "Lengkapi jawaban berdasarkan materi: Ikon Eraser digunakan untuk ...",
-          "answer": "menghapus gambar",
-          "explanation": "Jawaban yang tepat: menghapus gambar. Pelajari kembali bagian Bab 2 • Ikon Paint."
-        },
-        {
-          "type": "mc",
-          "question": "Pilih jawaban yang paling tepat: Ikon Eraser digunakan untuk ...",
-          "answer": "menghapus gambar",
-          "options": [
-            "menghapus gambar",
-            "memperbesar gambar",
-            "menulis teks"
+          "question": "Apa nama alat untuk memberi warna pada area tertutup?",
+          "answer": "Fill with color",
+          "accepted_answers": [
+            "fill with color",
+            "fill",
+            "ember cat",
+            "ikon ember cat"
           ],
-          "explanation": "Ingat kembali materi Bab 2 • Ikon Paint. Jawaban yang tepat adalah: menghapus gambar."
-        },
-        {
-          "type": "mc",
-          "question": "Perhatikan materi pada bab ini. Ikon Magnifier digunakan untuk ...",
-          "answer": "memperbesar tampilan",
-          "options": [
-            "mewarnai",
-            "memperbesar tampilan",
-            "memotong"
-          ],
-          "explanation": "Ingat kembali materi Bab 2 • Ikon Paint. Jawaban yang tepat adalah: memperbesar tampilan."
+          "visual": "🪣",
+          "visual_caption": "Fill with color mengisi area tertutup dengan warna",
+          "explanation": "Jawaban yang tepat: Fill with color."
         },
         {
           "type": "fill",
-          "question": "Jawablah tanpa melihat catatan: Ikon Magnifier digunakan untuk ...",
-          "answer": "memperbesar tampilan",
-          "explanation": "Jawaban yang tepat: memperbesar tampilan. Pelajari kembali bagian Bab 2 • Ikon Paint."
-        },
-        {
-          "type": "mc",
-          "question": "Untuk menguji pemahamanmu, Ikon Fill digunakan untuk ...",
-          "answer": "memberi warna pada area",
-          "options": [
-            "memberi warna pada area",
-            "memotong gambar",
-            "memperbesar gambar"
+          "question": "Jika ingin menghapus satu bagian kecil dari gambar, alat apa yang dipilih?",
+          "answer": "Eraser",
+          "accepted_answers": [
+            "eraser",
+            "penghapus"
           ],
-          "explanation": "Ingat kembali materi Bab 2 • Ikon Paint. Jawaban yang tepat adalah: memberi warna pada area."
+          "visual": "🧽",
+          "visual_caption": "Eraser menghapus bagian yang terkena alat",
+          "explanation": "Jawaban yang tepat: Eraser."
         },
         {
           "type": "fill",
-          "question": "Tulis istilah atau jawaban yang paling tepat: Ikon Magnifier digunakan untuk ...",
-          "answer": "memperbesar tampilan",
-          "explanation": "Jawaban yang tepat: memperbesar tampilan. Pelajari kembali bagian Bab 2 • Ikon Paint."
-        },
-        {
-          "type": "mc",
-          "question": "Pilih jawaban yang paling tepat: Ikon Magnifier digunakan untuk ...",
-          "answer": "memperbesar tampilan",
-          "options": [
-            "mewarnai",
-            "memperbesar tampilan",
-            "memotong"
+          "question": "Jika gambar diperbesar agar detailnya terlihat, ikon apa yang digunakan?",
+          "answer": "Magnifier",
+          "accepted_answers": [
+            "magnifier",
+            "kaca pembesar",
+            "ikon kaca pembesar"
           ],
-          "explanation": "Ingat kembali materi Bab 2 • Ikon Paint. Jawaban yang tepat adalah: memperbesar tampilan."
+          "visual": "🔍",
+          "visual_caption": "Magnifier adalah kaca pembesar",
+          "explanation": "Jawaban yang tepat: Magnifier."
         },
         {
           "type": "fill",
-          "question": "Lengkapi jawaban berdasarkan materi: Ikon Fill digunakan untuk ...",
-          "answer": "memberi warna pada area",
-          "explanation": "Jawaban yang tepat: memberi warna pada area. Pelajari kembali bagian Bab 2 • Ikon Paint."
+          "question": "Di Paint, ikon huruf A digunakan untuk membuat ....",
+          "answer": "Tulisan",
+          "accepted_answers": [
+            "tulisan",
+            "teks",
+            "kata-kata"
+          ],
+          "visual": "🔤 A",
+          "visual_caption": "Ikon Text menambahkan teks",
+          "explanation": "Jawaban yang tepat: Tulisan."
+        },
+        {
+          "type": "fill",
+          "question": "Apa yang sebaiknya dilakukan setelah memilih ikon Text?",
+          "answer": "Klik area gambar lalu ketik tulisan",
+          "accepted_answers": [
+            "klik area gambar lalu ketik tulisan",
+            "klik gambar lalu mengetik",
+            "membuat kotak teks lalu mengetik",
+            "klik area kerja dan mengetik teks"
+          ],
+          "visual": "🖼️ ➜ A",
+          "visual_caption": "Buat area teks pada gambar, kemudian ketik tulisan",
+          "explanation": "Jawaban yang tepat: Klik area gambar lalu ketik tulisan."
         }
       ]
     }
   ],
   "semester_exam": [
     {
-      "type": "fill",
-      "question": "Isilah dengan jawaban yang tepat: Ikon Text digunakan untuk ...",
-      "answer": "menulis teks",
-      "options": null,
-      "explanation": "Jawaban yang tepat: menulis teks. Pelajari kembali bagian Bab 2 • Ikon Paint.",
-      "chapter": "Bab 2 • Ikon Paint"
-    },
-    {
       "type": "mc",
-      "question": "Untuk menguji pemahamanmu, Ikon Text digunakan untuk ...",
-      "answer": "menulis teks",
+      "question": "Jika ingin mewarnai area tertutup dengan satu warna, pilih ....",
       "options": [
-        "memutar gambar",
-        "menulis teks",
-        "menghapus gambar"
+        "Fill with color",
+        "Magnifier",
+        "Text"
       ],
-      "explanation": "Ingat kembali materi Bab 2 • Ikon Paint. Jawaban yang tepat adalah: menulis teks.",
-      "chapter": "Bab 2 • Ikon Paint"
-    },
-    {
-      "type": "fill",
-      "question": "Isilah dengan jawaban yang tepat: Ikon Magnifier digunakan untuk ...",
-      "answer": "memperbesar tampilan",
-      "options": null,
-      "explanation": "Jawaban yang tepat: memperbesar tampilan. Pelajari kembali bagian Bab 2 • Ikon Paint.",
+      "answer": "Fill with color",
+      "visual": "🪣",
+      "visual_caption": "Fill with color mengisi area dengan warna pilihan",
+      "explanation": "Jawaban yang tepat: Fill with color.",
       "chapter": "Bab 2 • Ikon Paint"
     },
     {
       "type": "mc",
-      "question": "Manakah jawaban yang benar untuk soal berikut? Ikon Magnifier digunakan untuk ...",
-      "answer": "memperbesar tampilan",
+      "question": "Ikon huruf A pada Paint biasanya digunakan untuk ....",
       "options": [
-        "mewarnai",
-        "memperbesar tampilan",
-        "memotong"
+        "Menambahkan tulisan",
+        "Menghapus warna",
+        "Memotong gambar"
       ],
-      "explanation": "Ingat kembali materi Bab 2 • Ikon Paint. Jawaban yang tepat adalah: memperbesar tampilan.",
+      "answer": "Menambahkan tulisan",
+      "visual": "🔤 A",
+      "visual_caption": "Text digunakan untuk menambahkan teks pada gambar",
+      "explanation": "Jawaban yang tepat: Menambahkan tulisan.",
       "chapter": "Bab 2 • Ikon Paint"
     },
     {
       "type": "fill",
-      "question": "Tuliskan jawaban singkat untuk pertanyaan berikut: Ikon Text digunakan untuk ...",
-      "answer": "menulis teks",
-      "options": null,
-      "explanation": "Jawaban yang tepat: menulis teks. Pelajari kembali bagian Bab 2 • Ikon Paint.",
-      "chapter": "Bab 2 • Ikon Paint"
-    },
-    {
-      "type": "mc",
-      "question": "Manakah jawaban yang benar untuk soal berikut? Efek rotate digunakan untuk ...",
-      "answer": "memutar gambar",
-      "options": [
-        "membalik gambar",
-        "memutar gambar",
-        "menghapus gambar"
-      ],
-      "explanation": "Ingat kembali materi Bab 1 • Efek Gambar dan Memotong. Jawaban yang tepat adalah: memutar gambar.",
-      "chapter": "Bab 1 • Efek Gambar dan Memotong"
-    },
-    {
-      "type": "fill",
-      "question": "Tulis istilah atau jawaban yang paling tepat: Ikon Select digunakan untuk ...",
-      "answer": "memilih bagian gambar",
-      "options": null,
-      "explanation": "Jawaban yang tepat: memilih bagian gambar. Pelajari kembali bagian Bab 1 • Efek Gambar dan Memotong.",
-      "chapter": "Bab 1 • Efek Gambar dan Memotong"
-    },
-    {
-      "type": "fill",
-      "question": "Tuliskan jawaban singkat untuk pertanyaan berikut: Ikon Fill digunakan untuk ...",
-      "answer": "memberi warna pada area",
-      "options": null,
-      "explanation": "Jawaban yang tepat: memberi warna pada area. Pelajari kembali bagian Bab 2 • Ikon Paint.",
-      "chapter": "Bab 2 • Ikon Paint"
-    },
-    {
-      "type": "mc",
-      "question": "Manakah jawaban yang benar untuk soal berikut? Ikon Eraser digunakan untuk ...",
-      "answer": "menghapus gambar",
-      "options": [
-        "menghapus gambar",
-        "memperbesar gambar",
-        "menulis teks"
-      ],
-      "explanation": "Ingat kembali materi Bab 2 • Ikon Paint. Jawaban yang tepat adalah: menghapus gambar.",
-      "chapter": "Bab 2 • Ikon Paint"
-    },
-    {
-      "type": "fill",
-      "question": "Tuliskan jawaban singkat untuk pertanyaan berikut: Skew membuat gambar menjadi ...",
-      "answer": "miring",
-      "options": null,
-      "explanation": "Jawaban yang tepat: miring. Pelajari kembali bagian Bab 1 • Efek Gambar dan Memotong.",
-      "chapter": "Bab 1 • Efek Gambar dan Memotong"
-    },
-    {
-      "type": "fill",
-      "question": "Tulis istilah atau jawaban yang paling tepat: Resize digunakan untuk ...",
-      "answer": "mengubah ukuran gambar",
-      "options": null,
-      "explanation": "Jawaban yang tepat: mengubah ukuran gambar. Pelajari kembali bagian Bab 1 • Efek Gambar dan Memotong.",
-      "chapter": "Bab 1 • Efek Gambar dan Memotong"
-    },
-    {
-      "type": "fill",
-      "question": "Tulis istilah atau jawaban yang paling tepat: Ikon Text digunakan untuk ...",
-      "answer": "menulis teks",
-      "options": null,
-      "explanation": "Jawaban yang tepat: menulis teks. Pelajari kembali bagian Bab 2 • Ikon Paint.",
-      "chapter": "Bab 2 • Ikon Paint"
-    },
-    {
-      "type": "fill",
-      "question": "Jawablah tanpa melihat catatan: Ikon Eraser digunakan untuk ...",
-      "answer": "menghapus gambar",
-      "options": null,
-      "explanation": "Jawaban yang tepat: menghapus gambar. Pelajari kembali bagian Bab 2 • Ikon Paint.",
-      "chapter": "Bab 2 • Ikon Paint"
-    },
-    {
-      "type": "fill",
-      "question": "Lengkapi jawaban berdasarkan materi: Ikon Eraser digunakan untuk ...",
-      "answer": "menghapus gambar",
-      "options": null,
-      "explanation": "Jawaban yang tepat: menghapus gambar. Pelajari kembali bagian Bab 2 • Ikon Paint.",
-      "chapter": "Bab 2 • Ikon Paint"
-    },
-    {
-      "type": "mc",
-      "question": "Bacalah dengan teliti, lalu jawab: Ikon Eraser digunakan untuk ...",
-      "answer": "menghapus gambar",
-      "options": [
-        "menghapus gambar",
-        "memperbesar gambar",
-        "menulis teks"
-      ],
-      "explanation": "Ingat kembali materi Bab 2 • Ikon Paint. Jawaban yang tepat adalah: menghapus gambar.",
-      "chapter": "Bab 2 • Ikon Paint"
-    },
-    {
-      "type": "fill",
-      "question": "Jawablah tanpa melihat catatan: Resize digunakan untuk ...",
-      "answer": "mengubah ukuran gambar",
-      "options": null,
-      "explanation": "Jawaban yang tepat: mengubah ukuran gambar. Pelajari kembali bagian Bab 1 • Efek Gambar dan Memotong.",
-      "chapter": "Bab 1 • Efek Gambar dan Memotong"
-    },
-    {
-      "type": "mc",
-      "question": "Perhatikan materi pada bab ini. Ikon Select digunakan untuk ...",
-      "answer": "memilih bagian gambar",
-      "options": [
+      "question": "Apa fungsi Select pada Paint?",
+      "answer": "Memilih bagian gambar",
+      "accepted_answers": [
         "memilih bagian gambar",
-        "menghapus semua gambar",
-        "memperbesar layar"
+        "menyeleksi bagian gambar",
+        "memilih area gambar"
       ],
-      "explanation": "Ingat kembali materi Bab 1 • Efek Gambar dan Memotong. Jawaban yang tepat adalah: memilih bagian gambar.",
+      "visual": "🖱️ ▧",
+      "visual_caption": "Select digunakan untuk memilih area gambar",
+      "explanation": "Jawaban yang tepat: Memilih bagian gambar.",
       "chapter": "Bab 1 • Efek Gambar dan Memotong"
     },
     {
       "type": "mc",
-      "question": "Untuk menguji pemahamanmu, Skew membuat gambar menjadi ...",
-      "answer": "miring",
+      "question": "Bima ingin menyisakan hanya bagian tengah foto dan membuang pinggirnya. Ia menggunakan ....",
       "options": [
-        "miring",
-        "terhapus",
-        "berwarna"
+        "Crop",
+        "Skew",
+        "Flip"
       ],
-      "explanation": "Ingat kembali materi Bab 1 • Efek Gambar dan Memotong. Jawaban yang tepat adalah: miring.",
+      "answer": "Crop",
+      "visual": "🖼️ ⬚ ✂️",
+      "visual_caption": "Crop memotong bagian tepi sehingga area yang diinginkan tersisa",
+      "explanation": "Jawaban yang tepat: Crop.",
       "chapter": "Bab 1 • Efek Gambar dan Memotong"
     },
     {
       "type": "mc",
-      "question": "Bacalah dengan teliti, lalu jawab: Ikon Fill digunakan untuk ...",
-      "answer": "memberi warna pada area",
+      "question": "Jika gambar diputar seperempat putaran ke kanan, efek yang digunakan adalah ....",
       "options": [
-        "memberi warna pada area",
+        "Flip vertical",
+        "Rotate 90°",
+        "Skew"
+      ],
+      "answer": "Rotate 90°",
+      "visual": "🖼️ ↻",
+      "visual_caption": "Arah gambar berubah karena diputar",
+      "explanation": "Jawaban yang tepat: Rotate 90°.",
+      "chapter": "Bab 1 • Efek Gambar dan Memotong"
+    },
+    {
+      "type": "fill",
+      "question": "Apa fungsi ikon Fill with color atau ember cat?",
+      "answer": "Mengisi area dengan warna",
+      "accepted_answers": [
+        "mengisi area dengan warna",
+        "memberi warna pada area tertutup",
+        "mewarnai area tertutup",
+        "mengisi bidang dengan warna"
+      ],
+      "visual": "🪣🎨",
+      "visual_caption": "Fill with color mengisi area tertutup dengan warna yang dipilih",
+      "explanation": "Jawaban yang tepat: Mengisi area dengan warna.",
+      "chapter": "Bab 2 • Ikon Paint"
+    },
+    {
+      "type": "mc",
+      "question": "Perhatikan ikon pensil. Alat ini digunakan untuk ....",
+      "options": [
+        "Menggambar garis bebas",
+        "Mengisi seluruh area",
+        "Memperbesar tampilan"
+      ],
+      "answer": "Menggambar garis bebas",
+      "visual": "✏️",
+      "visual_caption": "Pencil digunakan untuk menggambar garis bebas",
+      "explanation": "Jawaban yang tepat: Menggambar garis bebas.",
+      "chapter": "Bab 2 • Ikon Paint"
+    },
+    {
+      "type": "mc",
+      "question": "Gambar tampak condong seperti jajaran genjang. Efek yang mungkin digunakan adalah ....",
+      "options": [
+        "Skew",
+        "Rotate",
+        "Fill"
+      ],
+      "answer": "Skew",
+      "visual": "🟦  ➜  ▱",
+      "visual_caption": "Skew membuat gambar tampak miring atau condong",
+      "explanation": "Jawaban yang tepat: Skew.",
+      "chapter": "Bab 1 • Efek Gambar dan Memotong"
+    },
+    {
+      "type": "mc",
+      "question": "Farel ingin melihat bagian gambar lebih dekat. Ia memilih ikon ....",
+      "options": [
+        "Magnifier",
+        "Text",
+        "Eraser"
+      ],
+      "answer": "Magnifier",
+      "visual": "🔍",
+      "visual_caption": "Magnifier memperbesar tampilan untuk melihat detail",
+      "explanation": "Jawaban yang tepat: Magnifier.",
+      "chapter": "Bab 2 • Ikon Paint"
+    },
+    {
+      "type": "mc",
+      "question": "Ikon mana yang membantu melihat detail kecil pada gambar?",
+      "options": [
+        "Magnifier",
+        "Fill",
+        "Rotate"
+      ],
+      "answer": "Magnifier",
+      "visual": "🔍 🔎",
+      "visual_caption": "Magnifier memperbesar tampilan gambar",
+      "explanation": "Jawaban yang tepat: Magnifier.",
+      "chapter": "Bab 2 • Ikon Paint"
+    },
+    {
+      "type": "mc",
+      "question": "Untuk memilih bagian gambar berbentuk bebas, alat yang sesuai adalah ....",
+      "options": [
+        "Free-form selection",
+        "Text",
+        "Magnifier"
+      ],
+      "answer": "Free-form selection",
+      "visual": "🖱️〰️",
+      "visual_caption": "Free-form selection memilih area dengan bentuk bebas",
+      "explanation": "Jawaban yang tepat: Free-form selection.",
+      "chapter": "Bab 1 • Efek Gambar dan Memotong"
+    },
+    {
+      "type": "fill",
+      "question": "Apa fungsi ikon Text?",
+      "answer": "Menambahkan tulisan pada gambar",
+      "accepted_answers": [
+        "menambahkan tulisan pada gambar",
+        "menulis teks pada gambar",
+        "menambahkan teks",
+        "menulis"
+      ],
+      "visual": "🔤 A",
+      "visual_caption": "Text digunakan untuk menambahkan tulisan",
+      "explanation": "Jawaban yang tepat: Menambahkan tulisan pada gambar.",
+      "chapter": "Bab 2 • Ikon Paint"
+    },
+    {
+      "type": "mc",
+      "question": "Rani ingin membuat foto menjadi lebih kecil tanpa memotong bagian gambar. Ia memilih ....",
+      "options": [
+        "Crop",
+        "Resize",
+        "Eraser"
+      ],
+      "answer": "Resize",
+      "visual": "🖼️  ➜  ▫️",
+      "visual_caption": "Ukuran gambar berubah, seluruh gambar tetap ada",
+      "explanation": "Jawaban yang tepat: Resize.",
+      "chapter": "Bab 1 • Efek Gambar dan Memotong"
+    },
+    {
+      "type": "fill",
+      "question": "Apa nama perintah untuk memutar gambar?",
+      "answer": "Rotate",
+      "accepted_answers": [
+        "rotate",
+        "rotasi",
+        "memutar"
+      ],
+      "visual": "🔄",
+      "visual_caption": "Rotate berarti memutar gambar",
+      "explanation": "Jawaban yang tepat: Rotate.",
+      "chapter": "Bab 1 • Efek Gambar dan Memotong"
+    },
+    {
+      "type": "fill",
+      "question": "Apa fungsi Resize pada gambar?",
+      "answer": "Mengubah ukuran gambar",
+      "accepted_answers": [
+        "mengubah ukuran gambar",
+        "mengubah ukuran",
+        "memperbesar atau memperkecil gambar",
+        "memperkecil atau memperbesar ukuran gambar"
+      ],
+      "visual": "↕️ 🖼️",
+      "visual_caption": "Resize digunakan untuk memperbesar atau memperkecil ukuran",
+      "explanation": "Jawaban yang tepat: Mengubah ukuran gambar.",
+      "chapter": "Bab 1 • Efek Gambar dan Memotong"
+    },
+    {
+      "type": "fill",
+      "question": "Apa fungsi ikon Magnifier?",
+      "answer": "Memperbesar tampilan gambar",
+      "accepted_answers": [
+        "memperbesar tampilan gambar",
+        "memperbesar tampilan",
+        "melihat gambar lebih dekat",
+        "memperbesar untuk melihat detail"
+      ],
+      "visual": "🔍",
+      "visual_caption": "Magnifier membantu melihat detail dengan tampilan lebih besar",
+      "explanation": "Jawaban yang tepat: Memperbesar tampilan gambar.",
+      "chapter": "Bab 2 • Ikon Paint"
+    },
+    {
+      "type": "mc",
+      "question": "Apa perbedaan utama Resize dan Crop?",
+      "options": [
+        "Resize mengubah ukuran; Crop membuang bagian tepi",
+        "Resize memutar; Crop mewarnai",
+        "Keduanya selalu menghapus seluruh gambar"
+      ],
+      "answer": "Resize mengubah ukuran; Crop membuang bagian tepi",
+      "visual": "↔️ Resize   ✂️ Crop",
+      "visual_caption": "Resize mengubah ukuran keseluruhan gambar, sedangkan Crop memotong bagian gambar",
+      "explanation": "Jawaban yang tepat: Resize mengubah ukuran; Crop membuang bagian tepi.",
+      "chapter": "Bab 1 • Efek Gambar dan Memotong"
+    },
+    {
+      "type": "fill",
+      "question": "Apa fungsi Paste setelah kita melakukan Cut?",
+      "answer": "Menempelkan hasil potongan",
+      "accepted_answers": [
+        "menempelkan hasil potongan",
+        "menempelkan bagian yang dipotong",
+        "menempelkan hasil cut"
+      ],
+      "visual": "📋 ➜ 🖼️",
+      "visual_caption": "Paste menempelkan bagian yang sudah dipotong/disalin",
+      "explanation": "Jawaban yang tepat: Menempelkan hasil potongan.",
+      "chapter": "Bab 1 • Efek Gambar dan Memotong"
+    },
+    {
+      "type": "fill",
+      "question": "Apa nama alat untuk memberi warna pada area tertutup?",
+      "answer": "Fill with color",
+      "accepted_answers": [
+        "fill with color",
+        "fill",
+        "ember cat",
+        "ikon ember cat"
+      ],
+      "visual": "🪣",
+      "visual_caption": "Fill with color mengisi area tertutup dengan warna",
+      "explanation": "Jawaban yang tepat: Fill with color.",
+      "chapter": "Bab 2 • Ikon Paint"
+    },
+    {
+      "type": "fill",
+      "question": "Jika ingin menghapus satu bagian kecil dari gambar, alat apa yang dipilih?",
+      "answer": "Eraser",
+      "accepted_answers": [
+        "eraser",
+        "penghapus"
+      ],
+      "visual": "🧽",
+      "visual_caption": "Eraser menghapus bagian yang terkena alat",
+      "explanation": "Jawaban yang tepat: Eraser.",
+      "chapter": "Bab 2 • Ikon Paint"
+    },
+    {
+      "type": "fill",
+      "question": "Apa nama ikon untuk menghapus bagian gambar?",
+      "answer": "Eraser",
+      "accepted_answers": [
+        "eraser",
+        "penghapus",
+        "ikon penghapus"
+      ],
+      "visual": "🧽",
+      "visual_caption": "Eraser berarti penghapus",
+      "explanation": "Jawaban yang tepat: Eraser.",
+      "chapter": "Bab 2 • Ikon Paint"
+    },
+    {
+      "type": "mc",
+      "question": "Perhatikan dua gambar segitiga berikut. Gambar kanan merupakan hasil ....",
+      "options": [
+        "Flip horizontal",
+        "Rotate 90°",
+        "Resize"
+      ],
+      "answer": "Flip horizontal",
+      "visual": "🔺  ↔️  ◀️",
+      "visual_caption": "Bentuk dibalik ke arah berlawanan",
+      "explanation": "Jawaban yang tepat: Flip horizontal.",
+      "chapter": "Bab 1 • Efek Gambar dan Memotong"
+    },
+    {
+      "type": "fill",
+      "question": "Apa nama perintah untuk memotong bagian gambar yang tidak diperlukan?",
+      "answer": "Crop",
+      "accepted_answers": [
+        "crop",
         "memotong gambar",
-        "memperbesar gambar"
+        "pemotongan gambar"
       ],
-      "explanation": "Ingat kembali materi Bab 2 • Ikon Paint. Jawaban yang tepat adalah: memberi warna pada area.",
+      "visual": "✂️ 🖼️",
+      "visual_caption": "Crop digunakan untuk memotong bagian gambar",
+      "explanation": "Jawaban yang tepat: Crop.",
+      "chapter": "Bab 1 • Efek Gambar dan Memotong"
+    },
+    {
+      "type": "mc",
+      "question": "Perhatikan ikon gunting. Perintah yang paling sesuai untuk mengambil bagian gambar terpilih adalah ....",
+      "options": [
+        "Cut",
+        "Rotate",
+        "Resize"
+      ],
+      "answer": "Cut",
+      "visual": "✂️",
+      "visual_caption": "Cut memotong/mengambil bagian yang dipilih",
+      "explanation": "Jawaban yang tepat: Cut.",
+      "chapter": "Bab 1 • Efek Gambar dan Memotong"
+    },
+    {
+      "type": "fill",
+      "question": "Efek apa yang membuat gambar tampak miring atau condong?",
+      "answer": "Skew",
+      "accepted_answers": [
+        "skew",
+        "memiringkan gambar",
+        "membuat gambar miring"
+      ],
+      "visual": "📐 ▱",
+      "visual_caption": "Skew membuat gambar tampak condong",
+      "explanation": "Jawaban yang tepat: Skew.",
+      "chapter": "Bab 1 • Efek Gambar dan Memotong"
+    },
+    {
+      "type": "fill",
+      "question": "Apa fungsi ikon Pencil?",
+      "answer": "Menggambar garis bebas",
+      "accepted_answers": [
+        "menggambar garis bebas",
+        "membuat garis",
+        "menggambar dengan pensil"
+      ],
+      "visual": "✏️",
+      "visual_caption": "Pencil digunakan untuk menggambar garis bebas",
+      "explanation": "Jawaban yang tepat: Menggambar garis bebas.",
       "chapter": "Bab 2 • Ikon Paint"
     },
     {
       "type": "mc",
-      "question": "Perhatikan materi pada bab ini. Resize digunakan untuk ...",
-      "answer": "mengubah ukuran gambar",
+      "question": "Ikon penghapus pada Paint digunakan untuk ....",
       "options": [
-        "mengubah ukuran gambar",
-        "mewarnai gambar",
-        "menulis teks"
+        "Menghapus bagian gambar",
+        "Memutar gambar",
+        "Menulis teks"
       ],
-      "explanation": "Ingat kembali materi Bab 1 • Efek Gambar dan Memotong. Jawaban yang tepat adalah: mengubah ukuran gambar.",
-      "chapter": "Bab 1 • Efek Gambar dan Memotong"
-    },
-    {
-      "type": "fill",
-      "question": "Isilah dengan jawaban yang tepat: Ikon Select digunakan untuk ...",
-      "answer": "memilih bagian gambar",
-      "options": null,
-      "explanation": "Jawaban yang tepat: memilih bagian gambar. Pelajari kembali bagian Bab 1 • Efek Gambar dan Memotong.",
-      "chapter": "Bab 1 • Efek Gambar dan Memotong"
-    },
-    {
-      "type": "fill",
-      "question": "Lengkapi jawaban berdasarkan materi: Skew membuat gambar menjadi ...",
-      "answer": "miring",
-      "options": null,
-      "explanation": "Jawaban yang tepat: miring. Pelajari kembali bagian Bab 1 • Efek Gambar dan Memotong.",
-      "chapter": "Bab 1 • Efek Gambar dan Memotong"
-    },
-    {
-      "type": "mc",
-      "question": "Bacalah dengan teliti, lalu jawab: Skew membuat gambar menjadi ...",
-      "answer": "miring",
-      "options": [
-        "miring",
-        "terhapus",
-        "berwarna"
-      ],
-      "explanation": "Ingat kembali materi Bab 1 • Efek Gambar dan Memotong. Jawaban yang tepat adalah: miring.",
-      "chapter": "Bab 1 • Efek Gambar dan Memotong"
-    },
-    {
-      "type": "mc",
-      "question": "Pilih jawaban yang paling tepat: Ikon Eraser digunakan untuk ...",
-      "answer": "menghapus gambar",
-      "options": [
-        "menghapus gambar",
-        "memperbesar gambar",
-        "menulis teks"
-      ],
-      "explanation": "Ingat kembali materi Bab 2 • Ikon Paint. Jawaban yang tepat adalah: menghapus gambar.",
+      "answer": "Menghapus bagian gambar",
+      "visual": "🧽",
+      "visual_caption": "Eraser menghapus bagian gambar",
+      "explanation": "Jawaban yang tepat: Menghapus bagian gambar.",
       "chapter": "Bab 2 • Ikon Paint"
     },
     {
       "type": "mc",
-      "question": "Manakah jawaban yang benar untuk soal berikut? Resize digunakan untuk ...",
-      "answer": "mengubah ukuran gambar",
+      "question": "Ikon mana yang tepat untuk menghapus coretan yang salah?",
       "options": [
-        "mengubah ukuran gambar",
-        "mewarnai gambar",
-        "menulis teks"
+        "Eraser",
+        "Text",
+        "Pencil"
       ],
-      "explanation": "Ingat kembali materi Bab 1 • Efek Gambar dan Memotong. Jawaban yang tepat adalah: mengubah ukuran gambar.",
-      "chapter": "Bab 1 • Efek Gambar dan Memotong"
-    },
-    {
-      "type": "mc",
-      "question": "Bacalah dengan teliti, lalu jawab: Efek rotate digunakan untuk ...",
-      "answer": "memutar gambar",
-      "options": [
-        "membalik gambar",
-        "memutar gambar",
-        "menghapus gambar"
-      ],
-      "explanation": "Ingat kembali materi Bab 1 • Efek Gambar dan Memotong. Jawaban yang tepat adalah: memutar gambar.",
-      "chapter": "Bab 1 • Efek Gambar dan Memotong"
-    },
-    {
-      "type": "mc",
-      "question": "Perhatikan materi pada bab ini. Ikon Text digunakan untuk ...",
-      "answer": "menulis teks",
-      "options": [
-        "memutar gambar",
-        "menulis teks",
-        "menghapus gambar"
-      ],
-      "explanation": "Ingat kembali materi Bab 2 • Ikon Paint. Jawaban yang tepat adalah: menulis teks.",
+      "answer": "Eraser",
+      "visual": "🧽 ❌",
+      "visual_caption": "Eraser menghapus bagian gambar",
+      "explanation": "Jawaban yang tepat: Eraser.",
       "chapter": "Bab 2 • Ikon Paint"
     },
     {
       "type": "fill",
-      "question": "Isilah dengan jawaban yang tepat: Resize digunakan untuk ...",
-      "answer": "mengubah ukuran gambar",
-      "options": null,
-      "explanation": "Jawaban yang tepat: mengubah ukuran gambar. Pelajari kembali bagian Bab 1 • Efek Gambar dan Memotong.",
-      "chapter": "Bab 1 • Efek Gambar dan Memotong"
-    },
-    {
-      "type": "fill",
-      "question": "Lengkapi jawaban berdasarkan materi: Efek rotate digunakan untuk ...",
-      "answer": "memutar gambar",
-      "options": null,
-      "explanation": "Jawaban yang tepat: memutar gambar. Pelajari kembali bagian Bab 1 • Efek Gambar dan Memotong.",
+      "question": "Apa nama efek untuk membalik gambar seperti bayangan cermin?",
+      "answer": "Flip",
+      "accepted_answers": [
+        "flip",
+        "membalik",
+        "efek flip"
+      ],
+      "visual": "🪞 ↔️",
+      "visual_caption": "Membalik gambar seperti cermin",
+      "explanation": "Jawaban yang tepat: Flip.",
       "chapter": "Bab 1 • Efek Gambar dan Memotong"
     },
     {
       "type": "mc",
-      "question": "Pilih jawaban yang paling tepat: Resize digunakan untuk ...",
-      "answer": "mengubah ukuran gambar",
+      "question": "Lihat ikon ember cat. Ikon ini digunakan untuk ....",
       "options": [
-        "mengubah ukuran gambar",
-        "mewarnai gambar",
-        "menulis teks"
+        "Mengisi area dengan warna",
+        "Menghapus gambar",
+        "Memperbesar tampilan"
       ],
-      "explanation": "Ingat kembali materi Bab 1 • Efek Gambar dan Memotong. Jawaban yang tepat adalah: mengubah ukuran gambar.",
-      "chapter": "Bab 1 • Efek Gambar dan Memotong"
+      "answer": "Mengisi area dengan warna",
+      "visual": "🪣🎨",
+      "visual_caption": "Ikon Fill with color/ember cat mengisi area tertutup dengan warna",
+      "explanation": "Jawaban yang tepat: Mengisi area dengan warna.",
+      "chapter": "Bab 2 • Ikon Paint"
     }
   ]
 }
