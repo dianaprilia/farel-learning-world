@@ -1,0 +1,840 @@
+{
+  "id": "arab",
+  "name": "Bahasa Arab",
+  "emoji": "🌙",
+  "chapters": [
+    {
+      "title": "Bab I • Kosakata Hobiku",
+      "material": "Kosakata hobi yang dapat dipelajari: القِرَاءَةُ (membaca), الكِتَابَةُ (menulis), الرِّيَاضَةُ (olahraga), الرَّسْمُ (menggambar), السِّبَاحَةُ (berenang). Ucapkan kosakata perlahan dan cocokkan dengan artinya.",
+      "example": "الرَّسْمُ artinya menggambar. السِّبَاحَةُ artinya berenang.",
+      "question_bank": [
+        {
+          "type": "mc",
+          "question": "Bacalah dengan teliti, lalu jawab: الرَّسْمُ artinya ...",
+          "answer": "menggambar",
+          "options": [
+            "membaca",
+            "menggambar",
+            "berenang"
+          ],
+          "explanation": "Ingat kembali materi Bab I • Kosakata Hobiku. Jawaban yang tepat adalah: menggambar."
+        },
+        {
+          "type": "mc",
+          "question": "Pilih jawaban yang paling tepat: القِرَاءَةُ artinya ...",
+          "answer": "membaca",
+          "options": [
+            "membaca",
+            "menggambar",
+            "berlari"
+          ],
+          "explanation": "Ingat kembali materi Bab I • Kosakata Hobiku. Jawaban yang tepat adalah: membaca."
+        },
+        {
+          "type": "mc",
+          "question": "Untuk menguji pemahamanmu, السِّبَاحَةُ artinya ...",
+          "answer": "berenang",
+          "options": [
+            "menulis",
+            "olahraga",
+            "berenang"
+          ],
+          "explanation": "Ingat kembali materi Bab I • Kosakata Hobiku. Jawaban yang tepat adalah: berenang."
+        },
+        {
+          "type": "fill",
+          "question": "Jawablah tanpa melihat catatan: الرَّسْمُ artinya ...",
+          "answer": "menggambar",
+          "explanation": "Jawaban yang tepat: menggambar. Pelajari kembali bagian Bab I • Kosakata Hobiku."
+        },
+        {
+          "type": "fill",
+          "question": "Tuliskan jawaban singkat untuk pertanyaan berikut: القِرَاءَةُ artinya ...",
+          "answer": "membaca",
+          "explanation": "Jawaban yang tepat: membaca. Pelajari kembali bagian Bab I • Kosakata Hobiku."
+        },
+        {
+          "type": "fill",
+          "question": "Isilah dengan jawaban yang tepat: الرَّسْمُ artinya ...",
+          "answer": "menggambar",
+          "explanation": "Jawaban yang tepat: menggambar. Pelajari kembali bagian Bab I • Kosakata Hobiku."
+        },
+        {
+          "type": "mc",
+          "question": "Perhatikan materi pada bab ini. الرَّسْمُ artinya ...",
+          "answer": "menggambar",
+          "options": [
+            "membaca",
+            "menggambar",
+            "berenang"
+          ],
+          "explanation": "Ingat kembali materi Bab I • Kosakata Hobiku. Jawaban yang tepat adalah: menggambar."
+        },
+        {
+          "type": "fill",
+          "question": "Tulis istilah atau jawaban yang paling tepat: القِرَاءَةُ artinya ...",
+          "answer": "membaca",
+          "explanation": "Jawaban yang tepat: membaca. Pelajari kembali bagian Bab I • Kosakata Hobiku."
+        },
+        {
+          "type": "fill",
+          "question": "Isilah dengan jawaban yang tepat: السِّبَاحَةُ artinya ...",
+          "answer": "berenang",
+          "explanation": "Jawaban yang tepat: berenang. Pelajari kembali bagian Bab I • Kosakata Hobiku."
+        },
+        {
+          "type": "mc",
+          "question": "Perhatikan materi pada bab ini. السِّبَاحَةُ artinya ...",
+          "answer": "berenang",
+          "options": [
+            "menulis",
+            "olahraga",
+            "berenang"
+          ],
+          "explanation": "Ingat kembali materi Bab I • Kosakata Hobiku. Jawaban yang tepat adalah: berenang."
+        },
+        {
+          "type": "mc",
+          "question": "Bacalah dengan teliti, lalu jawab: القِرَاءَةُ artinya ...",
+          "answer": "membaca",
+          "options": [
+            "membaca",
+            "menggambar",
+            "berlari"
+          ],
+          "explanation": "Ingat kembali materi Bab I • Kosakata Hobiku. Jawaban yang tepat adalah: membaca."
+        },
+        {
+          "type": "fill",
+          "question": "Lengkapi jawaban berdasarkan materi: القِرَاءَةُ artinya ...",
+          "answer": "membaca",
+          "explanation": "Jawaban yang tepat: membaca. Pelajari kembali bagian Bab I • Kosakata Hobiku."
+        },
+        {
+          "type": "fill",
+          "question": "Tuliskan jawaban singkat untuk pertanyaan berikut: السِّبَاحَةُ artinya ...",
+          "answer": "berenang",
+          "explanation": "Jawaban yang tepat: berenang. Pelajari kembali bagian Bab I • Kosakata Hobiku."
+        },
+        {
+          "type": "fill",
+          "question": "Lengkapi jawaban berdasarkan materi: الرَّسْمُ artinya ...",
+          "answer": "menggambar",
+          "explanation": "Jawaban yang tepat: menggambar. Pelajari kembali bagian Bab I • Kosakata Hobiku."
+        },
+        {
+          "type": "mc",
+          "question": "Manakah jawaban yang benar untuk soal berikut? الرَّسْمُ artinya ...",
+          "answer": "menggambar",
+          "options": [
+            "membaca",
+            "menggambar",
+            "berenang"
+          ],
+          "explanation": "Ingat kembali materi Bab I • Kosakata Hobiku. Jawaban yang tepat adalah: menggambar."
+        },
+        {
+          "type": "mc",
+          "question": "Manakah jawaban yang benar untuk soal berikut? السِّبَاحَةُ artinya ...",
+          "answer": "berenang",
+          "options": [
+            "menulis",
+            "olahraga",
+            "berenang"
+          ],
+          "explanation": "Ingat kembali materi Bab I • Kosakata Hobiku. Jawaban yang tepat adalah: berenang."
+        },
+        {
+          "type": "fill",
+          "question": "Jawablah tanpa melihat catatan: السِّبَاحَةُ artinya ...",
+          "answer": "berenang",
+          "explanation": "Jawaban yang tepat: berenang. Pelajari kembali bagian Bab I • Kosakata Hobiku."
+        },
+        {
+          "type": "fill",
+          "question": "Tulis istilah atau jawaban yang paling tepat: السِّبَاحَةُ artinya ...",
+          "answer": "berenang",
+          "explanation": "Jawaban yang tepat: berenang. Pelajari kembali bagian Bab I • Kosakata Hobiku."
+        },
+        {
+          "type": "mc",
+          "question": "Pilih jawaban yang paling tepat: الرَّسْمُ artinya ...",
+          "answer": "menggambar",
+          "options": [
+            "membaca",
+            "menggambar",
+            "berenang"
+          ],
+          "explanation": "Ingat kembali materi Bab I • Kosakata Hobiku. Jawaban yang tepat adalah: menggambar."
+        },
+        {
+          "type": "mc",
+          "question": "Untuk menguji pemahamanmu, القِرَاءَةُ artinya ...",
+          "answer": "membaca",
+          "options": [
+            "membaca",
+            "menggambar",
+            "berlari"
+          ],
+          "explanation": "Ingat kembali materi Bab I • Kosakata Hobiku. Jawaban yang tepat adalah: membaca."
+        }
+      ]
+    },
+    {
+      "title": "Bab 2 • Kosakata Buah-buahan",
+      "material": "Kosakata buah: تُفَّاحٌ (apel), مَوْزٌ (pisang), بُرْتُقَالٌ (jeruk), عِنَبٌ (anggur), فَرَاوِلَةٌ (stroberi). Latih membaca dan mengingat arti setiap kata.",
+      "example": "تُفَّاحٌ = apel. مَوْزٌ = pisang. بُرْتُقَالٌ = jeruk.",
+      "question_bank": [
+        {
+          "type": "mc",
+          "question": "Pilih jawaban yang paling tepat: مَوْزٌ artinya ...",
+          "answer": "pisang",
+          "options": [
+            "apel",
+            "pisang",
+            "anggur"
+          ],
+          "explanation": "Ingat kembali materi Bab 2 • Kosakata Buah-buahan. Jawaban yang tepat adalah: pisang."
+        },
+        {
+          "type": "mc",
+          "question": "Manakah jawaban yang benar untuk soal berikut? مَوْزٌ artinya ...",
+          "answer": "pisang",
+          "options": [
+            "apel",
+            "pisang",
+            "anggur"
+          ],
+          "explanation": "Ingat kembali materi Bab 2 • Kosakata Buah-buahan. Jawaban yang tepat adalah: pisang."
+        },
+        {
+          "type": "mc",
+          "question": "Manakah jawaban yang benar untuk soal berikut? تُفَّاحٌ artinya ...",
+          "answer": "apel",
+          "options": [
+            "apel",
+            "jeruk",
+            "stroberi"
+          ],
+          "explanation": "Ingat kembali materi Bab 2 • Kosakata Buah-buahan. Jawaban yang tepat adalah: apel."
+        },
+        {
+          "type": "mc",
+          "question": "Pilih jawaban yang paling tepat: عِنَبٌ artinya ...",
+          "answer": "anggur",
+          "options": [
+            "anggur",
+            "pisang",
+            "apel"
+          ],
+          "explanation": "Ingat kembali materi Bab 2 • Kosakata Buah-buahan. Jawaban yang tepat adalah: anggur."
+        },
+        {
+          "type": "fill",
+          "question": "Isilah dengan jawaban yang tepat: تُفَّاحٌ artinya ...",
+          "answer": "apel",
+          "explanation": "Jawaban yang tepat: apel. Pelajari kembali bagian Bab 2 • Kosakata Buah-buahan."
+        },
+        {
+          "type": "fill",
+          "question": "Isilah dengan jawaban yang tepat: مَوْزٌ artinya ...",
+          "answer": "pisang",
+          "explanation": "Jawaban yang tepat: pisang. Pelajari kembali bagian Bab 2 • Kosakata Buah-buahan."
+        },
+        {
+          "type": "mc",
+          "question": "Untuk menguji pemahamanmu, تُفَّاحٌ artinya ...",
+          "answer": "apel",
+          "options": [
+            "apel",
+            "jeruk",
+            "stroberi"
+          ],
+          "explanation": "Ingat kembali materi Bab 2 • Kosakata Buah-buahan. Jawaban yang tepat adalah: apel."
+        },
+        {
+          "type": "fill",
+          "question": "Lengkapi jawaban berdasarkan materi: مَوْزٌ artinya ...",
+          "answer": "pisang",
+          "explanation": "Jawaban yang tepat: pisang. Pelajari kembali bagian Bab 2 • Kosakata Buah-buahan."
+        },
+        {
+          "type": "fill",
+          "question": "Lengkapi jawaban berdasarkan materi: عِنَبٌ artinya ...",
+          "answer": "anggur",
+          "explanation": "Jawaban yang tepat: anggur. Pelajari kembali bagian Bab 2 • Kosakata Buah-buahan."
+        },
+        {
+          "type": "mc",
+          "question": "Bacalah dengan teliti, lalu jawab: مَوْزٌ artinya ...",
+          "answer": "pisang",
+          "options": [
+            "apel",
+            "pisang",
+            "anggur"
+          ],
+          "explanation": "Ingat kembali materi Bab 2 • Kosakata Buah-buahan. Jawaban yang tepat adalah: pisang."
+        },
+        {
+          "type": "fill",
+          "question": "Tuliskan jawaban singkat untuk pertanyaan berikut: عِنَبٌ artinya ...",
+          "answer": "anggur",
+          "explanation": "Jawaban yang tepat: anggur. Pelajari kembali bagian Bab 2 • Kosakata Buah-buahan."
+        },
+        {
+          "type": "fill",
+          "question": "Jawablah tanpa melihat catatan: تُفَّاحٌ artinya ...",
+          "answer": "apel",
+          "explanation": "Jawaban yang tepat: apel. Pelajari kembali bagian Bab 2 • Kosakata Buah-buahan."
+        },
+        {
+          "type": "fill",
+          "question": "Tuliskan jawaban singkat untuk pertanyaan berikut: تُفَّاحٌ artinya ...",
+          "answer": "apel",
+          "explanation": "Jawaban yang tepat: apel. Pelajari kembali bagian Bab 2 • Kosakata Buah-buahan."
+        },
+        {
+          "type": "fill",
+          "question": "Tulis istilah atau jawaban yang paling tepat: عِنَبٌ artinya ...",
+          "answer": "anggur",
+          "explanation": "Jawaban yang tepat: anggur. Pelajari kembali bagian Bab 2 • Kosakata Buah-buahan."
+        },
+        {
+          "type": "mc",
+          "question": "Bacalah dengan teliti, lalu jawab: عِنَبٌ artinya ...",
+          "answer": "anggur",
+          "options": [
+            "anggur",
+            "pisang",
+            "apel"
+          ],
+          "explanation": "Ingat kembali materi Bab 2 • Kosakata Buah-buahan. Jawaban yang tepat adalah: anggur."
+        },
+        {
+          "type": "fill",
+          "question": "Tulis istilah atau jawaban yang paling tepat: تُفَّاحٌ artinya ...",
+          "answer": "apel",
+          "explanation": "Jawaban yang tepat: apel. Pelajari kembali bagian Bab 2 • Kosakata Buah-buahan."
+        },
+        {
+          "type": "fill",
+          "question": "Jawablah tanpa melihat catatan: مَوْزٌ artinya ...",
+          "answer": "pisang",
+          "explanation": "Jawaban yang tepat: pisang. Pelajari kembali bagian Bab 2 • Kosakata Buah-buahan."
+        },
+        {
+          "type": "mc",
+          "question": "Perhatikan materi pada bab ini. تُفَّاحٌ artinya ...",
+          "answer": "apel",
+          "options": [
+            "apel",
+            "jeruk",
+            "stroberi"
+          ],
+          "explanation": "Ingat kembali materi Bab 2 • Kosakata Buah-buahan. Jawaban yang tepat adalah: apel."
+        },
+        {
+          "type": "mc",
+          "question": "Untuk menguji pemahamanmu, عِنَبٌ artinya ...",
+          "answer": "anggur",
+          "options": [
+            "anggur",
+            "pisang",
+            "apel"
+          ],
+          "explanation": "Ingat kembali materi Bab 2 • Kosakata Buah-buahan. Jawaban yang tepat adalah: anggur."
+        },
+        {
+          "type": "mc",
+          "question": "Perhatikan materi pada bab ini. مَوْزٌ artinya ...",
+          "answer": "pisang",
+          "options": [
+            "apel",
+            "pisang",
+            "anggur"
+          ],
+          "explanation": "Ingat kembali materi Bab 2 • Kosakata Buah-buahan. Jawaban yang tepat adalah: pisang."
+        }
+      ]
+    },
+    {
+      "title": "Bab 3 • Kosakata Warna",
+      "material": "Kosakata warna: أَحْمَرُ (merah), أَزْرَقُ (biru), أَصْفَرُ (kuning), أَخْضَرُ (hijau), أَبْيَضُ (putih), أَسْوَدُ (hitam). Cocokkan kata Arab dengan warna yang tepat.",
+      "example": "أَحْمَرُ = merah. أَخْضَرُ = hijau. أَصْفَرُ = kuning.",
+      "question_bank": [
+        {
+          "type": "fill",
+          "question": "Isilah dengan jawaban yang tepat: أَخْضَرُ artinya ...",
+          "answer": "hijau",
+          "explanation": "Jawaban yang tepat: hijau. Pelajari kembali bagian Bab 3 • Kosakata Warna."
+        },
+        {
+          "type": "fill",
+          "question": "Isilah dengan jawaban yang tepat: أَصْفَرُ artinya ...",
+          "answer": "kuning",
+          "explanation": "Jawaban yang tepat: kuning. Pelajari kembali bagian Bab 3 • Kosakata Warna."
+        },
+        {
+          "type": "mc",
+          "question": "Bacalah dengan teliti, lalu jawab: أَحْمَرُ artinya ...",
+          "answer": "merah",
+          "options": [
+            "biru",
+            "merah",
+            "hijau"
+          ],
+          "explanation": "Ingat kembali materi Bab 3 • Kosakata Warna. Jawaban yang tepat adalah: merah."
+        },
+        {
+          "type": "mc",
+          "question": "Untuk menguji pemahamanmu, أَزْرَقُ artinya ...",
+          "answer": "biru",
+          "options": [
+            "biru",
+            "hijau",
+            "putih"
+          ],
+          "explanation": "Ingat kembali materi Bab 3 • Kosakata Warna. Jawaban yang tepat adalah: biru."
+        },
+        {
+          "type": "mc",
+          "question": "Untuk menguji pemahamanmu, أَصْفَرُ artinya ...",
+          "answer": "kuning",
+          "options": [
+            "hitam",
+            "kuning",
+            "merah"
+          ],
+          "explanation": "Ingat kembali materi Bab 3 • Kosakata Warna. Jawaban yang tepat adalah: kuning."
+        },
+        {
+          "type": "mc",
+          "question": "Pilih jawaban yang paling tepat: أَحْمَرُ artinya ...",
+          "answer": "merah",
+          "options": [
+            "biru",
+            "merah",
+            "hijau"
+          ],
+          "explanation": "Ingat kembali materi Bab 3 • Kosakata Warna. Jawaban yang tepat adalah: merah."
+        },
+        {
+          "type": "fill",
+          "question": "Tulis istilah atau jawaban yang paling tepat: أَصْفَرُ artinya ...",
+          "answer": "kuning",
+          "explanation": "Jawaban yang tepat: kuning. Pelajari kembali bagian Bab 3 • Kosakata Warna."
+        },
+        {
+          "type": "fill",
+          "question": "Tuliskan jawaban singkat untuk pertanyaan berikut: أَزْرَقُ artinya ...",
+          "answer": "biru",
+          "explanation": "Jawaban yang tepat: biru. Pelajari kembali bagian Bab 3 • Kosakata Warna."
+        },
+        {
+          "type": "fill",
+          "question": "Tulis istilah atau jawaban yang paling tepat: أَخْضَرُ artinya ...",
+          "answer": "hijau",
+          "explanation": "Jawaban yang tepat: hijau. Pelajari kembali bagian Bab 3 • Kosakata Warna."
+        },
+        {
+          "type": "fill",
+          "question": "Jawablah tanpa melihat catatan: أَخْضَرُ artinya ...",
+          "answer": "hijau",
+          "explanation": "Jawaban yang tepat: hijau. Pelajari kembali bagian Bab 3 • Kosakata Warna."
+        },
+        {
+          "type": "mc",
+          "question": "Perhatikan materi pada bab ini. أَصْفَرُ artinya ...",
+          "answer": "kuning",
+          "options": [
+            "hitam",
+            "kuning",
+            "merah"
+          ],
+          "explanation": "Ingat kembali materi Bab 3 • Kosakata Warna. Jawaban yang tepat adalah: kuning."
+        },
+        {
+          "type": "mc",
+          "question": "Manakah jawaban yang benar untuk soal berikut? أَخْضَرُ artinya ...",
+          "answer": "hijau",
+          "options": [
+            "kuning",
+            "putih",
+            "hijau"
+          ],
+          "explanation": "Ingat kembali materi Bab 3 • Kosakata Warna. Jawaban yang tepat adalah: hijau."
+        },
+        {
+          "type": "mc",
+          "question": "Pilih jawaban yang paling tepat: أَخْضَرُ artinya ...",
+          "answer": "hijau",
+          "options": [
+            "kuning",
+            "putih",
+            "hijau"
+          ],
+          "explanation": "Ingat kembali materi Bab 3 • Kosakata Warna. Jawaban yang tepat adalah: hijau."
+        },
+        {
+          "type": "mc",
+          "question": "Manakah jawaban yang benar untuk soal berikut? أَحْمَرُ artinya ...",
+          "answer": "merah",
+          "options": [
+            "biru",
+            "merah",
+            "hijau"
+          ],
+          "explanation": "Ingat kembali materi Bab 3 • Kosakata Warna. Jawaban yang tepat adalah: merah."
+        },
+        {
+          "type": "mc",
+          "question": "Bacalah dengan teliti, lalu jawab: أَزْرَقُ artinya ...",
+          "answer": "biru",
+          "options": [
+            "biru",
+            "hijau",
+            "putih"
+          ],
+          "explanation": "Ingat kembali materi Bab 3 • Kosakata Warna. Jawaban yang tepat adalah: biru."
+        },
+        {
+          "type": "fill",
+          "question": "Lengkapi jawaban berdasarkan materi: أَزْرَقُ artinya ...",
+          "answer": "biru",
+          "explanation": "Jawaban yang tepat: biru. Pelajari kembali bagian Bab 3 • Kosakata Warna."
+        },
+        {
+          "type": "fill",
+          "question": "Tuliskan jawaban singkat untuk pertanyaan berikut: أَصْفَرُ artinya ...",
+          "answer": "kuning",
+          "explanation": "Jawaban yang tepat: kuning. Pelajari kembali bagian Bab 3 • Kosakata Warna."
+        },
+        {
+          "type": "fill",
+          "question": "Jawablah tanpa melihat catatan: أَحْمَرُ artinya ...",
+          "answer": "merah",
+          "explanation": "Jawaban yang tepat: merah. Pelajari kembali bagian Bab 3 • Kosakata Warna."
+        },
+        {
+          "type": "fill",
+          "question": "Lengkapi jawaban berdasarkan materi: أَحْمَرُ artinya ...",
+          "answer": "merah",
+          "explanation": "Jawaban yang tepat: merah. Pelajari kembali bagian Bab 3 • Kosakata Warna."
+        },
+        {
+          "type": "mc",
+          "question": "Perhatikan materi pada bab ini. أَخْضَرُ artinya ...",
+          "answer": "hijau",
+          "options": [
+            "kuning",
+            "putih",
+            "hijau"
+          ],
+          "explanation": "Ingat kembali materi Bab 3 • Kosakata Warna. Jawaban yang tepat adalah: hijau."
+        }
+      ]
+    }
+  ],
+  "semester_exam": [
+    {
+      "type": "mc",
+      "question": "Untuk menguji pemahamanmu, السِّبَاحَةُ artinya ...",
+      "answer": "berenang",
+      "options": [
+        "menulis",
+        "olahraga",
+        "berenang"
+      ],
+      "explanation": "Ingat kembali materi Bab I • Kosakata Hobiku. Jawaban yang tepat adalah: berenang.",
+      "chapter": "Bab I • Kosakata Hobiku"
+    },
+    {
+      "type": "fill",
+      "question": "Isilah dengan jawaban yang tepat: مَوْزٌ artinya ...",
+      "answer": "pisang",
+      "options": null,
+      "explanation": "Jawaban yang tepat: pisang. Pelajari kembali bagian Bab 2 • Kosakata Buah-buahan.",
+      "chapter": "Bab 2 • Kosakata Buah-buahan"
+    },
+    {
+      "type": "mc",
+      "question": "Perhatikan materi pada bab ini. أَصْفَرُ artinya ...",
+      "answer": "kuning",
+      "options": [
+        "hitam",
+        "kuning",
+        "merah"
+      ],
+      "explanation": "Ingat kembali materi Bab 3 • Kosakata Warna. Jawaban yang tepat adalah: kuning.",
+      "chapter": "Bab 3 • Kosakata Warna"
+    },
+    {
+      "type": "mc",
+      "question": "Untuk menguji pemahamanmu, أَزْرَقُ artinya ...",
+      "answer": "biru",
+      "options": [
+        "biru",
+        "hijau",
+        "putih"
+      ],
+      "explanation": "Ingat kembali materi Bab 3 • Kosakata Warna. Jawaban yang tepat adalah: biru.",
+      "chapter": "Bab 3 • Kosakata Warna"
+    },
+    {
+      "type": "mc",
+      "question": "Untuk menguji pemahamanmu, تُفَّاحٌ artinya ...",
+      "answer": "apel",
+      "options": [
+        "apel",
+        "jeruk",
+        "stroberi"
+      ],
+      "explanation": "Ingat kembali materi Bab 2 • Kosakata Buah-buahan. Jawaban yang tepat adalah: apel.",
+      "chapter": "Bab 2 • Kosakata Buah-buahan"
+    },
+    {
+      "type": "fill",
+      "question": "Lengkapi jawaban berdasarkan materi: مَوْزٌ artinya ...",
+      "answer": "pisang",
+      "options": null,
+      "explanation": "Jawaban yang tepat: pisang. Pelajari kembali bagian Bab 2 • Kosakata Buah-buahan.",
+      "chapter": "Bab 2 • Kosakata Buah-buahan"
+    },
+    {
+      "type": "mc",
+      "question": "Pilih jawaban yang paling tepat: مَوْزٌ artinya ...",
+      "answer": "pisang",
+      "options": [
+        "apel",
+        "pisang",
+        "anggur"
+      ],
+      "explanation": "Ingat kembali materi Bab 2 • Kosakata Buah-buahan. Jawaban yang tepat adalah: pisang.",
+      "chapter": "Bab 2 • Kosakata Buah-buahan"
+    },
+    {
+      "type": "mc",
+      "question": "Bacalah dengan teliti, lalu jawab: الرَّسْمُ artinya ...",
+      "answer": "menggambar",
+      "options": [
+        "membaca",
+        "menggambar",
+        "berenang"
+      ],
+      "explanation": "Ingat kembali materi Bab I • Kosakata Hobiku. Jawaban yang tepat adalah: menggambar.",
+      "chapter": "Bab I • Kosakata Hobiku"
+    },
+    {
+      "type": "fill",
+      "question": "Tulis istilah atau jawaban yang paling tepat: القِرَاءَةُ artinya ...",
+      "answer": "membaca",
+      "options": null,
+      "explanation": "Jawaban yang tepat: membaca. Pelajari kembali bagian Bab I • Kosakata Hobiku.",
+      "chapter": "Bab I • Kosakata Hobiku"
+    },
+    {
+      "type": "mc",
+      "question": "Pilih jawaban yang paling tepat: القِرَاءَةُ artinya ...",
+      "answer": "membaca",
+      "options": [
+        "membaca",
+        "menggambar",
+        "berlari"
+      ],
+      "explanation": "Ingat kembali materi Bab I • Kosakata Hobiku. Jawaban yang tepat adalah: membaca.",
+      "chapter": "Bab I • Kosakata Hobiku"
+    },
+    {
+      "type": "mc",
+      "question": "Manakah jawaban yang benar untuk soal berikut? تُفَّاحٌ artinya ...",
+      "answer": "apel",
+      "options": [
+        "apel",
+        "jeruk",
+        "stroberi"
+      ],
+      "explanation": "Ingat kembali materi Bab 2 • Kosakata Buah-buahan. Jawaban yang tepat adalah: apel.",
+      "chapter": "Bab 2 • Kosakata Buah-buahan"
+    },
+    {
+      "type": "mc",
+      "question": "Untuk menguji pemahamanmu, أَصْفَرُ artinya ...",
+      "answer": "kuning",
+      "options": [
+        "hitam",
+        "kuning",
+        "merah"
+      ],
+      "explanation": "Ingat kembali materi Bab 3 • Kosakata Warna. Jawaban yang tepat adalah: kuning.",
+      "chapter": "Bab 3 • Kosakata Warna"
+    },
+    {
+      "type": "fill",
+      "question": "Tulis istilah atau jawaban yang paling tepat: أَصْفَرُ artinya ...",
+      "answer": "kuning",
+      "options": null,
+      "explanation": "Jawaban yang tepat: kuning. Pelajari kembali bagian Bab 3 • Kosakata Warna.",
+      "chapter": "Bab 3 • Kosakata Warna"
+    },
+    {
+      "type": "mc",
+      "question": "Pilih jawaban yang paling tepat: عِنَبٌ artinya ...",
+      "answer": "anggur",
+      "options": [
+        "anggur",
+        "pisang",
+        "apel"
+      ],
+      "explanation": "Ingat kembali materi Bab 2 • Kosakata Buah-buahan. Jawaban yang tepat adalah: anggur.",
+      "chapter": "Bab 2 • Kosakata Buah-buahan"
+    },
+    {
+      "type": "fill",
+      "question": "Isilah dengan jawaban yang tepat: أَخْضَرُ artinya ...",
+      "answer": "hijau",
+      "options": null,
+      "explanation": "Jawaban yang tepat: hijau. Pelajari kembali bagian Bab 3 • Kosakata Warna.",
+      "chapter": "Bab 3 • Kosakata Warna"
+    },
+    {
+      "type": "fill",
+      "question": "Jawablah tanpa melihat catatan: الرَّسْمُ artinya ...",
+      "answer": "menggambar",
+      "options": null,
+      "explanation": "Jawaban yang tepat: menggambar. Pelajari kembali bagian Bab I • Kosakata Hobiku.",
+      "chapter": "Bab I • Kosakata Hobiku"
+    },
+    {
+      "type": "mc",
+      "question": "Bacalah dengan teliti, lalu jawab: أَحْمَرُ artinya ...",
+      "answer": "merah",
+      "options": [
+        "biru",
+        "merah",
+        "hijau"
+      ],
+      "explanation": "Ingat kembali materi Bab 3 • Kosakata Warna. Jawaban yang tepat adalah: merah.",
+      "chapter": "Bab 3 • Kosakata Warna"
+    },
+    {
+      "type": "fill",
+      "question": "Tuliskan jawaban singkat untuk pertanyaan berikut: أَزْرَقُ artinya ...",
+      "answer": "biru",
+      "options": null,
+      "explanation": "Jawaban yang tepat: biru. Pelajari kembali bagian Bab 3 • Kosakata Warna.",
+      "chapter": "Bab 3 • Kosakata Warna"
+    },
+    {
+      "type": "fill",
+      "question": "Lengkapi jawaban berdasarkan materi: عِنَبٌ artinya ...",
+      "answer": "anggur",
+      "options": null,
+      "explanation": "Jawaban yang tepat: anggur. Pelajari kembali bagian Bab 2 • Kosakata Buah-buahan.",
+      "chapter": "Bab 2 • Kosakata Buah-buahan"
+    },
+    {
+      "type": "mc",
+      "question": "Perhatikan materi pada bab ini. الرَّسْمُ artinya ...",
+      "answer": "menggambar",
+      "options": [
+        "membaca",
+        "menggambar",
+        "berenang"
+      ],
+      "explanation": "Ingat kembali materi Bab I • Kosakata Hobiku. Jawaban yang tepat adalah: menggambar.",
+      "chapter": "Bab I • Kosakata Hobiku"
+    },
+    {
+      "type": "fill",
+      "question": "Isilah dengan jawaban yang tepat: السِّبَاحَةُ artinya ...",
+      "answer": "berenang",
+      "options": null,
+      "explanation": "Jawaban yang tepat: berenang. Pelajari kembali bagian Bab I • Kosakata Hobiku.",
+      "chapter": "Bab I • Kosakata Hobiku"
+    },
+    {
+      "type": "fill",
+      "question": "Isilah dengan jawaban yang tepat: تُفَّاحٌ artinya ...",
+      "answer": "apel",
+      "options": null,
+      "explanation": "Jawaban yang tepat: apel. Pelajari kembali bagian Bab 2 • Kosakata Buah-buahan.",
+      "chapter": "Bab 2 • Kosakata Buah-buahan"
+    },
+    {
+      "type": "mc",
+      "question": "Pilih jawaban yang paling tepat: أَحْمَرُ artinya ...",
+      "answer": "merah",
+      "options": [
+        "biru",
+        "merah",
+        "hijau"
+      ],
+      "explanation": "Ingat kembali materi Bab 3 • Kosakata Warna. Jawaban yang tepat adalah: merah.",
+      "chapter": "Bab 3 • Kosakata Warna"
+    },
+    {
+      "type": "mc",
+      "question": "Perhatikan materi pada bab ini. السِّبَاحَةُ artinya ...",
+      "answer": "berenang",
+      "options": [
+        "menulis",
+        "olahraga",
+        "berenang"
+      ],
+      "explanation": "Ingat kembali materi Bab I • Kosakata Hobiku. Jawaban yang tepat adalah: berenang.",
+      "chapter": "Bab I • Kosakata Hobiku"
+    },
+    {
+      "type": "fill",
+      "question": "Tuliskan jawaban singkat untuk pertanyaan berikut: عِنَبٌ artinya ...",
+      "answer": "anggur",
+      "options": null,
+      "explanation": "Jawaban yang tepat: anggur. Pelajari kembali bagian Bab 2 • Kosakata Buah-buahan.",
+      "chapter": "Bab 2 • Kosakata Buah-buahan"
+    },
+    {
+      "type": "fill",
+      "question": "Isilah dengan jawaban yang tepat: الرَّسْمُ artinya ...",
+      "answer": "menggambar",
+      "options": null,
+      "explanation": "Jawaban yang tepat: menggambar. Pelajari kembali bagian Bab I • Kosakata Hobiku.",
+      "chapter": "Bab I • Kosakata Hobiku"
+    },
+    {
+      "type": "fill",
+      "question": "Tuliskan jawaban singkat untuk pertanyaan berikut: القِرَاءَةُ artinya ...",
+      "answer": "membaca",
+      "options": null,
+      "explanation": "Jawaban yang tepat: membaca. Pelajari kembali bagian Bab I • Kosakata Hobiku.",
+      "chapter": "Bab I • Kosakata Hobiku"
+    },
+    {
+      "type": "fill",
+      "question": "Tulis istilah atau jawaban yang paling tepat: أَخْضَرُ artinya ...",
+      "answer": "hijau",
+      "options": null,
+      "explanation": "Jawaban yang tepat: hijau. Pelajari kembali bagian Bab 3 • Kosakata Warna.",
+      "chapter": "Bab 3 • Kosakata Warna"
+    },
+    {
+      "type": "mc",
+      "question": "Manakah jawaban yang benar untuk soal berikut? مَوْزٌ artinya ...",
+      "answer": "pisang",
+      "options": [
+        "apel",
+        "pisang",
+        "anggur"
+      ],
+      "explanation": "Ingat kembali materi Bab 2 • Kosakata Buah-buahan. Jawaban yang tepat adalah: pisang.",
+      "chapter": "Bab 2 • Kosakata Buah-buahan"
+    },
+    {
+      "type": "fill",
+      "question": "Isilah dengan jawaban yang tepat: أَصْفَرُ artinya ...",
+      "answer": "kuning",
+      "options": null,
+      "explanation": "Jawaban yang tepat: kuning. Pelajari kembali bagian Bab 3 • Kosakata Warna.",
+      "chapter": "Bab 3 • Kosakata Warna"
+    }
+  ]
+}

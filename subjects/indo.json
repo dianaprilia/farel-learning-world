@@ -1,0 +1,1017 @@
+{
+  "id": "indo",
+  "name": "Bahasa Indonesia",
+  "emoji": "📖",
+  "chapters": [
+    {
+      "title": "Bab 1 • Perasaan dan Tanda Baca",
+      "material": "Perasaan dapat berupa senang, sedih, marah, takut, malu, bangga, atau cemas. Huruf kapital digunakan pada awal kalimat dan nama orang/tempat. Tanda titik (.) digunakan di akhir kalimat berita.",
+      "example": "Farel merasa senang. Ibu pergi ke Palembang. Nama orang diawali huruf kapital.",
+      "question_bank": [
+        {
+          "type": "mc",
+          "question": "Bacalah dengan teliti, lalu jawab: Perasaan ketika mendapat hadiah adalah ...",
+          "answer": "senang",
+          "options": [
+            "marah",
+            "senang",
+            "takut"
+          ],
+          "explanation": "Ingat kembali materi Bab 1 • Perasaan dan Tanda Baca. Jawaban yang tepat adalah: senang."
+        },
+        {
+          "type": "fill",
+          "question": "Jawablah tanpa melihat catatan: Penulisan nama yang benar adalah ...",
+          "answer": "Farel",
+          "explanation": "Jawaban yang tepat: Farel. Pelajari kembali bagian Bab 1 • Perasaan dan Tanda Baca."
+        },
+        {
+          "type": "fill",
+          "question": "Tulis istilah atau jawaban yang paling tepat: Penulisan nama yang benar adalah ...",
+          "answer": "Farel",
+          "explanation": "Jawaban yang tepat: Farel. Pelajari kembali bagian Bab 1 • Perasaan dan Tanda Baca."
+        },
+        {
+          "type": "mc",
+          "question": "Untuk menguji pemahamanmu, Tanda baca di akhir kalimat berita adalah ...",
+          "answer": ".",
+          "options": [
+            "?",
+            "!",
+            "."
+          ],
+          "explanation": "Ingat kembali materi Bab 1 • Perasaan dan Tanda Baca. Jawaban yang tepat adalah: .."
+        },
+        {
+          "type": "fill",
+          "question": "Jawablah tanpa melihat catatan: Perasaan ketika mendapat hadiah adalah ...",
+          "answer": "senang",
+          "explanation": "Jawaban yang tepat: senang. Pelajari kembali bagian Bab 1 • Perasaan dan Tanda Baca."
+        },
+        {
+          "type": "mc",
+          "question": "Pilih jawaban yang paling tepat: Perasaan ketika mendapat hadiah adalah ...",
+          "answer": "senang",
+          "options": [
+            "marah",
+            "senang",
+            "takut"
+          ],
+          "explanation": "Ingat kembali materi Bab 1 • Perasaan dan Tanda Baca. Jawaban yang tepat adalah: senang."
+        },
+        {
+          "type": "mc",
+          "question": "Perhatikan materi pada bab ini. Tanda baca di akhir kalimat berita adalah ...",
+          "answer": ".",
+          "options": [
+            "?",
+            "!",
+            "."
+          ],
+          "explanation": "Ingat kembali materi Bab 1 • Perasaan dan Tanda Baca. Jawaban yang tepat adalah: .."
+        },
+        {
+          "type": "mc",
+          "question": "Pilih jawaban yang paling tepat: Penulisan nama yang benar adalah ...",
+          "answer": "Farel",
+          "options": [
+            "farel",
+            "Farel",
+            "FArel"
+          ],
+          "explanation": "Ingat kembali materi Bab 1 • Perasaan dan Tanda Baca. Jawaban yang tepat adalah: Farel."
+        },
+        {
+          "type": "fill",
+          "question": "Tulis istilah atau jawaban yang paling tepat: Tanda baca di akhir kalimat berita adalah ...",
+          "answer": ".",
+          "explanation": "Jawaban yang tepat: .. Pelajari kembali bagian Bab 1 • Perasaan dan Tanda Baca."
+        },
+        {
+          "type": "fill",
+          "question": "Lengkapi jawaban berdasarkan materi: Kalimat yang benar adalah ...",
+          "answer": "Ibu memasak nasi.",
+          "explanation": "Jawaban yang tepat: Ibu memasak nasi.. Pelajari kembali bagian Bab 1 • Perasaan dan Tanda Baca."
+        },
+        {
+          "type": "mc",
+          "question": "Untuk menguji pemahamanmu, Kalimat yang benar adalah ...",
+          "answer": "Ibu memasak nasi.",
+          "options": [
+            "ibu memasak nasi.",
+            "Ibu memasak nasi.",
+            "Ibu memasak nasi?"
+          ],
+          "explanation": "Ingat kembali materi Bab 1 • Perasaan dan Tanda Baca. Jawaban yang tepat adalah: Ibu memasak nasi.."
+        },
+        {
+          "type": "fill",
+          "question": "Tuliskan jawaban singkat untuk pertanyaan berikut: Tanda baca di akhir kalimat berita adalah ...",
+          "answer": ".",
+          "explanation": "Jawaban yang tepat: .. Pelajari kembali bagian Bab 1 • Perasaan dan Tanda Baca."
+        },
+        {
+          "type": "fill",
+          "question": "Isilah dengan jawaban yang tepat: Penulisan nama yang benar adalah ...",
+          "answer": "Farel",
+          "explanation": "Jawaban yang tepat: Farel. Pelajari kembali bagian Bab 1 • Perasaan dan Tanda Baca."
+        },
+        {
+          "type": "fill",
+          "question": "Lengkapi jawaban berdasarkan materi: Perasaan ketika mendapat hadiah adalah ...",
+          "answer": "senang",
+          "explanation": "Jawaban yang tepat: senang. Pelajari kembali bagian Bab 1 • Perasaan dan Tanda Baca."
+        },
+        {
+          "type": "mc",
+          "question": "Manakah jawaban yang benar untuk soal berikut? Penulisan nama yang benar adalah ...",
+          "answer": "Farel",
+          "options": [
+            "farel",
+            "Farel",
+            "FArel"
+          ],
+          "explanation": "Ingat kembali materi Bab 1 • Perasaan dan Tanda Baca. Jawaban yang tepat adalah: Farel."
+        },
+        {
+          "type": "mc",
+          "question": "Manakah jawaban yang benar untuk soal berikut? Perasaan ketika mendapat hadiah adalah ...",
+          "answer": "senang",
+          "options": [
+            "marah",
+            "senang",
+            "takut"
+          ],
+          "explanation": "Ingat kembali materi Bab 1 • Perasaan dan Tanda Baca. Jawaban yang tepat adalah: senang."
+        },
+        {
+          "type": "fill",
+          "question": "Tuliskan jawaban singkat untuk pertanyaan berikut: Kalimat yang benar adalah ...",
+          "answer": "Ibu memasak nasi.",
+          "explanation": "Jawaban yang tepat: Ibu memasak nasi.. Pelajari kembali bagian Bab 1 • Perasaan dan Tanda Baca."
+        },
+        {
+          "type": "fill",
+          "question": "Isilah dengan jawaban yang tepat: Tanda baca di akhir kalimat berita adalah ...",
+          "answer": ".",
+          "explanation": "Jawaban yang tepat: .. Pelajari kembali bagian Bab 1 • Perasaan dan Tanda Baca."
+        },
+        {
+          "type": "mc",
+          "question": "Bacalah dengan teliti, lalu jawab: Kalimat yang benar adalah ...",
+          "answer": "Ibu memasak nasi.",
+          "options": [
+            "ibu memasak nasi.",
+            "Ibu memasak nasi.",
+            "Ibu memasak nasi?"
+          ],
+          "explanation": "Ingat kembali materi Bab 1 • Perasaan dan Tanda Baca. Jawaban yang tepat adalah: Ibu memasak nasi.."
+        },
+        {
+          "type": "mc",
+          "question": "Perhatikan materi pada bab ini. Penulisan nama yang benar adalah ...",
+          "answer": "Farel",
+          "options": [
+            "farel",
+            "Farel",
+            "FArel"
+          ],
+          "explanation": "Ingat kembali materi Bab 1 • Perasaan dan Tanda Baca. Jawaban yang tepat adalah: Farel."
+        }
+      ]
+    },
+    {
+      "title": "Bab 2 • Kalimat Tanya, S-P-O, dan Grafik",
+      "material": "Kalimat tanya digunakan untuk menanyakan sesuatu dan diakhiri tanda tanya (?). Kata tanya antara lain apa, siapa, kapan, di mana, mengapa, dan bagaimana. Susunan sederhana kalimat adalah Subjek (S), Predikat (P), dan Objek (O). Grafik menyajikan data dalam bentuk gambar atau batang sehingga mudah dibandingkan.",
+      "example": "“Siapa nama temanmu?” menanyakan orang. “Ibu membaca buku.” S = Ibu, P = membaca, O = buku.",
+      "question_bank": [
+        {
+          "type": "mc",
+          "question": "Bacalah dengan teliti, lalu jawab: Kata tanya untuk menanyakan tempat adalah ...",
+          "answer": "di mana",
+          "options": [
+            "siapa",
+            "di mana",
+            "kapan"
+          ],
+          "explanation": "Ingat kembali materi Bab 2 • Kalimat Tanya, S-P-O, dan Grafik. Jawaban yang tepat adalah: di mana."
+        },
+        {
+          "type": "fill",
+          "question": "Tulis istilah atau jawaban yang paling tepat: Pada kalimat “Ibu memasak sup”, predikatnya adalah ...",
+          "answer": "memasak",
+          "explanation": "Jawaban yang tepat: memasak. Pelajari kembali bagian Bab 2 • Kalimat Tanya, S-P-O, dan Grafik."
+        },
+        {
+          "type": "mc",
+          "question": "Bacalah dengan teliti, lalu jawab: Grafik menunjukkan Farel membaca 6 buku dan Budi 9 buku. Yang membaca lebih banyak adalah ...",
+          "answer": "Budi",
+          "options": [
+            "Farel",
+            "Budi",
+            "sama banyak"
+          ],
+          "explanation": "Ingat kembali materi Bab 2 • Kalimat Tanya, S-P-O, dan Grafik. Jawaban yang tepat adalah: Budi."
+        },
+        {
+          "type": "mc",
+          "question": "Untuk menguji pemahamanmu, Grafik menunjukkan Farel membaca 6 buku dan Budi 9 buku. Yang membaca lebih banyak adalah ...",
+          "answer": "Budi",
+          "options": [
+            "Farel",
+            "Budi",
+            "sama banyak"
+          ],
+          "explanation": "Ingat kembali materi Bab 2 • Kalimat Tanya, S-P-O, dan Grafik. Jawaban yang tepat adalah: Budi."
+        },
+        {
+          "type": "fill",
+          "question": "Tulis istilah atau jawaban yang paling tepat: Tanda baca di akhir kalimat tanya adalah ...",
+          "answer": "?",
+          "explanation": "Jawaban yang tepat: ?. Pelajari kembali bagian Bab 2 • Kalimat Tanya, S-P-O, dan Grafik."
+        },
+        {
+          "type": "fill",
+          "question": "Lengkapi jawaban berdasarkan materi: Grafik menunjukkan Farel membaca 6 buku dan Budi 9 buku. Yang membaca lebih banyak adalah ...",
+          "answer": "Budi",
+          "explanation": "Jawaban yang tepat: Budi. Pelajari kembali bagian Bab 2 • Kalimat Tanya, S-P-O, dan Grafik."
+        },
+        {
+          "type": "mc",
+          "question": "Pilih jawaban yang paling tepat: Kata tanya untuk menanyakan tempat adalah ...",
+          "answer": "di mana",
+          "options": [
+            "siapa",
+            "di mana",
+            "kapan"
+          ],
+          "explanation": "Ingat kembali materi Bab 2 • Kalimat Tanya, S-P-O, dan Grafik. Jawaban yang tepat adalah: di mana."
+        },
+        {
+          "type": "fill",
+          "question": "Jawablah tanpa melihat catatan: Kata tanya untuk menanyakan tempat adalah ...",
+          "answer": "di mana",
+          "explanation": "Jawaban yang tepat: di mana. Pelajari kembali bagian Bab 2 • Kalimat Tanya, S-P-O, dan Grafik."
+        },
+        {
+          "type": "mc",
+          "question": "Manakah jawaban yang benar untuk soal berikut? Kata tanya untuk menanyakan tempat adalah ...",
+          "answer": "di mana",
+          "options": [
+            "siapa",
+            "di mana",
+            "kapan"
+          ],
+          "explanation": "Ingat kembali materi Bab 2 • Kalimat Tanya, S-P-O, dan Grafik. Jawaban yang tepat adalah: di mana."
+        },
+        {
+          "type": "mc",
+          "question": "Perhatikan materi pada bab ini. Pada kalimat “Ibu memasak sup”, predikatnya adalah ...",
+          "answer": "memasak",
+          "options": [
+            "Ibu",
+            "memasak",
+            "sup"
+          ],
+          "explanation": "Ingat kembali materi Bab 2 • Kalimat Tanya, S-P-O, dan Grafik. Jawaban yang tepat adalah: memasak."
+        },
+        {
+          "type": "mc",
+          "question": "Manakah jawaban yang benar untuk soal berikut? Tanda baca di akhir kalimat tanya adalah ...",
+          "answer": "?",
+          "options": [
+            ".",
+            "?",
+            "!"
+          ],
+          "explanation": "Ingat kembali materi Bab 2 • Kalimat Tanya, S-P-O, dan Grafik. Jawaban yang tepat adalah: ?."
+        },
+        {
+          "type": "fill",
+          "question": "Lengkapi jawaban berdasarkan materi: Kata tanya untuk menanyakan tempat adalah ...",
+          "answer": "di mana",
+          "explanation": "Jawaban yang tepat: di mana. Pelajari kembali bagian Bab 2 • Kalimat Tanya, S-P-O, dan Grafik."
+        },
+        {
+          "type": "fill",
+          "question": "Isilah dengan jawaban yang tepat: Pada kalimat “Ibu memasak sup”, predikatnya adalah ...",
+          "answer": "memasak",
+          "explanation": "Jawaban yang tepat: memasak. Pelajari kembali bagian Bab 2 • Kalimat Tanya, S-P-O, dan Grafik."
+        },
+        {
+          "type": "fill",
+          "question": "Jawablah tanpa melihat catatan: Tanda baca di akhir kalimat tanya adalah ...",
+          "answer": "?",
+          "explanation": "Jawaban yang tepat: ?. Pelajari kembali bagian Bab 2 • Kalimat Tanya, S-P-O, dan Grafik."
+        },
+        {
+          "type": "mc",
+          "question": "Perhatikan materi pada bab ini. Tanda baca di akhir kalimat tanya adalah ...",
+          "answer": "?",
+          "options": [
+            ".",
+            "?",
+            "!"
+          ],
+          "explanation": "Ingat kembali materi Bab 2 • Kalimat Tanya, S-P-O, dan Grafik. Jawaban yang tepat adalah: ?."
+        },
+        {
+          "type": "fill",
+          "question": "Isilah dengan jawaban yang tepat: Tanda baca di akhir kalimat tanya adalah ...",
+          "answer": "?",
+          "explanation": "Jawaban yang tepat: ?. Pelajari kembali bagian Bab 2 • Kalimat Tanya, S-P-O, dan Grafik."
+        },
+        {
+          "type": "mc",
+          "question": "Untuk menguji pemahamanmu, Pada kalimat “Ibu memasak sup”, predikatnya adalah ...",
+          "answer": "memasak",
+          "options": [
+            "Ibu",
+            "memasak",
+            "sup"
+          ],
+          "explanation": "Ingat kembali materi Bab 2 • Kalimat Tanya, S-P-O, dan Grafik. Jawaban yang tepat adalah: memasak."
+        },
+        {
+          "type": "fill",
+          "question": "Tuliskan jawaban singkat untuk pertanyaan berikut: Pada kalimat “Ibu memasak sup”, predikatnya adalah ...",
+          "answer": "memasak",
+          "explanation": "Jawaban yang tepat: memasak. Pelajari kembali bagian Bab 2 • Kalimat Tanya, S-P-O, dan Grafik."
+        },
+        {
+          "type": "fill",
+          "question": "Tuliskan jawaban singkat untuk pertanyaan berikut: Grafik menunjukkan Farel membaca 6 buku dan Budi 9 buku. Yang membaca lebih banyak adalah ...",
+          "answer": "Budi",
+          "explanation": "Jawaban yang tepat: Budi. Pelajari kembali bagian Bab 2 • Kalimat Tanya, S-P-O, dan Grafik."
+        },
+        {
+          "type": "mc",
+          "question": "Pilih jawaban yang paling tepat: Tanda baca di akhir kalimat tanya adalah ...",
+          "answer": "?",
+          "options": [
+            ".",
+            "?",
+            "!"
+          ],
+          "explanation": "Ingat kembali materi Bab 2 • Kalimat Tanya, S-P-O, dan Grafik. Jawaban yang tepat adalah: ?."
+        }
+      ]
+    },
+    {
+      "title": "Bab 3 • Kata Depan di-, Tanda Seru, dan Rambu",
+      "material": "Kata depan “di” menunjukkan tempat dan ditulis terpisah, misalnya di rumah, di kelas. Awalan “di-” membentuk kata kerja pasif dan ditulis serangkai, misalnya dibaca, ditulis. Tanda seru (!) digunakan untuk seruan atau perintah. Rambu lalu lintas memberi petunjuk, larangan, atau peringatan. Tempat umum misalnya pasar, taman, perpustakaan, dan rumah sakit. Benda berbahaya di dapur misalnya pisau dan kompor panas.",
+      "example": "Buku disimpan di tas. “Ayo, kita berolahraga!” adalah kalimat seruan.",
+      "question_bank": [
+        {
+          "type": "fill",
+          "question": "Jawablah tanpa melihat catatan: Kata berawalan di- adalah ...",
+          "answer": "dibaca",
+          "explanation": "Jawaban yang tepat: dibaca. Pelajari kembali bagian Bab 3 • Kata Depan di-, Tanda Seru, dan Rambu."
+        },
+        {
+          "type": "fill",
+          "question": "Isilah dengan jawaban yang tepat: Kata berawalan di- adalah ...",
+          "answer": "dibaca",
+          "explanation": "Jawaban yang tepat: dibaca. Pelajari kembali bagian Bab 3 • Kata Depan di-, Tanda Seru, dan Rambu."
+        },
+        {
+          "type": "mc",
+          "question": "Pilih jawaban yang paling tepat: Kata berawalan di- adalah ...",
+          "answer": "dibaca",
+          "options": [
+            "di sekolah",
+            "di taman",
+            "dibaca"
+          ],
+          "explanation": "Ingat kembali materi Bab 3 • Kata Depan di-, Tanda Seru, dan Rambu. Jawaban yang tepat adalah: dibaca."
+        },
+        {
+          "type": "fill",
+          "question": "Tuliskan jawaban singkat untuk pertanyaan berikut: Kalimat yang tepat memakai tanda seru adalah ...",
+          "answer": "Ayo, kita bermain!",
+          "explanation": "Jawaban yang tepat: Ayo, kita bermain!. Pelajari kembali bagian Bab 3 • Kata Depan di-, Tanda Seru, dan Rambu."
+        },
+        {
+          "type": "fill",
+          "question": "Lengkapi jawaban berdasarkan materi: Benda berbahaya di dapur adalah ...",
+          "answer": "pisau",
+          "explanation": "Jawaban yang tepat: pisau. Pelajari kembali bagian Bab 3 • Kata Depan di-, Tanda Seru, dan Rambu."
+        },
+        {
+          "type": "fill",
+          "question": "Jawablah tanpa melihat catatan: Penulisan kata depan yang benar adalah ...",
+          "answer": "di rumah",
+          "explanation": "Jawaban yang tepat: di rumah. Pelajari kembali bagian Bab 3 • Kata Depan di-, Tanda Seru, dan Rambu."
+        },
+        {
+          "type": "fill",
+          "question": "Tulis istilah atau jawaban yang paling tepat: Kata berawalan di- adalah ...",
+          "answer": "dibaca",
+          "explanation": "Jawaban yang tepat: dibaca. Pelajari kembali bagian Bab 3 • Kata Depan di-, Tanda Seru, dan Rambu."
+        },
+        {
+          "type": "fill",
+          "question": "Tulis istilah atau jawaban yang paling tepat: Kalimat yang tepat memakai tanda seru adalah ...",
+          "answer": "Ayo, kita bermain!",
+          "explanation": "Jawaban yang tepat: Ayo, kita bermain!. Pelajari kembali bagian Bab 3 • Kata Depan di-, Tanda Seru, dan Rambu."
+        },
+        {
+          "type": "mc",
+          "question": "Bacalah dengan teliti, lalu jawab: Benda berbahaya di dapur adalah ...",
+          "answer": "pisau",
+          "options": [
+            "bantal",
+            "pisau",
+            "buku"
+          ],
+          "explanation": "Ingat kembali materi Bab 3 • Kata Depan di-, Tanda Seru, dan Rambu. Jawaban yang tepat adalah: pisau."
+        },
+        {
+          "type": "mc",
+          "question": "Untuk menguji pemahamanmu, Benda berbahaya di dapur adalah ...",
+          "answer": "pisau",
+          "options": [
+            "bantal",
+            "pisau",
+            "buku"
+          ],
+          "explanation": "Ingat kembali materi Bab 3 • Kata Depan di-, Tanda Seru, dan Rambu. Jawaban yang tepat adalah: pisau."
+        },
+        {
+          "type": "mc",
+          "question": "Manakah jawaban yang benar untuk soal berikut? Kata berawalan di- adalah ...",
+          "answer": "dibaca",
+          "options": [
+            "di sekolah",
+            "di taman",
+            "dibaca"
+          ],
+          "explanation": "Ingat kembali materi Bab 3 • Kata Depan di-, Tanda Seru, dan Rambu. Jawaban yang tepat adalah: dibaca."
+        },
+        {
+          "type": "mc",
+          "question": "Perhatikan materi pada bab ini. Kata berawalan di- adalah ...",
+          "answer": "dibaca",
+          "options": [
+            "di sekolah",
+            "di taman",
+            "dibaca"
+          ],
+          "explanation": "Ingat kembali materi Bab 3 • Kata Depan di-, Tanda Seru, dan Rambu. Jawaban yang tepat adalah: dibaca."
+        },
+        {
+          "type": "mc",
+          "question": "Manakah jawaban yang benar untuk soal berikut? Penulisan kata depan yang benar adalah ...",
+          "answer": "di rumah",
+          "options": [
+            "dirumah",
+            "di rumah",
+            "diRumah"
+          ],
+          "explanation": "Ingat kembali materi Bab 3 • Kata Depan di-, Tanda Seru, dan Rambu. Jawaban yang tepat adalah: di rumah."
+        },
+        {
+          "type": "mc",
+          "question": "Pilih jawaban yang paling tepat: Penulisan kata depan yang benar adalah ...",
+          "answer": "di rumah",
+          "options": [
+            "dirumah",
+            "di rumah",
+            "diRumah"
+          ],
+          "explanation": "Ingat kembali materi Bab 3 • Kata Depan di-, Tanda Seru, dan Rambu. Jawaban yang tepat adalah: di rumah."
+        },
+        {
+          "type": "fill",
+          "question": "Tuliskan jawaban singkat untuk pertanyaan berikut: Benda berbahaya di dapur adalah ...",
+          "answer": "pisau",
+          "explanation": "Jawaban yang tepat: pisau. Pelajari kembali bagian Bab 3 • Kata Depan di-, Tanda Seru, dan Rambu."
+        },
+        {
+          "type": "mc",
+          "question": "Untuk menguji pemahamanmu, Kalimat yang tepat memakai tanda seru adalah ...",
+          "answer": "Ayo, kita bermain!",
+          "options": [
+            "Ayo, kita bermain!",
+            "Di mana rumahmu.",
+            "Ibu memasak nasi?"
+          ],
+          "explanation": "Ingat kembali materi Bab 3 • Kata Depan di-, Tanda Seru, dan Rambu. Jawaban yang tepat adalah: Ayo, kita bermain!."
+        },
+        {
+          "type": "fill",
+          "question": "Isilah dengan jawaban yang tepat: Kalimat yang tepat memakai tanda seru adalah ...",
+          "answer": "Ayo, kita bermain!",
+          "explanation": "Jawaban yang tepat: Ayo, kita bermain!. Pelajari kembali bagian Bab 3 • Kata Depan di-, Tanda Seru, dan Rambu."
+        },
+        {
+          "type": "mc",
+          "question": "Bacalah dengan teliti, lalu jawab: Penulisan kata depan yang benar adalah ...",
+          "answer": "di rumah",
+          "options": [
+            "dirumah",
+            "di rumah",
+            "diRumah"
+          ],
+          "explanation": "Ingat kembali materi Bab 3 • Kata Depan di-, Tanda Seru, dan Rambu. Jawaban yang tepat adalah: di rumah."
+        },
+        {
+          "type": "fill",
+          "question": "Lengkapi jawaban berdasarkan materi: Penulisan kata depan yang benar adalah ...",
+          "answer": "di rumah",
+          "explanation": "Jawaban yang tepat: di rumah. Pelajari kembali bagian Bab 3 • Kata Depan di-, Tanda Seru, dan Rambu."
+        },
+        {
+          "type": "mc",
+          "question": "Perhatikan materi pada bab ini. Kalimat yang tepat memakai tanda seru adalah ...",
+          "answer": "Ayo, kita bermain!",
+          "options": [
+            "Ayo, kita bermain!",
+            "Di mana rumahmu.",
+            "Ibu memasak nasi?"
+          ],
+          "explanation": "Ingat kembali materi Bab 3 • Kata Depan di-, Tanda Seru, dan Rambu. Jawaban yang tepat adalah: Ayo, kita bermain!."
+        }
+      ]
+    },
+    {
+      "title": "Bab 4 • Fakta, Opini, dan Keluarga",
+      "material": "Fakta adalah informasi yang dapat dibuktikan kebenarannya. Opini adalah pendapat atau penilaian seseorang. Kata kerja aktif menunjukkan subjek melakukan tindakan, misalnya Ayah membersihkan halaman. Kalimat pasif menunjukkan subjek dikenai tindakan, misalnya Halaman dibersihkan Ayah. Anggota keluarga memiliki tugas dan tanggung jawab. Proses kain Ulos pada kisi-kisi: menenun, memintal, mewarnai, menjemur.",
+      "example": "“Ulos terbuat dari benang” adalah fakta. “Ulos sangat indah” adalah opini. Tugas anak dapat berupa merapikan tempat tidur.",
+      "question_bank": [
+        {
+          "type": "fill",
+          "question": "Tulis istilah atau jawaban yang paling tepat: “Es krim itu sangat enak” termasuk ...",
+          "answer": "opini",
+          "explanation": "Jawaban yang tepat: opini. Pelajari kembali bagian Bab 4 • Fakta, Opini, dan Keluarga."
+        },
+        {
+          "type": "mc",
+          "question": "Manakah jawaban yang benar untuk soal berikut? “Es krim itu sangat enak” termasuk ...",
+          "answer": "opini",
+          "options": [
+            "fakta",
+            "opini",
+            "larangan"
+          ],
+          "explanation": "Ingat kembali materi Bab 4 • Fakta, Opini, dan Keluarga. Jawaban yang tepat adalah: opini."
+        },
+        {
+          "type": "mc",
+          "question": "Bacalah dengan teliti, lalu jawab: “Ulos terbuat dari benang” termasuk ...",
+          "answer": "fakta",
+          "options": [
+            "opini",
+            "fakta",
+            "perintah"
+          ],
+          "explanation": "Ingat kembali materi Bab 4 • Fakta, Opini, dan Keluarga. Jawaban yang tepat adalah: fakta."
+        },
+        {
+          "type": "mc",
+          "question": "Pilih jawaban yang paling tepat: “Es krim itu sangat enak” termasuk ...",
+          "answer": "opini",
+          "options": [
+            "fakta",
+            "opini",
+            "larangan"
+          ],
+          "explanation": "Ingat kembali materi Bab 4 • Fakta, Opini, dan Keluarga. Jawaban yang tepat adalah: opini."
+        },
+        {
+          "type": "mc",
+          "question": "Untuk menguji pemahamanmu, Kalimat aktif adalah ...",
+          "answer": "Ibu menjemur pakaian.",
+          "options": [
+            "Pakaian dijemur Ibu.",
+            "Ibu menjemur pakaian.",
+            "Buku dibaca Farel."
+          ],
+          "explanation": "Ingat kembali materi Bab 4 • Fakta, Opini, dan Keluarga. Jawaban yang tepat adalah: Ibu menjemur pakaian.."
+        },
+        {
+          "type": "fill",
+          "question": "Tulis istilah atau jawaban yang paling tepat: Kalimat aktif adalah ...",
+          "answer": "Ibu menjemur pakaian.",
+          "explanation": "Jawaban yang tepat: Ibu menjemur pakaian.. Pelajari kembali bagian Bab 4 • Fakta, Opini, dan Keluarga."
+        },
+        {
+          "type": "fill",
+          "question": "Jawablah tanpa melihat catatan: “Es krim itu sangat enak” termasuk ...",
+          "answer": "opini",
+          "explanation": "Jawaban yang tepat: opini. Pelajari kembali bagian Bab 4 • Fakta, Opini, dan Keluarga."
+        },
+        {
+          "type": "mc",
+          "question": "Bacalah dengan teliti, lalu jawab: Tugas anak di rumah yang menunjukkan tanggung jawab adalah ...",
+          "answer": "merapikan tempat tidur",
+          "options": [
+            "membiarkan mainan berserakan",
+            "merapikan tempat tidur",
+            "menonton televisi sepanjang hari"
+          ],
+          "explanation": "Ingat kembali materi Bab 4 • Fakta, Opini, dan Keluarga. Jawaban yang tepat adalah: merapikan tempat tidur."
+        },
+        {
+          "type": "mc",
+          "question": "Manakah jawaban yang benar untuk soal berikut? “Ulos terbuat dari benang” termasuk ...",
+          "answer": "fakta",
+          "options": [
+            "opini",
+            "fakta",
+            "perintah"
+          ],
+          "explanation": "Ingat kembali materi Bab 4 • Fakta, Opini, dan Keluarga. Jawaban yang tepat adalah: fakta."
+        },
+        {
+          "type": "mc",
+          "question": "Untuk menguji pemahamanmu, Tugas anak di rumah yang menunjukkan tanggung jawab adalah ...",
+          "answer": "merapikan tempat tidur",
+          "options": [
+            "membiarkan mainan berserakan",
+            "merapikan tempat tidur",
+            "menonton televisi sepanjang hari"
+          ],
+          "explanation": "Ingat kembali materi Bab 4 • Fakta, Opini, dan Keluarga. Jawaban yang tepat adalah: merapikan tempat tidur."
+        },
+        {
+          "type": "fill",
+          "question": "Jawablah tanpa melihat catatan: “Ulos terbuat dari benang” termasuk ...",
+          "answer": "fakta",
+          "explanation": "Jawaban yang tepat: fakta. Pelajari kembali bagian Bab 4 • Fakta, Opini, dan Keluarga."
+        },
+        {
+          "type": "fill",
+          "question": "Tuliskan jawaban singkat untuk pertanyaan berikut: Kalimat aktif adalah ...",
+          "answer": "Ibu menjemur pakaian.",
+          "explanation": "Jawaban yang tepat: Ibu menjemur pakaian.. Pelajari kembali bagian Bab 4 • Fakta, Opini, dan Keluarga."
+        },
+        {
+          "type": "mc",
+          "question": "Pilih jawaban yang paling tepat: “Ulos terbuat dari benang” termasuk ...",
+          "answer": "fakta",
+          "options": [
+            "opini",
+            "fakta",
+            "perintah"
+          ],
+          "explanation": "Ingat kembali materi Bab 4 • Fakta, Opini, dan Keluarga. Jawaban yang tepat adalah: fakta."
+        },
+        {
+          "type": "fill",
+          "question": "Tuliskan jawaban singkat untuk pertanyaan berikut: Tugas anak di rumah yang menunjukkan tanggung jawab adalah ...",
+          "answer": "merapikan tempat tidur",
+          "explanation": "Jawaban yang tepat: merapikan tempat tidur. Pelajari kembali bagian Bab 4 • Fakta, Opini, dan Keluarga."
+        },
+        {
+          "type": "fill",
+          "question": "Isilah dengan jawaban yang tepat: “Es krim itu sangat enak” termasuk ...",
+          "answer": "opini",
+          "explanation": "Jawaban yang tepat: opini. Pelajari kembali bagian Bab 4 • Fakta, Opini, dan Keluarga."
+        },
+        {
+          "type": "fill",
+          "question": "Isilah dengan jawaban yang tepat: Kalimat aktif adalah ...",
+          "answer": "Ibu menjemur pakaian.",
+          "explanation": "Jawaban yang tepat: Ibu menjemur pakaian.. Pelajari kembali bagian Bab 4 • Fakta, Opini, dan Keluarga."
+        },
+        {
+          "type": "fill",
+          "question": "Lengkapi jawaban berdasarkan materi: “Ulos terbuat dari benang” termasuk ...",
+          "answer": "fakta",
+          "explanation": "Jawaban yang tepat: fakta. Pelajari kembali bagian Bab 4 • Fakta, Opini, dan Keluarga."
+        },
+        {
+          "type": "mc",
+          "question": "Perhatikan materi pada bab ini. Kalimat aktif adalah ...",
+          "answer": "Ibu menjemur pakaian.",
+          "options": [
+            "Pakaian dijemur Ibu.",
+            "Ibu menjemur pakaian.",
+            "Buku dibaca Farel."
+          ],
+          "explanation": "Ingat kembali materi Bab 4 • Fakta, Opini, dan Keluarga. Jawaban yang tepat adalah: Ibu menjemur pakaian.."
+        },
+        {
+          "type": "mc",
+          "question": "Perhatikan materi pada bab ini. “Es krim itu sangat enak” termasuk ...",
+          "answer": "opini",
+          "options": [
+            "fakta",
+            "opini",
+            "larangan"
+          ],
+          "explanation": "Ingat kembali materi Bab 4 • Fakta, Opini, dan Keluarga. Jawaban yang tepat adalah: opini."
+        },
+        {
+          "type": "fill",
+          "question": "Lengkapi jawaban berdasarkan materi: Tugas anak di rumah yang menunjukkan tanggung jawab adalah ...",
+          "answer": "merapikan tempat tidur",
+          "explanation": "Jawaban yang tepat: merapikan tempat tidur. Pelajari kembali bagian Bab 4 • Fakta, Opini, dan Keluarga."
+        }
+      ]
+    }
+  ],
+  "semester_exam": [
+    {
+      "type": "fill",
+      "question": "Tulis istilah atau jawaban yang paling tepat: Pada kalimat “Ibu memasak sup”, predikatnya adalah ...",
+      "answer": "memasak",
+      "options": null,
+      "explanation": "Jawaban yang tepat: memasak. Pelajari kembali bagian Bab 2 • Kalimat Tanya, S-P-O, dan Grafik.",
+      "chapter": "Bab 2 • Kalimat Tanya, S-P-O, dan Grafik"
+    },
+    {
+      "type": "fill",
+      "question": "Tulis istilah atau jawaban yang paling tepat: “Es krim itu sangat enak” termasuk ...",
+      "answer": "opini",
+      "options": null,
+      "explanation": "Jawaban yang tepat: opini. Pelajari kembali bagian Bab 4 • Fakta, Opini, dan Keluarga.",
+      "chapter": "Bab 4 • Fakta, Opini, dan Keluarga"
+    },
+    {
+      "type": "mc",
+      "question": "Untuk menguji pemahamanmu, Grafik menunjukkan Farel membaca 6 buku dan Budi 9 buku. Yang membaca lebih banyak adalah ...",
+      "answer": "Budi",
+      "options": [
+        "Farel",
+        "Budi",
+        "sama banyak"
+      ],
+      "explanation": "Ingat kembali materi Bab 2 • Kalimat Tanya, S-P-O, dan Grafik. Jawaban yang tepat adalah: Budi.",
+      "chapter": "Bab 2 • Kalimat Tanya, S-P-O, dan Grafik"
+    },
+    {
+      "type": "mc",
+      "question": "Untuk menguji pemahamanmu, Tanda baca di akhir kalimat berita adalah ...",
+      "answer": ".",
+      "options": [
+        "?",
+        "!",
+        "."
+      ],
+      "explanation": "Ingat kembali materi Bab 1 • Perasaan dan Tanda Baca. Jawaban yang tepat adalah: ..",
+      "chapter": "Bab 1 • Perasaan dan Tanda Baca"
+    },
+    {
+      "type": "fill",
+      "question": "Tulis istilah atau jawaban yang paling tepat: Kalimat aktif adalah ...",
+      "answer": "Ibu menjemur pakaian.",
+      "options": null,
+      "explanation": "Jawaban yang tepat: Ibu menjemur pakaian.. Pelajari kembali bagian Bab 4 • Fakta, Opini, dan Keluarga.",
+      "chapter": "Bab 4 • Fakta, Opini, dan Keluarga"
+    },
+    {
+      "type": "mc",
+      "question": "Pilih jawaban yang paling tepat: Kata berawalan di- adalah ...",
+      "answer": "dibaca",
+      "options": [
+        "di sekolah",
+        "di taman",
+        "dibaca"
+      ],
+      "explanation": "Ingat kembali materi Bab 3 • Kata Depan di-, Tanda Seru, dan Rambu. Jawaban yang tepat adalah: dibaca.",
+      "chapter": "Bab 3 • Kata Depan di-, Tanda Seru, dan Rambu"
+    },
+    {
+      "type": "fill",
+      "question": "Isilah dengan jawaban yang tepat: Kata berawalan di- adalah ...",
+      "answer": "dibaca",
+      "options": null,
+      "explanation": "Jawaban yang tepat: dibaca. Pelajari kembali bagian Bab 3 • Kata Depan di-, Tanda Seru, dan Rambu.",
+      "chapter": "Bab 3 • Kata Depan di-, Tanda Seru, dan Rambu"
+    },
+    {
+      "type": "mc",
+      "question": "Bacalah dengan teliti, lalu jawab: Benda berbahaya di dapur adalah ...",
+      "answer": "pisau",
+      "options": [
+        "bantal",
+        "pisau",
+        "buku"
+      ],
+      "explanation": "Ingat kembali materi Bab 3 • Kata Depan di-, Tanda Seru, dan Rambu. Jawaban yang tepat adalah: pisau.",
+      "chapter": "Bab 3 • Kata Depan di-, Tanda Seru, dan Rambu"
+    },
+    {
+      "type": "mc",
+      "question": "Pilih jawaban yang paling tepat: “Es krim itu sangat enak” termasuk ...",
+      "answer": "opini",
+      "options": [
+        "fakta",
+        "opini",
+        "larangan"
+      ],
+      "explanation": "Ingat kembali materi Bab 4 • Fakta, Opini, dan Keluarga. Jawaban yang tepat adalah: opini.",
+      "chapter": "Bab 4 • Fakta, Opini, dan Keluarga"
+    },
+    {
+      "type": "mc",
+      "question": "Manakah jawaban yang benar untuk soal berikut? Kata berawalan di- adalah ...",
+      "answer": "dibaca",
+      "options": [
+        "di sekolah",
+        "di taman",
+        "dibaca"
+      ],
+      "explanation": "Ingat kembali materi Bab 3 • Kata Depan di-, Tanda Seru, dan Rambu. Jawaban yang tepat adalah: dibaca.",
+      "chapter": "Bab 3 • Kata Depan di-, Tanda Seru, dan Rambu"
+    },
+    {
+      "type": "mc",
+      "question": "Pilih jawaban yang paling tepat: Kata tanya untuk menanyakan tempat adalah ...",
+      "answer": "di mana",
+      "options": [
+        "siapa",
+        "di mana",
+        "kapan"
+      ],
+      "explanation": "Ingat kembali materi Bab 2 • Kalimat Tanya, S-P-O, dan Grafik. Jawaban yang tepat adalah: di mana.",
+      "chapter": "Bab 2 • Kalimat Tanya, S-P-O, dan Grafik"
+    },
+    {
+      "type": "mc",
+      "question": "Bacalah dengan teliti, lalu jawab: “Ulos terbuat dari benang” termasuk ...",
+      "answer": "fakta",
+      "options": [
+        "opini",
+        "fakta",
+        "perintah"
+      ],
+      "explanation": "Ingat kembali materi Bab 4 • Fakta, Opini, dan Keluarga. Jawaban yang tepat adalah: fakta.",
+      "chapter": "Bab 4 • Fakta, Opini, dan Keluarga"
+    },
+    {
+      "type": "mc",
+      "question": "Perhatikan materi pada bab ini. Tanda baca di akhir kalimat berita adalah ...",
+      "answer": ".",
+      "options": [
+        "?",
+        "!",
+        "."
+      ],
+      "explanation": "Ingat kembali materi Bab 1 • Perasaan dan Tanda Baca. Jawaban yang tepat adalah: ..",
+      "chapter": "Bab 1 • Perasaan dan Tanda Baca"
+    },
+    {
+      "type": "fill",
+      "question": "Jawablah tanpa melihat catatan: “Es krim itu sangat enak” termasuk ...",
+      "answer": "opini",
+      "options": null,
+      "explanation": "Jawaban yang tepat: opini. Pelajari kembali bagian Bab 4 • Fakta, Opini, dan Keluarga.",
+      "chapter": "Bab 4 • Fakta, Opini, dan Keluarga"
+    },
+    {
+      "type": "mc",
+      "question": "Manakah jawaban yang benar untuk soal berikut? “Es krim itu sangat enak” termasuk ...",
+      "answer": "opini",
+      "options": [
+        "fakta",
+        "opini",
+        "larangan"
+      ],
+      "explanation": "Ingat kembali materi Bab 4 • Fakta, Opini, dan Keluarga. Jawaban yang tepat adalah: opini.",
+      "chapter": "Bab 4 • Fakta, Opini, dan Keluarga"
+    },
+    {
+      "type": "fill",
+      "question": "Jawablah tanpa melihat catatan: Kata berawalan di- adalah ...",
+      "answer": "dibaca",
+      "options": null,
+      "explanation": "Jawaban yang tepat: dibaca. Pelajari kembali bagian Bab 3 • Kata Depan di-, Tanda Seru, dan Rambu.",
+      "chapter": "Bab 3 • Kata Depan di-, Tanda Seru, dan Rambu"
+    },
+    {
+      "type": "fill",
+      "question": "Tulis istilah atau jawaban yang paling tepat: Tanda baca di akhir kalimat berita adalah ...",
+      "answer": ".",
+      "options": null,
+      "explanation": "Jawaban yang tepat: .. Pelajari kembali bagian Bab 1 • Perasaan dan Tanda Baca.",
+      "chapter": "Bab 1 • Perasaan dan Tanda Baca"
+    },
+    {
+      "type": "fill",
+      "question": "Lengkapi jawaban berdasarkan materi: Grafik menunjukkan Farel membaca 6 buku dan Budi 9 buku. Yang membaca lebih banyak adalah ...",
+      "answer": "Budi",
+      "options": null,
+      "explanation": "Jawaban yang tepat: Budi. Pelajari kembali bagian Bab 2 • Kalimat Tanya, S-P-O, dan Grafik.",
+      "chapter": "Bab 2 • Kalimat Tanya, S-P-O, dan Grafik"
+    },
+    {
+      "type": "fill",
+      "question": "Jawablah tanpa melihat catatan: Perasaan ketika mendapat hadiah adalah ...",
+      "answer": "senang",
+      "options": null,
+      "explanation": "Jawaban yang tepat: senang. Pelajari kembali bagian Bab 1 • Perasaan dan Tanda Baca.",
+      "chapter": "Bab 1 • Perasaan dan Tanda Baca"
+    },
+    {
+      "type": "fill",
+      "question": "Tuliskan jawaban singkat untuk pertanyaan berikut: Kalimat yang tepat memakai tanda seru adalah ...",
+      "answer": "Ayo, kita bermain!",
+      "options": null,
+      "explanation": "Jawaban yang tepat: Ayo, kita bermain!. Pelajari kembali bagian Bab 3 • Kata Depan di-, Tanda Seru, dan Rambu.",
+      "chapter": "Bab 3 • Kata Depan di-, Tanda Seru, dan Rambu"
+    },
+    {
+      "type": "mc",
+      "question": "Pilih jawaban yang paling tepat: Perasaan ketika mendapat hadiah adalah ...",
+      "answer": "senang",
+      "options": [
+        "marah",
+        "senang",
+        "takut"
+      ],
+      "explanation": "Ingat kembali materi Bab 1 • Perasaan dan Tanda Baca. Jawaban yang tepat adalah: senang.",
+      "chapter": "Bab 1 • Perasaan dan Tanda Baca"
+    },
+    {
+      "type": "fill",
+      "question": "Tulis istilah atau jawaban yang paling tepat: Penulisan nama yang benar adalah ...",
+      "answer": "Farel",
+      "options": null,
+      "explanation": "Jawaban yang tepat: Farel. Pelajari kembali bagian Bab 1 • Perasaan dan Tanda Baca.",
+      "chapter": "Bab 1 • Perasaan dan Tanda Baca"
+    },
+    {
+      "type": "fill",
+      "question": "Lengkapi jawaban berdasarkan materi: Benda berbahaya di dapur adalah ...",
+      "answer": "pisau",
+      "options": null,
+      "explanation": "Jawaban yang tepat: pisau. Pelajari kembali bagian Bab 3 • Kata Depan di-, Tanda Seru, dan Rambu.",
+      "chapter": "Bab 3 • Kata Depan di-, Tanda Seru, dan Rambu"
+    },
+    {
+      "type": "fill",
+      "question": "Jawablah tanpa melihat catatan: Penulisan nama yang benar adalah ...",
+      "answer": "Farel",
+      "options": null,
+      "explanation": "Jawaban yang tepat: Farel. Pelajari kembali bagian Bab 1 • Perasaan dan Tanda Baca.",
+      "chapter": "Bab 1 • Perasaan dan Tanda Baca"
+    },
+    {
+      "type": "mc",
+      "question": "Bacalah dengan teliti, lalu jawab: Perasaan ketika mendapat hadiah adalah ...",
+      "answer": "senang",
+      "options": [
+        "marah",
+        "senang",
+        "takut"
+      ],
+      "explanation": "Ingat kembali materi Bab 1 • Perasaan dan Tanda Baca. Jawaban yang tepat adalah: senang.",
+      "chapter": "Bab 1 • Perasaan dan Tanda Baca"
+    },
+    {
+      "type": "mc",
+      "question": "Bacalah dengan teliti, lalu jawab: Kata tanya untuk menanyakan tempat adalah ...",
+      "answer": "di mana",
+      "options": [
+        "siapa",
+        "di mana",
+        "kapan"
+      ],
+      "explanation": "Ingat kembali materi Bab 2 • Kalimat Tanya, S-P-O, dan Grafik. Jawaban yang tepat adalah: di mana.",
+      "chapter": "Bab 2 • Kalimat Tanya, S-P-O, dan Grafik"
+    },
+    {
+      "type": "mc",
+      "question": "Untuk menguji pemahamanmu, Benda berbahaya di dapur adalah ...",
+      "answer": "pisau",
+      "options": [
+        "bantal",
+        "pisau",
+        "buku"
+      ],
+      "explanation": "Ingat kembali materi Bab 3 • Kata Depan di-, Tanda Seru, dan Rambu. Jawaban yang tepat adalah: pisau.",
+      "chapter": "Bab 3 • Kata Depan di-, Tanda Seru, dan Rambu"
+    },
+    {
+      "type": "fill",
+      "question": "Tulis istilah atau jawaban yang paling tepat: Tanda baca di akhir kalimat tanya adalah ...",
+      "answer": "?",
+      "options": null,
+      "explanation": "Jawaban yang tepat: ?. Pelajari kembali bagian Bab 2 • Kalimat Tanya, S-P-O, dan Grafik.",
+      "chapter": "Bab 2 • Kalimat Tanya, S-P-O, dan Grafik"
+    },
+    {
+      "type": "fill",
+      "question": "Jawablah tanpa melihat catatan: Kata tanya untuk menanyakan tempat adalah ...",
+      "answer": "di mana",
+      "options": null,
+      "explanation": "Jawaban yang tepat: di mana. Pelajari kembali bagian Bab 2 • Kalimat Tanya, S-P-O, dan Grafik.",
+      "chapter": "Bab 2 • Kalimat Tanya, S-P-O, dan Grafik"
+    },
+    {
+      "type": "mc",
+      "question": "Bacalah dengan teliti, lalu jawab: Grafik menunjukkan Farel membaca 6 buku dan Budi 9 buku. Yang membaca lebih banyak adalah ...",
+      "answer": "Budi",
+      "options": [
+        "Farel",
+        "Budi",
+        "sama banyak"
+      ],
+      "explanation": "Ingat kembali materi Bab 2 • Kalimat Tanya, S-P-O, dan Grafik. Jawaban yang tepat adalah: Budi.",
+      "chapter": "Bab 2 • Kalimat Tanya, S-P-O, dan Grafik"
+    }
+  ]
+}

@@ -1,0 +1,1017 @@
+{
+  "id": "art",
+  "name": "Seni Rupa",
+  "emoji": "🎨",
+  "chapters": [
+    {
+      "title": "Bab 1 • Garis, Bidang, dan Warna",
+      "material": "Garis dapat lurus, lengkung, zig-zag, atau bergelombang. Bidang adalah bentuk yang dibatasi garis, misalnya segitiga, persegi, persegi panjang, dan lingkaran. Warna panas antara lain merah, jingga, dan kuning. Warna dingin antara lain biru, hijau, dan ungu.",
+      "example": "Matahari dapat digambar dengan warna kuning. Laut dapat digambar dengan warna biru.",
+      "question_bank": [
+        {
+          "type": "fill",
+          "question": "Tulis istilah atau jawaban yang paling tepat: Warna panas adalah ...",
+          "answer": "merah",
+          "explanation": "Jawaban yang tepat: merah. Pelajari kembali bagian Bab 1 • Garis, Bidang, dan Warna."
+        },
+        {
+          "type": "fill",
+          "question": "Jawablah tanpa melihat catatan: Warna panas adalah ...",
+          "answer": "merah",
+          "explanation": "Jawaban yang tepat: merah. Pelajari kembali bagian Bab 1 • Garis, Bidang, dan Warna."
+        },
+        {
+          "type": "fill",
+          "question": "Tuliskan jawaban singkat untuk pertanyaan berikut: Bidang yang memiliki tiga sisi adalah ...",
+          "answer": "segitiga",
+          "explanation": "Jawaban yang tepat: segitiga. Pelajari kembali bagian Bab 1 • Garis, Bidang, dan Warna."
+        },
+        {
+          "type": "mc",
+          "question": "Pilih jawaban yang paling tepat: Contoh garis yang berkelok-kelok adalah ...",
+          "answer": "garis lengkung",
+          "options": [
+            "garis lurus",
+            "garis lengkung",
+            "garis tegak"
+          ],
+          "explanation": "Ingat kembali materi Bab 1 • Garis, Bidang, dan Warna. Jawaban yang tepat adalah: garis lengkung."
+        },
+        {
+          "type": "fill",
+          "question": "Tulis istilah atau jawaban yang paling tepat: Warna dingin adalah ...",
+          "answer": "biru",
+          "explanation": "Jawaban yang tepat: biru. Pelajari kembali bagian Bab 1 • Garis, Bidang, dan Warna."
+        },
+        {
+          "type": "mc",
+          "question": "Untuk menguji pemahamanmu, Warna dingin adalah ...",
+          "answer": "biru",
+          "options": [
+            "kuning",
+            "merah",
+            "biru"
+          ],
+          "explanation": "Ingat kembali materi Bab 1 • Garis, Bidang, dan Warna. Jawaban yang tepat adalah: biru."
+        },
+        {
+          "type": "fill",
+          "question": "Isilah dengan jawaban yang tepat: Warna dingin adalah ...",
+          "answer": "biru",
+          "explanation": "Jawaban yang tepat: biru. Pelajari kembali bagian Bab 1 • Garis, Bidang, dan Warna."
+        },
+        {
+          "type": "fill",
+          "question": "Lengkapi jawaban berdasarkan materi: Contoh garis yang berkelok-kelok adalah ...",
+          "answer": "garis lengkung",
+          "explanation": "Jawaban yang tepat: garis lengkung. Pelajari kembali bagian Bab 1 • Garis, Bidang, dan Warna."
+        },
+        {
+          "type": "mc",
+          "question": "Perhatikan materi pada bab ini. Warna panas adalah ...",
+          "answer": "merah",
+          "options": [
+            "biru",
+            "hijau",
+            "merah"
+          ],
+          "explanation": "Ingat kembali materi Bab 1 • Garis, Bidang, dan Warna. Jawaban yang tepat adalah: merah."
+        },
+        {
+          "type": "mc",
+          "question": "Perhatikan materi pada bab ini. Warna dingin adalah ...",
+          "answer": "biru",
+          "options": [
+            "kuning",
+            "merah",
+            "biru"
+          ],
+          "explanation": "Ingat kembali materi Bab 1 • Garis, Bidang, dan Warna. Jawaban yang tepat adalah: biru."
+        },
+        {
+          "type": "mc",
+          "question": "Untuk menguji pemahamanmu, Bidang yang memiliki tiga sisi adalah ...",
+          "answer": "segitiga",
+          "options": [
+            "segitiga",
+            "lingkaran",
+            "persegi"
+          ],
+          "explanation": "Ingat kembali materi Bab 1 • Garis, Bidang, dan Warna. Jawaban yang tepat adalah: segitiga."
+        },
+        {
+          "type": "mc",
+          "question": "Manakah jawaban yang benar untuk soal berikut? Warna panas adalah ...",
+          "answer": "merah",
+          "options": [
+            "biru",
+            "hijau",
+            "merah"
+          ],
+          "explanation": "Ingat kembali materi Bab 1 • Garis, Bidang, dan Warna. Jawaban yang tepat adalah: merah."
+        },
+        {
+          "type": "fill",
+          "question": "Lengkapi jawaban berdasarkan materi: Bidang yang memiliki tiga sisi adalah ...",
+          "answer": "segitiga",
+          "explanation": "Jawaban yang tepat: segitiga. Pelajari kembali bagian Bab 1 • Garis, Bidang, dan Warna."
+        },
+        {
+          "type": "mc",
+          "question": "Bacalah dengan teliti, lalu jawab: Bidang yang memiliki tiga sisi adalah ...",
+          "answer": "segitiga",
+          "options": [
+            "segitiga",
+            "lingkaran",
+            "persegi"
+          ],
+          "explanation": "Ingat kembali materi Bab 1 • Garis, Bidang, dan Warna. Jawaban yang tepat adalah: segitiga."
+        },
+        {
+          "type": "fill",
+          "question": "Isilah dengan jawaban yang tepat: Warna panas adalah ...",
+          "answer": "merah",
+          "explanation": "Jawaban yang tepat: merah. Pelajari kembali bagian Bab 1 • Garis, Bidang, dan Warna."
+        },
+        {
+          "type": "mc",
+          "question": "Bacalah dengan teliti, lalu jawab: Contoh garis yang berkelok-kelok adalah ...",
+          "answer": "garis lengkung",
+          "options": [
+            "garis lurus",
+            "garis lengkung",
+            "garis tegak"
+          ],
+          "explanation": "Ingat kembali materi Bab 1 • Garis, Bidang, dan Warna. Jawaban yang tepat adalah: garis lengkung."
+        },
+        {
+          "type": "mc",
+          "question": "Manakah jawaban yang benar untuk soal berikut? Contoh garis yang berkelok-kelok adalah ...",
+          "answer": "garis lengkung",
+          "options": [
+            "garis lurus",
+            "garis lengkung",
+            "garis tegak"
+          ],
+          "explanation": "Ingat kembali materi Bab 1 • Garis, Bidang, dan Warna. Jawaban yang tepat adalah: garis lengkung."
+        },
+        {
+          "type": "mc",
+          "question": "Pilih jawaban yang paling tepat: Warna panas adalah ...",
+          "answer": "merah",
+          "options": [
+            "biru",
+            "hijau",
+            "merah"
+          ],
+          "explanation": "Ingat kembali materi Bab 1 • Garis, Bidang, dan Warna. Jawaban yang tepat adalah: merah."
+        },
+        {
+          "type": "fill",
+          "question": "Jawablah tanpa melihat catatan: Contoh garis yang berkelok-kelok adalah ...",
+          "answer": "garis lengkung",
+          "explanation": "Jawaban yang tepat: garis lengkung. Pelajari kembali bagian Bab 1 • Garis, Bidang, dan Warna."
+        },
+        {
+          "type": "fill",
+          "question": "Tuliskan jawaban singkat untuk pertanyaan berikut: Warna dingin adalah ...",
+          "answer": "biru",
+          "explanation": "Jawaban yang tepat: biru. Pelajari kembali bagian Bab 1 • Garis, Bidang, dan Warna."
+        }
+      ]
+    },
+    {
+      "title": "Bab 2 • Mengamati Lingkungan dan Berpendapat",
+      "material": "Mengamati lingkungan membantu kita menemukan bentuk, warna, garis, dan tekstur. Saat menyampaikan pendapat tentang karya seni, gunakan kalimat yang sopan. Pendapat dapat berisi hal yang disukai dan saran yang membangun.",
+      "example": "“Saya suka gambar ini karena warnanya cerah.” “Agar lebih jelas, garis pohonnya dapat ditebalkan.”",
+      "question_bank": [
+        {
+          "type": "mc",
+          "question": "Manakah jawaban yang benar untuk soal berikut? Pendapat yang baik disampaikan dengan ...",
+          "answer": "sopan",
+          "options": [
+            "sopan",
+            "kasar",
+            "mengejek"
+          ],
+          "explanation": "Ingat kembali materi Bab 2 • Mengamati Lingkungan dan Berpendapat. Jawaban yang tepat adalah: sopan."
+        },
+        {
+          "type": "fill",
+          "question": "Isilah dengan jawaban yang tepat: Sebelum membuat karya, kita dapat ... lingkungan sekitar.",
+          "answer": "mengamati",
+          "explanation": "Jawaban yang tepat: mengamati. Pelajari kembali bagian Bab 2 • Mengamati Lingkungan dan Berpendapat."
+        },
+        {
+          "type": "mc",
+          "question": "Pilih jawaban yang paling tepat: Kalimat pendapat adalah ...",
+          "answer": "Saya suka warna gambar ini.",
+          "options": [
+            "Gambar dibuat di kertas.",
+            "Saya suka warna gambar ini.",
+            "Kertas berbentuk persegi."
+          ],
+          "explanation": "Ingat kembali materi Bab 2 • Mengamati Lingkungan dan Berpendapat. Jawaban yang tepat adalah: Saya suka warna gambar ini.."
+        },
+        {
+          "type": "mc",
+          "question": "Pilih jawaban yang paling tepat: Sebelum membuat karya, kita dapat ... lingkungan sekitar.",
+          "answer": "mengamati",
+          "options": [
+            "mengabaikan",
+            "mengamati",
+            "merusak"
+          ],
+          "explanation": "Ingat kembali materi Bab 2 • Mengamati Lingkungan dan Berpendapat. Jawaban yang tepat adalah: mengamati."
+        },
+        {
+          "type": "mc",
+          "question": "Perhatikan materi pada bab ini. Pendapat yang baik disampaikan dengan ...",
+          "answer": "sopan",
+          "options": [
+            "sopan",
+            "kasar",
+            "mengejek"
+          ],
+          "explanation": "Ingat kembali materi Bab 2 • Mengamati Lingkungan dan Berpendapat. Jawaban yang tepat adalah: sopan."
+        },
+        {
+          "type": "fill",
+          "question": "Jawablah tanpa melihat catatan: Pendapat yang baik disampaikan dengan ...",
+          "answer": "sopan",
+          "explanation": "Jawaban yang tepat: sopan. Pelajari kembali bagian Bab 2 • Mengamati Lingkungan dan Berpendapat."
+        },
+        {
+          "type": "mc",
+          "question": "Untuk menguji pemahamanmu, Pendapat yang baik disampaikan dengan ...",
+          "answer": "sopan",
+          "options": [
+            "sopan",
+            "kasar",
+            "mengejek"
+          ],
+          "explanation": "Ingat kembali materi Bab 2 • Mengamati Lingkungan dan Berpendapat. Jawaban yang tepat adalah: sopan."
+        },
+        {
+          "type": "fill",
+          "question": "Lengkapi jawaban berdasarkan materi: Sebelum membuat karya, kita dapat ... lingkungan sekitar.",
+          "answer": "mengamati",
+          "explanation": "Jawaban yang tepat: mengamati. Pelajari kembali bagian Bab 2 • Mengamati Lingkungan dan Berpendapat."
+        },
+        {
+          "type": "fill",
+          "question": "Tuliskan jawaban singkat untuk pertanyaan berikut: Pendapat yang baik disampaikan dengan ...",
+          "answer": "sopan",
+          "explanation": "Jawaban yang tepat: sopan. Pelajari kembali bagian Bab 2 • Mengamati Lingkungan dan Berpendapat."
+        },
+        {
+          "type": "fill",
+          "question": "Tulis istilah atau jawaban yang paling tepat: Kalimat pendapat adalah ...",
+          "answer": "Saya suka warna gambar ini.",
+          "explanation": "Jawaban yang tepat: Saya suka warna gambar ini.. Pelajari kembali bagian Bab 2 • Mengamati Lingkungan dan Berpendapat."
+        },
+        {
+          "type": "fill",
+          "question": "Jawablah tanpa melihat catatan: Sebelum membuat karya, kita dapat ... lingkungan sekitar.",
+          "answer": "mengamati",
+          "explanation": "Jawaban yang tepat: mengamati. Pelajari kembali bagian Bab 2 • Mengamati Lingkungan dan Berpendapat."
+        },
+        {
+          "type": "mc",
+          "question": "Bacalah dengan teliti, lalu jawab: Sebelum membuat karya, kita dapat ... lingkungan sekitar.",
+          "answer": "mengamati",
+          "options": [
+            "mengabaikan",
+            "mengamati",
+            "merusak"
+          ],
+          "explanation": "Ingat kembali materi Bab 2 • Mengamati Lingkungan dan Berpendapat. Jawaban yang tepat adalah: mengamati."
+        },
+        {
+          "type": "fill",
+          "question": "Lengkapi jawaban berdasarkan materi: Kalimat pendapat adalah ...",
+          "answer": "Saya suka warna gambar ini.",
+          "explanation": "Jawaban yang tepat: Saya suka warna gambar ini.. Pelajari kembali bagian Bab 2 • Mengamati Lingkungan dan Berpendapat."
+        },
+        {
+          "type": "mc",
+          "question": "Perhatikan materi pada bab ini. Sebelum membuat karya, kita dapat ... lingkungan sekitar.",
+          "answer": "mengamati",
+          "options": [
+            "mengabaikan",
+            "mengamati",
+            "merusak"
+          ],
+          "explanation": "Ingat kembali materi Bab 2 • Mengamati Lingkungan dan Berpendapat. Jawaban yang tepat adalah: mengamati."
+        },
+        {
+          "type": "fill",
+          "question": "Isilah dengan jawaban yang tepat: Pendapat yang baik disampaikan dengan ...",
+          "answer": "sopan",
+          "explanation": "Jawaban yang tepat: sopan. Pelajari kembali bagian Bab 2 • Mengamati Lingkungan dan Berpendapat."
+        },
+        {
+          "type": "mc",
+          "question": "Manakah jawaban yang benar untuk soal berikut? Sebelum membuat karya, kita dapat ... lingkungan sekitar.",
+          "answer": "mengamati",
+          "options": [
+            "mengabaikan",
+            "mengamati",
+            "merusak"
+          ],
+          "explanation": "Ingat kembali materi Bab 2 • Mengamati Lingkungan dan Berpendapat. Jawaban yang tepat adalah: mengamati."
+        },
+        {
+          "type": "mc",
+          "question": "Untuk menguji pemahamanmu, Kalimat pendapat adalah ...",
+          "answer": "Saya suka warna gambar ini.",
+          "options": [
+            "Gambar dibuat di kertas.",
+            "Saya suka warna gambar ini.",
+            "Kertas berbentuk persegi."
+          ],
+          "explanation": "Ingat kembali materi Bab 2 • Mengamati Lingkungan dan Berpendapat. Jawaban yang tepat adalah: Saya suka warna gambar ini.."
+        },
+        {
+          "type": "mc",
+          "question": "Bacalah dengan teliti, lalu jawab: Kalimat pendapat adalah ...",
+          "answer": "Saya suka warna gambar ini.",
+          "options": [
+            "Gambar dibuat di kertas.",
+            "Saya suka warna gambar ini.",
+            "Kertas berbentuk persegi."
+          ],
+          "explanation": "Ingat kembali materi Bab 2 • Mengamati Lingkungan dan Berpendapat. Jawaban yang tepat adalah: Saya suka warna gambar ini.."
+        },
+        {
+          "type": "fill",
+          "question": "Tulis istilah atau jawaban yang paling tepat: Pendapat yang baik disampaikan dengan ...",
+          "answer": "sopan",
+          "explanation": "Jawaban yang tepat: sopan. Pelajari kembali bagian Bab 2 • Mengamati Lingkungan dan Berpendapat."
+        },
+        {
+          "type": "fill",
+          "question": "Tuliskan jawaban singkat untuk pertanyaan berikut: Kalimat pendapat adalah ...",
+          "answer": "Saya suka warna gambar ini.",
+          "explanation": "Jawaban yang tepat: Saya suka warna gambar ini.. Pelajari kembali bagian Bab 2 • Mengamati Lingkungan dan Berpendapat."
+        }
+      ]
+    },
+    {
+      "title": "Bab 3 • Gagasan Berkarya",
+      "material": "Gagasan karya dapat berasal dari alam, hewan, tumbuhan, benda di rumah, pengalaman, atau imajinasi. Mengamati karya seni di sekitar dapat memberi inspirasi untuk membuat karya sendiri.",
+      "example": "Melihat kupu-kupu di taman dapat menjadi gagasan membuat gambar kupu-kupu.",
+      "question_bank": [
+        {
+          "type": "mc",
+          "question": "Untuk menguji pemahamanmu, Imajinasi dapat menjadi sumber ...",
+          "answer": "gagasan berkarya",
+          "options": [
+            "gagasan berkarya",
+            "aturan lalu lintas",
+            "bilangan"
+          ],
+          "explanation": "Ingat kembali materi Bab 3 • Gagasan Berkarya. Jawaban yang tepat adalah: gagasan berkarya."
+        },
+        {
+          "type": "fill",
+          "question": "Jawablah tanpa melihat catatan: Melihat bunga dapat menginspirasi kita membuat ...",
+          "answer": "gambar bunga",
+          "explanation": "Jawaban yang tepat: gambar bunga. Pelajari kembali bagian Bab 3 • Gagasan Berkarya."
+        },
+        {
+          "type": "fill",
+          "question": "Isilah dengan jawaban yang tepat: Melihat bunga dapat menginspirasi kita membuat ...",
+          "answer": "gambar bunga",
+          "explanation": "Jawaban yang tepat: gambar bunga. Pelajari kembali bagian Bab 3 • Gagasan Berkarya."
+        },
+        {
+          "type": "mc",
+          "question": "Pilih jawaban yang paling tepat: Imajinasi dapat menjadi sumber ...",
+          "answer": "gagasan berkarya",
+          "options": [
+            "gagasan berkarya",
+            "aturan lalu lintas",
+            "bilangan"
+          ],
+          "explanation": "Ingat kembali materi Bab 3 • Gagasan Berkarya. Jawaban yang tepat adalah: gagasan berkarya."
+        },
+        {
+          "type": "fill",
+          "question": "Lengkapi jawaban berdasarkan materi: Sumber gagasan karya seni dapat berasal dari ...",
+          "answer": "lingkungan sekitar",
+          "explanation": "Jawaban yang tepat: lingkungan sekitar. Pelajari kembali bagian Bab 3 • Gagasan Berkarya."
+        },
+        {
+          "type": "mc",
+          "question": "Manakah jawaban yang benar untuk soal berikut? Melihat bunga dapat menginspirasi kita membuat ...",
+          "answer": "gambar bunga",
+          "options": [
+            "gambar bunga",
+            "soal hitungan",
+            "jadwal pelajaran"
+          ],
+          "explanation": "Ingat kembali materi Bab 3 • Gagasan Berkarya. Jawaban yang tepat adalah: gambar bunga."
+        },
+        {
+          "type": "fill",
+          "question": "Lengkapi jawaban berdasarkan materi: Imajinasi dapat menjadi sumber ...",
+          "answer": "gagasan berkarya",
+          "explanation": "Jawaban yang tepat: gagasan berkarya. Pelajari kembali bagian Bab 3 • Gagasan Berkarya."
+        },
+        {
+          "type": "mc",
+          "question": "Bacalah dengan teliti, lalu jawab: Imajinasi dapat menjadi sumber ...",
+          "answer": "gagasan berkarya",
+          "options": [
+            "gagasan berkarya",
+            "aturan lalu lintas",
+            "bilangan"
+          ],
+          "explanation": "Ingat kembali materi Bab 3 • Gagasan Berkarya. Jawaban yang tepat adalah: gagasan berkarya."
+        },
+        {
+          "type": "mc",
+          "question": "Untuk menguji pemahamanmu, Melihat bunga dapat menginspirasi kita membuat ...",
+          "answer": "gambar bunga",
+          "options": [
+            "gambar bunga",
+            "soal hitungan",
+            "jadwal pelajaran"
+          ],
+          "explanation": "Ingat kembali materi Bab 3 • Gagasan Berkarya. Jawaban yang tepat adalah: gambar bunga."
+        },
+        {
+          "type": "fill",
+          "question": "Tuliskan jawaban singkat untuk pertanyaan berikut: Melihat bunga dapat menginspirasi kita membuat ...",
+          "answer": "gambar bunga",
+          "explanation": "Jawaban yang tepat: gambar bunga. Pelajari kembali bagian Bab 3 • Gagasan Berkarya."
+        },
+        {
+          "type": "fill",
+          "question": "Tuliskan jawaban singkat untuk pertanyaan berikut: Imajinasi dapat menjadi sumber ...",
+          "answer": "gagasan berkarya",
+          "explanation": "Jawaban yang tepat: gagasan berkarya. Pelajari kembali bagian Bab 3 • Gagasan Berkarya."
+        },
+        {
+          "type": "mc",
+          "question": "Pilih jawaban yang paling tepat: Sumber gagasan karya seni dapat berasal dari ...",
+          "answer": "lingkungan sekitar",
+          "options": [
+            "lingkungan sekitar",
+            "hanya buku matematika",
+            "hanya angka"
+          ],
+          "explanation": "Ingat kembali materi Bab 3 • Gagasan Berkarya. Jawaban yang tepat adalah: lingkungan sekitar."
+        },
+        {
+          "type": "fill",
+          "question": "Tulis istilah atau jawaban yang paling tepat: Imajinasi dapat menjadi sumber ...",
+          "answer": "gagasan berkarya",
+          "explanation": "Jawaban yang tepat: gagasan berkarya. Pelajari kembali bagian Bab 3 • Gagasan Berkarya."
+        },
+        {
+          "type": "mc",
+          "question": "Perhatikan materi pada bab ini. Sumber gagasan karya seni dapat berasal dari ...",
+          "answer": "lingkungan sekitar",
+          "options": [
+            "lingkungan sekitar",
+            "hanya buku matematika",
+            "hanya angka"
+          ],
+          "explanation": "Ingat kembali materi Bab 3 • Gagasan Berkarya. Jawaban yang tepat adalah: lingkungan sekitar."
+        },
+        {
+          "type": "fill",
+          "question": "Tulis istilah atau jawaban yang paling tepat: Melihat bunga dapat menginspirasi kita membuat ...",
+          "answer": "gambar bunga",
+          "explanation": "Jawaban yang tepat: gambar bunga. Pelajari kembali bagian Bab 3 • Gagasan Berkarya."
+        },
+        {
+          "type": "mc",
+          "question": "Bacalah dengan teliti, lalu jawab: Sumber gagasan karya seni dapat berasal dari ...",
+          "answer": "lingkungan sekitar",
+          "options": [
+            "lingkungan sekitar",
+            "hanya buku matematika",
+            "hanya angka"
+          ],
+          "explanation": "Ingat kembali materi Bab 3 • Gagasan Berkarya. Jawaban yang tepat adalah: lingkungan sekitar."
+        },
+        {
+          "type": "mc",
+          "question": "Manakah jawaban yang benar untuk soal berikut? Sumber gagasan karya seni dapat berasal dari ...",
+          "answer": "lingkungan sekitar",
+          "options": [
+            "lingkungan sekitar",
+            "hanya buku matematika",
+            "hanya angka"
+          ],
+          "explanation": "Ingat kembali materi Bab 3 • Gagasan Berkarya. Jawaban yang tepat adalah: lingkungan sekitar."
+        },
+        {
+          "type": "fill",
+          "question": "Isilah dengan jawaban yang tepat: Sumber gagasan karya seni dapat berasal dari ...",
+          "answer": "lingkungan sekitar",
+          "explanation": "Jawaban yang tepat: lingkungan sekitar. Pelajari kembali bagian Bab 3 • Gagasan Berkarya."
+        },
+        {
+          "type": "fill",
+          "question": "Jawablah tanpa melihat catatan: Sumber gagasan karya seni dapat berasal dari ...",
+          "answer": "lingkungan sekitar",
+          "explanation": "Jawaban yang tepat: lingkungan sekitar. Pelajari kembali bagian Bab 3 • Gagasan Berkarya."
+        },
+        {
+          "type": "mc",
+          "question": "Perhatikan materi pada bab ini. Melihat bunga dapat menginspirasi kita membuat ...",
+          "answer": "gambar bunga",
+          "options": [
+            "gambar bunga",
+            "soal hitungan",
+            "jadwal pelajaran"
+          ],
+          "explanation": "Ingat kembali materi Bab 3 • Gagasan Berkarya. Jawaban yang tepat adalah: gambar bunga."
+        }
+      ]
+    },
+    {
+      "title": "Bab 4 • Alat, Bahan, dan Teknik Karya",
+      "material": "Karya dua dimensi memiliki panjang dan lebar, misalnya gambar atau lukisan di kertas. Alatnya dapat berupa pensil, krayon, kuas, dan cat. Karya tiga dimensi memiliki panjang, lebar, dan tinggi/volume, misalnya patung, vas, atau kerajinan. Bahan dapat berupa plastisin, tanah liat, kertas, atau bahan alam.",
+      "example": "Melukis di kertas adalah karya dua dimensi. Membentuk patung dari plastisin adalah karya tiga dimensi.",
+      "question_bank": [
+        {
+          "type": "fill",
+          "question": "Tuliskan jawaban singkat untuk pertanyaan berikut: Alat untuk mewarnai dengan cat adalah ...",
+          "answer": "kuas",
+          "explanation": "Jawaban yang tepat: kuas. Pelajari kembali bagian Bab 4 • Alat, Bahan, dan Teknik Karya."
+        },
+        {
+          "type": "fill",
+          "question": "Tulis istilah atau jawaban yang paling tepat: Patung memiliki ...",
+          "answer": "panjang, lebar, dan tinggi",
+          "explanation": "Jawaban yang tepat: panjang, lebar, dan tinggi. Pelajari kembali bagian Bab 4 • Alat, Bahan, dan Teknik Karya."
+        },
+        {
+          "type": "fill",
+          "question": "Lengkapi jawaban berdasarkan materi: Lukisan di kertas termasuk karya ...",
+          "answer": "dua dimensi",
+          "explanation": "Jawaban yang tepat: dua dimensi. Pelajari kembali bagian Bab 4 • Alat, Bahan, dan Teknik Karya."
+        },
+        {
+          "type": "mc",
+          "question": "Manakah jawaban yang benar untuk soal berikut? Lukisan di kertas termasuk karya ...",
+          "answer": "dua dimensi",
+          "options": [
+            "dua dimensi",
+            "tiga dimensi",
+            "empat dimensi"
+          ],
+          "explanation": "Ingat kembali materi Bab 4 • Alat, Bahan, dan Teknik Karya. Jawaban yang tepat adalah: dua dimensi."
+        },
+        {
+          "type": "fill",
+          "question": "Isilah dengan jawaban yang tepat: Alat untuk mewarnai dengan cat adalah ...",
+          "answer": "kuas",
+          "explanation": "Jawaban yang tepat: kuas. Pelajari kembali bagian Bab 4 • Alat, Bahan, dan Teknik Karya."
+        },
+        {
+          "type": "mc",
+          "question": "Perhatikan materi pada bab ini. Alat untuk mewarnai dengan cat adalah ...",
+          "answer": "kuas",
+          "options": [
+            "penggaris",
+            "kuas",
+            "penghapus"
+          ],
+          "explanation": "Ingat kembali materi Bab 4 • Alat, Bahan, dan Teknik Karya. Jawaban yang tepat adalah: kuas."
+        },
+        {
+          "type": "fill",
+          "question": "Jawablah tanpa melihat catatan: Patung memiliki ...",
+          "answer": "panjang, lebar, dan tinggi",
+          "explanation": "Jawaban yang tepat: panjang, lebar, dan tinggi. Pelajari kembali bagian Bab 4 • Alat, Bahan, dan Teknik Karya."
+        },
+        {
+          "type": "fill",
+          "question": "Tuliskan jawaban singkat untuk pertanyaan berikut: Bahan yang dapat dibentuk menjadi patung kecil adalah ...",
+          "answer": "plastisin",
+          "explanation": "Jawaban yang tepat: plastisin. Pelajari kembali bagian Bab 4 • Alat, Bahan, dan Teknik Karya."
+        },
+        {
+          "type": "mc",
+          "question": "Manakah jawaban yang benar untuk soal berikut? Patung memiliki ...",
+          "answer": "panjang, lebar, dan tinggi",
+          "options": [
+            "hanya panjang",
+            "panjang, lebar, dan tinggi",
+            "hanya warna"
+          ],
+          "explanation": "Ingat kembali materi Bab 4 • Alat, Bahan, dan Teknik Karya. Jawaban yang tepat adalah: panjang, lebar, dan tinggi."
+        },
+        {
+          "type": "fill",
+          "question": "Jawablah tanpa melihat catatan: Lukisan di kertas termasuk karya ...",
+          "answer": "dua dimensi",
+          "explanation": "Jawaban yang tepat: dua dimensi. Pelajari kembali bagian Bab 4 • Alat, Bahan, dan Teknik Karya."
+        },
+        {
+          "type": "mc",
+          "question": "Bacalah dengan teliti, lalu jawab: Bahan yang dapat dibentuk menjadi patung kecil adalah ...",
+          "answer": "plastisin",
+          "options": [
+            "air",
+            "plastisin",
+            "kertas tipis"
+          ],
+          "explanation": "Ingat kembali materi Bab 4 • Alat, Bahan, dan Teknik Karya. Jawaban yang tepat adalah: plastisin."
+        },
+        {
+          "type": "mc",
+          "question": "Untuk menguji pemahamanmu, Bahan yang dapat dibentuk menjadi patung kecil adalah ...",
+          "answer": "plastisin",
+          "options": [
+            "air",
+            "plastisin",
+            "kertas tipis"
+          ],
+          "explanation": "Ingat kembali materi Bab 4 • Alat, Bahan, dan Teknik Karya. Jawaban yang tepat adalah: plastisin."
+        },
+        {
+          "type": "fill",
+          "question": "Tulis istilah atau jawaban yang paling tepat: Alat untuk mewarnai dengan cat adalah ...",
+          "answer": "kuas",
+          "explanation": "Jawaban yang tepat: kuas. Pelajari kembali bagian Bab 4 • Alat, Bahan, dan Teknik Karya."
+        },
+        {
+          "type": "fill",
+          "question": "Lengkapi jawaban berdasarkan materi: Bahan yang dapat dibentuk menjadi patung kecil adalah ...",
+          "answer": "plastisin",
+          "explanation": "Jawaban yang tepat: plastisin. Pelajari kembali bagian Bab 4 • Alat, Bahan, dan Teknik Karya."
+        },
+        {
+          "type": "mc",
+          "question": "Pilih jawaban yang paling tepat: Lukisan di kertas termasuk karya ...",
+          "answer": "dua dimensi",
+          "options": [
+            "dua dimensi",
+            "tiga dimensi",
+            "empat dimensi"
+          ],
+          "explanation": "Ingat kembali materi Bab 4 • Alat, Bahan, dan Teknik Karya. Jawaban yang tepat adalah: dua dimensi."
+        },
+        {
+          "type": "mc",
+          "question": "Untuk menguji pemahamanmu, Alat untuk mewarnai dengan cat adalah ...",
+          "answer": "kuas",
+          "options": [
+            "penggaris",
+            "kuas",
+            "penghapus"
+          ],
+          "explanation": "Ingat kembali materi Bab 4 • Alat, Bahan, dan Teknik Karya. Jawaban yang tepat adalah: kuas."
+        },
+        {
+          "type": "mc",
+          "question": "Pilih jawaban yang paling tepat: Patung memiliki ...",
+          "answer": "panjang, lebar, dan tinggi",
+          "options": [
+            "hanya panjang",
+            "panjang, lebar, dan tinggi",
+            "hanya warna"
+          ],
+          "explanation": "Ingat kembali materi Bab 4 • Alat, Bahan, dan Teknik Karya. Jawaban yang tepat adalah: panjang, lebar, dan tinggi."
+        },
+        {
+          "type": "fill",
+          "question": "Isilah dengan jawaban yang tepat: Patung memiliki ...",
+          "answer": "panjang, lebar, dan tinggi",
+          "explanation": "Jawaban yang tepat: panjang, lebar, dan tinggi. Pelajari kembali bagian Bab 4 • Alat, Bahan, dan Teknik Karya."
+        },
+        {
+          "type": "mc",
+          "question": "Perhatikan materi pada bab ini. Patung memiliki ...",
+          "answer": "panjang, lebar, dan tinggi",
+          "options": [
+            "hanya panjang",
+            "panjang, lebar, dan tinggi",
+            "hanya warna"
+          ],
+          "explanation": "Ingat kembali materi Bab 4 • Alat, Bahan, dan Teknik Karya. Jawaban yang tepat adalah: panjang, lebar, dan tinggi."
+        },
+        {
+          "type": "mc",
+          "question": "Bacalah dengan teliti, lalu jawab: Lukisan di kertas termasuk karya ...",
+          "answer": "dua dimensi",
+          "options": [
+            "dua dimensi",
+            "tiga dimensi",
+            "empat dimensi"
+          ],
+          "explanation": "Ingat kembali materi Bab 4 • Alat, Bahan, dan Teknik Karya. Jawaban yang tepat adalah: dua dimensi."
+        }
+      ]
+    }
+  ],
+  "semester_exam": [
+    {
+      "type": "fill",
+      "question": "Jawablah tanpa melihat catatan: Pendapat yang baik disampaikan dengan ...",
+      "answer": "sopan",
+      "options": null,
+      "explanation": "Jawaban yang tepat: sopan. Pelajari kembali bagian Bab 2 • Mengamati Lingkungan dan Berpendapat.",
+      "chapter": "Bab 2 • Mengamati Lingkungan dan Berpendapat"
+    },
+    {
+      "type": "mc",
+      "question": "Manakah jawaban yang benar untuk soal berikut? Melihat bunga dapat menginspirasi kita membuat ...",
+      "answer": "gambar bunga",
+      "options": [
+        "gambar bunga",
+        "soal hitungan",
+        "jadwal pelajaran"
+      ],
+      "explanation": "Ingat kembali materi Bab 3 • Gagasan Berkarya. Jawaban yang tepat adalah: gambar bunga.",
+      "chapter": "Bab 3 • Gagasan Berkarya"
+    },
+    {
+      "type": "fill",
+      "question": "Tulis istilah atau jawaban yang paling tepat: Warna dingin adalah ...",
+      "answer": "biru",
+      "options": null,
+      "explanation": "Jawaban yang tepat: biru. Pelajari kembali bagian Bab 1 • Garis, Bidang, dan Warna.",
+      "chapter": "Bab 1 • Garis, Bidang, dan Warna"
+    },
+    {
+      "type": "fill",
+      "question": "Tuliskan jawaban singkat untuk pertanyaan berikut: Pendapat yang baik disampaikan dengan ...",
+      "answer": "sopan",
+      "options": null,
+      "explanation": "Jawaban yang tepat: sopan. Pelajari kembali bagian Bab 2 • Mengamati Lingkungan dan Berpendapat.",
+      "chapter": "Bab 2 • Mengamati Lingkungan dan Berpendapat"
+    },
+    {
+      "type": "fill",
+      "question": "Lengkapi jawaban berdasarkan materi: Sebelum membuat karya, kita dapat ... lingkungan sekitar.",
+      "answer": "mengamati",
+      "options": null,
+      "explanation": "Jawaban yang tepat: mengamati. Pelajari kembali bagian Bab 2 • Mengamati Lingkungan dan Berpendapat.",
+      "chapter": "Bab 2 • Mengamati Lingkungan dan Berpendapat"
+    },
+    {
+      "type": "fill",
+      "question": "Jawablah tanpa melihat catatan: Melihat bunga dapat menginspirasi kita membuat ...",
+      "answer": "gambar bunga",
+      "options": null,
+      "explanation": "Jawaban yang tepat: gambar bunga. Pelajari kembali bagian Bab 3 • Gagasan Berkarya.",
+      "chapter": "Bab 3 • Gagasan Berkarya"
+    },
+    {
+      "type": "mc",
+      "question": "Untuk menguji pemahamanmu, Warna dingin adalah ...",
+      "answer": "biru",
+      "options": [
+        "kuning",
+        "merah",
+        "biru"
+      ],
+      "explanation": "Ingat kembali materi Bab 1 • Garis, Bidang, dan Warna. Jawaban yang tepat adalah: biru.",
+      "chapter": "Bab 1 • Garis, Bidang, dan Warna"
+    },
+    {
+      "type": "mc",
+      "question": "Perhatikan materi pada bab ini. Warna panas adalah ...",
+      "answer": "merah",
+      "options": [
+        "biru",
+        "hijau",
+        "merah"
+      ],
+      "explanation": "Ingat kembali materi Bab 1 • Garis, Bidang, dan Warna. Jawaban yang tepat adalah: merah.",
+      "chapter": "Bab 1 • Garis, Bidang, dan Warna"
+    },
+    {
+      "type": "fill",
+      "question": "Tulis istilah atau jawaban yang paling tepat: Warna panas adalah ...",
+      "answer": "merah",
+      "options": null,
+      "explanation": "Jawaban yang tepat: merah. Pelajari kembali bagian Bab 1 • Garis, Bidang, dan Warna.",
+      "chapter": "Bab 1 • Garis, Bidang, dan Warna"
+    },
+    {
+      "type": "mc",
+      "question": "Pilih jawaban yang paling tepat: Imajinasi dapat menjadi sumber ...",
+      "answer": "gagasan berkarya",
+      "options": [
+        "gagasan berkarya",
+        "aturan lalu lintas",
+        "bilangan"
+      ],
+      "explanation": "Ingat kembali materi Bab 3 • Gagasan Berkarya. Jawaban yang tepat adalah: gagasan berkarya.",
+      "chapter": "Bab 3 • Gagasan Berkarya"
+    },
+    {
+      "type": "mc",
+      "question": "Bacalah dengan teliti, lalu jawab: Imajinasi dapat menjadi sumber ...",
+      "answer": "gagasan berkarya",
+      "options": [
+        "gagasan berkarya",
+        "aturan lalu lintas",
+        "bilangan"
+      ],
+      "explanation": "Ingat kembali materi Bab 3 • Gagasan Berkarya. Jawaban yang tepat adalah: gagasan berkarya.",
+      "chapter": "Bab 3 • Gagasan Berkarya"
+    },
+    {
+      "type": "fill",
+      "question": "Tuliskan jawaban singkat untuk pertanyaan berikut: Bidang yang memiliki tiga sisi adalah ...",
+      "answer": "segitiga",
+      "options": null,
+      "explanation": "Jawaban yang tepat: segitiga. Pelajari kembali bagian Bab 1 • Garis, Bidang, dan Warna.",
+      "chapter": "Bab 1 • Garis, Bidang, dan Warna"
+    },
+    {
+      "type": "mc",
+      "question": "Perhatikan materi pada bab ini. Alat untuk mewarnai dengan cat adalah ...",
+      "answer": "kuas",
+      "options": [
+        "penggaris",
+        "kuas",
+        "penghapus"
+      ],
+      "explanation": "Ingat kembali materi Bab 4 • Alat, Bahan, dan Teknik Karya. Jawaban yang tepat adalah: kuas.",
+      "chapter": "Bab 4 • Alat, Bahan, dan Teknik Karya"
+    },
+    {
+      "type": "mc",
+      "question": "Manakah jawaban yang benar untuk soal berikut? Pendapat yang baik disampaikan dengan ...",
+      "answer": "sopan",
+      "options": [
+        "sopan",
+        "kasar",
+        "mengejek"
+      ],
+      "explanation": "Ingat kembali materi Bab 2 • Mengamati Lingkungan dan Berpendapat. Jawaban yang tepat adalah: sopan.",
+      "chapter": "Bab 2 • Mengamati Lingkungan dan Berpendapat"
+    },
+    {
+      "type": "mc",
+      "question": "Pilih jawaban yang paling tepat: Kalimat pendapat adalah ...",
+      "answer": "Saya suka warna gambar ini.",
+      "options": [
+        "Gambar dibuat di kertas.",
+        "Saya suka warna gambar ini.",
+        "Kertas berbentuk persegi."
+      ],
+      "explanation": "Ingat kembali materi Bab 2 • Mengamati Lingkungan dan Berpendapat. Jawaban yang tepat adalah: Saya suka warna gambar ini..",
+      "chapter": "Bab 2 • Mengamati Lingkungan dan Berpendapat"
+    },
+    {
+      "type": "fill",
+      "question": "Jawablah tanpa melihat catatan: Warna panas adalah ...",
+      "answer": "merah",
+      "options": null,
+      "explanation": "Jawaban yang tepat: merah. Pelajari kembali bagian Bab 1 • Garis, Bidang, dan Warna.",
+      "chapter": "Bab 1 • Garis, Bidang, dan Warna"
+    },
+    {
+      "type": "fill",
+      "question": "Tulis istilah atau jawaban yang paling tepat: Patung memiliki ...",
+      "answer": "panjang, lebar, dan tinggi",
+      "options": null,
+      "explanation": "Jawaban yang tepat: panjang, lebar, dan tinggi. Pelajari kembali bagian Bab 4 • Alat, Bahan, dan Teknik Karya.",
+      "chapter": "Bab 4 • Alat, Bahan, dan Teknik Karya"
+    },
+    {
+      "type": "mc",
+      "question": "Perhatikan materi pada bab ini. Pendapat yang baik disampaikan dengan ...",
+      "answer": "sopan",
+      "options": [
+        "sopan",
+        "kasar",
+        "mengejek"
+      ],
+      "explanation": "Ingat kembali materi Bab 2 • Mengamati Lingkungan dan Berpendapat. Jawaban yang tepat adalah: sopan.",
+      "chapter": "Bab 2 • Mengamati Lingkungan dan Berpendapat"
+    },
+    {
+      "type": "mc",
+      "question": "Manakah jawaban yang benar untuk soal berikut? Patung memiliki ...",
+      "answer": "panjang, lebar, dan tinggi",
+      "options": [
+        "hanya panjang",
+        "panjang, lebar, dan tinggi",
+        "hanya warna"
+      ],
+      "explanation": "Ingat kembali materi Bab 4 • Alat, Bahan, dan Teknik Karya. Jawaban yang tepat adalah: panjang, lebar, dan tinggi.",
+      "chapter": "Bab 4 • Alat, Bahan, dan Teknik Karya"
+    },
+    {
+      "type": "mc",
+      "question": "Manakah jawaban yang benar untuk soal berikut? Lukisan di kertas termasuk karya ...",
+      "answer": "dua dimensi",
+      "options": [
+        "dua dimensi",
+        "tiga dimensi",
+        "empat dimensi"
+      ],
+      "explanation": "Ingat kembali materi Bab 4 • Alat, Bahan, dan Teknik Karya. Jawaban yang tepat adalah: dua dimensi.",
+      "chapter": "Bab 4 • Alat, Bahan, dan Teknik Karya"
+    },
+    {
+      "type": "fill",
+      "question": "Lengkapi jawaban berdasarkan materi: Lukisan di kertas termasuk karya ...",
+      "answer": "dua dimensi",
+      "options": null,
+      "explanation": "Jawaban yang tepat: dua dimensi. Pelajari kembali bagian Bab 4 • Alat, Bahan, dan Teknik Karya.",
+      "chapter": "Bab 4 • Alat, Bahan, dan Teknik Karya"
+    },
+    {
+      "type": "mc",
+      "question": "Perhatikan materi pada bab ini. Warna dingin adalah ...",
+      "answer": "biru",
+      "options": [
+        "kuning",
+        "merah",
+        "biru"
+      ],
+      "explanation": "Ingat kembali materi Bab 1 • Garis, Bidang, dan Warna. Jawaban yang tepat adalah: biru.",
+      "chapter": "Bab 1 • Garis, Bidang, dan Warna"
+    },
+    {
+      "type": "fill",
+      "question": "Lengkapi jawaban berdasarkan materi: Imajinasi dapat menjadi sumber ...",
+      "answer": "gagasan berkarya",
+      "options": null,
+      "explanation": "Jawaban yang tepat: gagasan berkarya. Pelajari kembali bagian Bab 3 • Gagasan Berkarya.",
+      "chapter": "Bab 3 • Gagasan Berkarya"
+    },
+    {
+      "type": "mc",
+      "question": "Pilih jawaban yang paling tepat: Sebelum membuat karya, kita dapat ... lingkungan sekitar.",
+      "answer": "mengamati",
+      "options": [
+        "mengabaikan",
+        "mengamati",
+        "merusak"
+      ],
+      "explanation": "Ingat kembali materi Bab 2 • Mengamati Lingkungan dan Berpendapat. Jawaban yang tepat adalah: mengamati.",
+      "chapter": "Bab 2 • Mengamati Lingkungan dan Berpendapat"
+    },
+    {
+      "type": "fill",
+      "question": "Lengkapi jawaban berdasarkan materi: Sumber gagasan karya seni dapat berasal dari ...",
+      "answer": "lingkungan sekitar",
+      "options": null,
+      "explanation": "Jawaban yang tepat: lingkungan sekitar. Pelajari kembali bagian Bab 3 • Gagasan Berkarya.",
+      "chapter": "Bab 3 • Gagasan Berkarya"
+    },
+    {
+      "type": "mc",
+      "question": "Pilih jawaban yang paling tepat: Contoh garis yang berkelok-kelok adalah ...",
+      "answer": "garis lengkung",
+      "options": [
+        "garis lurus",
+        "garis lengkung",
+        "garis tegak"
+      ],
+      "explanation": "Ingat kembali materi Bab 1 • Garis, Bidang, dan Warna. Jawaban yang tepat adalah: garis lengkung.",
+      "chapter": "Bab 1 • Garis, Bidang, dan Warna"
+    },
+    {
+      "type": "fill",
+      "question": "Isilah dengan jawaban yang tepat: Melihat bunga dapat menginspirasi kita membuat ...",
+      "answer": "gambar bunga",
+      "options": null,
+      "explanation": "Jawaban yang tepat: gambar bunga. Pelajari kembali bagian Bab 3 • Gagasan Berkarya.",
+      "chapter": "Bab 3 • Gagasan Berkarya"
+    },
+    {
+      "type": "fill",
+      "question": "Tuliskan jawaban singkat untuk pertanyaan berikut: Alat untuk mewarnai dengan cat adalah ...",
+      "answer": "kuas",
+      "options": null,
+      "explanation": "Jawaban yang tepat: kuas. Pelajari kembali bagian Bab 4 • Alat, Bahan, dan Teknik Karya.",
+      "chapter": "Bab 4 • Alat, Bahan, dan Teknik Karya"
+    },
+    {
+      "type": "mc",
+      "question": "Untuk menguji pemahamanmu, Imajinasi dapat menjadi sumber ...",
+      "answer": "gagasan berkarya",
+      "options": [
+        "gagasan berkarya",
+        "aturan lalu lintas",
+        "bilangan"
+      ],
+      "explanation": "Ingat kembali materi Bab 3 • Gagasan Berkarya. Jawaban yang tepat adalah: gagasan berkarya.",
+      "chapter": "Bab 3 • Gagasan Berkarya"
+    },
+    {
+      "type": "fill",
+      "question": "Isilah dengan jawaban yang tepat: Sebelum membuat karya, kita dapat ... lingkungan sekitar.",
+      "answer": "mengamati",
+      "options": null,
+      "explanation": "Jawaban yang tepat: mengamati. Pelajari kembali bagian Bab 2 • Mengamati Lingkungan dan Berpendapat.",
+      "chapter": "Bab 2 • Mengamati Lingkungan dan Berpendapat"
+    }
+  ]
+}

@@ -1,0 +1,663 @@
+{
+  "id": "pancasila",
+  "name": "Pendidikan Pancasila",
+  "emoji": "🇮🇩",
+  "chapters": [
+    {
+      "title": "Bab 1 • Simbol dan Makna Pancasila",
+      "material": "Pancasila memiliki lima sila dan setiap sila memiliki simbol pada perisai Garuda Pancasila. Bintang melambangkan sila pertama, rantai sila kedua, pohon beringin sila ketiga, kepala banteng sila keempat, serta padi dan kapas sila kelima. Nilai Pancasila dapat diterapkan melalui beribadah, menolong, rukun, bermusyawarah, dan bersikap adil. Perumus Pancasila adalah para tokoh pendiri bangsa yang bermusyawarah.",
+      "example": "Menolong teman mencerminkan nilai kemanusiaan. Bermusyawarah memilih ketua kelas mencerminkan sila keempat.",
+      "question_bank": [
+        {
+          "type": "mc",
+          "question": "Perhatikan materi pada bab ini. Pohon beringin merupakan simbol sila ke ...",
+          "answer": "3",
+          "options": [
+            "2",
+            "3",
+            "5"
+          ],
+          "explanation": "Ingat kembali materi Bab 1 • Simbol dan Makna Pancasila. Jawaban yang tepat adalah: 3."
+        },
+        {
+          "type": "mc",
+          "question": "Perhatikan materi pada bab ini. Musyawarah memilih ketua kelas sesuai sila ke ...",
+          "answer": "4",
+          "options": [
+            "1",
+            "3",
+            "4"
+          ],
+          "explanation": "Ingat kembali materi Bab 1 • Simbol dan Makna Pancasila. Jawaban yang tepat adalah: 4."
+        },
+        {
+          "type": "mc",
+          "question": "Pilih jawaban yang paling tepat: Simbol sila pertama adalah ...",
+          "answer": "bintang",
+          "options": [
+            "rantai",
+            "bintang",
+            "padi dan kapas"
+          ],
+          "explanation": "Ingat kembali materi Bab 1 • Simbol dan Makna Pancasila. Jawaban yang tepat adalah: bintang."
+        },
+        {
+          "type": "fill",
+          "question": "Lengkapi jawaban berdasarkan materi: Simbol sila pertama adalah ...",
+          "answer": "bintang",
+          "explanation": "Jawaban yang tepat: bintang. Pelajari kembali bagian Bab 1 • Simbol dan Makna Pancasila."
+        },
+        {
+          "type": "fill",
+          "question": "Isilah dengan jawaban yang tepat: Pohon beringin merupakan simbol sila ke ...",
+          "answer": "3",
+          "explanation": "Jawaban yang tepat: 3. Pelajari kembali bagian Bab 1 • Simbol dan Makna Pancasila."
+        },
+        {
+          "type": "fill",
+          "question": "Tulis istilah atau jawaban yang paling tepat: Musyawarah memilih ketua kelas sesuai sila ke ...",
+          "answer": "4",
+          "explanation": "Jawaban yang tepat: 4. Pelajari kembali bagian Bab 1 • Simbol dan Makna Pancasila."
+        },
+        {
+          "type": "mc",
+          "question": "Untuk menguji pemahamanmu, Menolong teman yang kesulitan mencerminkan sikap ...",
+          "answer": "peduli dan kemanusiaan",
+          "options": [
+            "sombong",
+            "peduli dan kemanusiaan",
+            "tidak adil"
+          ],
+          "explanation": "Ingat kembali materi Bab 1 • Simbol dan Makna Pancasila. Jawaban yang tepat adalah: peduli dan kemanusiaan."
+        },
+        {
+          "type": "mc",
+          "question": "Untuk menguji pemahamanmu, Musyawarah memilih ketua kelas sesuai sila ke ...",
+          "answer": "4",
+          "options": [
+            "1",
+            "3",
+            "4"
+          ],
+          "explanation": "Ingat kembali materi Bab 1 • Simbol dan Makna Pancasila. Jawaban yang tepat adalah: 4."
+        },
+        {
+          "type": "mc",
+          "question": "Manakah jawaban yang benar untuk soal berikut? Pohon beringin merupakan simbol sila ke ...",
+          "answer": "3",
+          "options": [
+            "2",
+            "3",
+            "5"
+          ],
+          "explanation": "Ingat kembali materi Bab 1 • Simbol dan Makna Pancasila. Jawaban yang tepat adalah: 3."
+        },
+        {
+          "type": "fill",
+          "question": "Tuliskan jawaban singkat untuk pertanyaan berikut: Menolong teman yang kesulitan mencerminkan sikap ...",
+          "answer": "peduli dan kemanusiaan",
+          "explanation": "Jawaban yang tepat: peduli dan kemanusiaan. Pelajari kembali bagian Bab 1 • Simbol dan Makna Pancasila."
+        },
+        {
+          "type": "fill",
+          "question": "Jawablah tanpa melihat catatan: Pohon beringin merupakan simbol sila ke ...",
+          "answer": "3",
+          "explanation": "Jawaban yang tepat: 3. Pelajari kembali bagian Bab 1 • Simbol dan Makna Pancasila."
+        },
+        {
+          "type": "mc",
+          "question": "Manakah jawaban yang benar untuk soal berikut? Simbol sila pertama adalah ...",
+          "answer": "bintang",
+          "options": [
+            "rantai",
+            "bintang",
+            "padi dan kapas"
+          ],
+          "explanation": "Ingat kembali materi Bab 1 • Simbol dan Makna Pancasila. Jawaban yang tepat adalah: bintang."
+        },
+        {
+          "type": "fill",
+          "question": "Isilah dengan jawaban yang tepat: Musyawarah memilih ketua kelas sesuai sila ke ...",
+          "answer": "4",
+          "explanation": "Jawaban yang tepat: 4. Pelajari kembali bagian Bab 1 • Simbol dan Makna Pancasila."
+        },
+        {
+          "type": "fill",
+          "question": "Tulis istilah atau jawaban yang paling tepat: Pohon beringin merupakan simbol sila ke ...",
+          "answer": "3",
+          "explanation": "Jawaban yang tepat: 3. Pelajari kembali bagian Bab 1 • Simbol dan Makna Pancasila."
+        },
+        {
+          "type": "fill",
+          "question": "Jawablah tanpa melihat catatan: Simbol sila pertama adalah ...",
+          "answer": "bintang",
+          "explanation": "Jawaban yang tepat: bintang. Pelajari kembali bagian Bab 1 • Simbol dan Makna Pancasila."
+        },
+        {
+          "type": "mc",
+          "question": "Bacalah dengan teliti, lalu jawab: Simbol sila pertama adalah ...",
+          "answer": "bintang",
+          "options": [
+            "rantai",
+            "bintang",
+            "padi dan kapas"
+          ],
+          "explanation": "Ingat kembali materi Bab 1 • Simbol dan Makna Pancasila. Jawaban yang tepat adalah: bintang."
+        },
+        {
+          "type": "fill",
+          "question": "Tuliskan jawaban singkat untuk pertanyaan berikut: Musyawarah memilih ketua kelas sesuai sila ke ...",
+          "answer": "4",
+          "explanation": "Jawaban yang tepat: 4. Pelajari kembali bagian Bab 1 • Simbol dan Makna Pancasila."
+        },
+        {
+          "type": "mc",
+          "question": "Pilih jawaban yang paling tepat: Pohon beringin merupakan simbol sila ke ...",
+          "answer": "3",
+          "options": [
+            "2",
+            "3",
+            "5"
+          ],
+          "explanation": "Ingat kembali materi Bab 1 • Simbol dan Makna Pancasila. Jawaban yang tepat adalah: 3."
+        },
+        {
+          "type": "mc",
+          "question": "Bacalah dengan teliti, lalu jawab: Menolong teman yang kesulitan mencerminkan sikap ...",
+          "answer": "peduli dan kemanusiaan",
+          "options": [
+            "sombong",
+            "peduli dan kemanusiaan",
+            "tidak adil"
+          ],
+          "explanation": "Ingat kembali materi Bab 1 • Simbol dan Makna Pancasila. Jawaban yang tepat adalah: peduli dan kemanusiaan."
+        },
+        {
+          "type": "fill",
+          "question": "Lengkapi jawaban berdasarkan materi: Menolong teman yang kesulitan mencerminkan sikap ...",
+          "answer": "peduli dan kemanusiaan",
+          "explanation": "Jawaban yang tepat: peduli dan kemanusiaan. Pelajari kembali bagian Bab 1 • Simbol dan Makna Pancasila."
+        }
+      ]
+    },
+    {
+      "title": "Bab 2 • Aturan dan Manfaatnya",
+      "material": "Aturan adalah ketentuan yang dibuat agar kehidupan tertib dan aman. Aturan ada di rumah, sekolah, dan tempat umum. Contohnya merapikan mainan, datang tepat waktu, antre, dan menjaga kebersihan. Mematuhi aturan membuat kegiatan berjalan tertib, aman, dan nyaman.",
+      "example": "Di sekolah kita mendengarkan guru dan menjaga kebersihan kelas. Di rumah kita membantu sesuai kemampuan.",
+      "question_bank": [
+        {
+          "type": "mc",
+          "question": "Untuk menguji pemahamanmu, Manfaat menaati aturan adalah ...",
+          "answer": "aman dan tertib",
+          "options": [
+            "aman dan tertib",
+            "sering bertengkar",
+            "kelas kotor"
+          ],
+          "explanation": "Ingat kembali materi Bab 2 • Aturan dan Manfaatnya. Jawaban yang tepat adalah: aman dan tertib."
+        },
+        {
+          "type": "fill",
+          "question": "Tuliskan jawaban singkat untuk pertanyaan berikut: Saat antre, kita harus ...",
+          "answer": "menunggu giliran",
+          "explanation": "Jawaban yang tepat: menunggu giliran. Pelajari kembali bagian Bab 2 • Aturan dan Manfaatnya."
+        },
+        {
+          "type": "mc",
+          "question": "Manakah jawaban yang benar untuk soal berikut? Aturan dibuat agar kehidupan menjadi ...",
+          "answer": "tertib",
+          "options": [
+            "kacau",
+            "tertib",
+            "berisik"
+          ],
+          "explanation": "Ingat kembali materi Bab 2 • Aturan dan Manfaatnya. Jawaban yang tepat adalah: tertib."
+        },
+        {
+          "type": "mc",
+          "question": "Pilih jawaban yang paling tepat: Contoh aturan di sekolah adalah ...",
+          "answer": "datang tepat waktu",
+          "options": [
+            "membuang sampah sembarangan",
+            "datang tepat waktu",
+            "mengganggu teman"
+          ],
+          "explanation": "Ingat kembali materi Bab 2 • Aturan dan Manfaatnya. Jawaban yang tepat adalah: datang tepat waktu."
+        },
+        {
+          "type": "fill",
+          "question": "Tulis istilah atau jawaban yang paling tepat: Saat antre, kita harus ...",
+          "answer": "menunggu giliran",
+          "explanation": "Jawaban yang tepat: menunggu giliran. Pelajari kembali bagian Bab 2 • Aturan dan Manfaatnya."
+        },
+        {
+          "type": "mc",
+          "question": "Manakah jawaban yang benar untuk soal berikut? Contoh aturan di sekolah adalah ...",
+          "answer": "datang tepat waktu",
+          "options": [
+            "membuang sampah sembarangan",
+            "datang tepat waktu",
+            "mengganggu teman"
+          ],
+          "explanation": "Ingat kembali materi Bab 2 • Aturan dan Manfaatnya. Jawaban yang tepat adalah: datang tepat waktu."
+        },
+        {
+          "type": "fill",
+          "question": "Jawablah tanpa melihat catatan: Aturan dibuat agar kehidupan menjadi ...",
+          "answer": "tertib",
+          "explanation": "Jawaban yang tepat: tertib. Pelajari kembali bagian Bab 2 • Aturan dan Manfaatnya."
+        },
+        {
+          "type": "mc",
+          "question": "Perhatikan materi pada bab ini. Saat antre, kita harus ...",
+          "answer": "menunggu giliran",
+          "options": [
+            "menyerobot",
+            "mendorong teman",
+            "menunggu giliran"
+          ],
+          "explanation": "Ingat kembali materi Bab 2 • Aturan dan Manfaatnya. Jawaban yang tepat adalah: menunggu giliran."
+        },
+        {
+          "type": "mc",
+          "question": "Pilih jawaban yang paling tepat: Aturan dibuat agar kehidupan menjadi ...",
+          "answer": "tertib",
+          "options": [
+            "kacau",
+            "tertib",
+            "berisik"
+          ],
+          "explanation": "Ingat kembali materi Bab 2 • Aturan dan Manfaatnya. Jawaban yang tepat adalah: tertib."
+        },
+        {
+          "type": "mc",
+          "question": "Perhatikan materi pada bab ini. Contoh aturan di sekolah adalah ...",
+          "answer": "datang tepat waktu",
+          "options": [
+            "membuang sampah sembarangan",
+            "datang tepat waktu",
+            "mengganggu teman"
+          ],
+          "explanation": "Ingat kembali materi Bab 2 • Aturan dan Manfaatnya. Jawaban yang tepat adalah: datang tepat waktu."
+        },
+        {
+          "type": "fill",
+          "question": "Tuliskan jawaban singkat untuk pertanyaan berikut: Manfaat menaati aturan adalah ...",
+          "answer": "aman dan tertib",
+          "explanation": "Jawaban yang tepat: aman dan tertib. Pelajari kembali bagian Bab 2 • Aturan dan Manfaatnya."
+        },
+        {
+          "type": "mc",
+          "question": "Bacalah dengan teliti, lalu jawab: Manfaat menaati aturan adalah ...",
+          "answer": "aman dan tertib",
+          "options": [
+            "aman dan tertib",
+            "sering bertengkar",
+            "kelas kotor"
+          ],
+          "explanation": "Ingat kembali materi Bab 2 • Aturan dan Manfaatnya. Jawaban yang tepat adalah: aman dan tertib."
+        },
+        {
+          "type": "mc",
+          "question": "Bacalah dengan teliti, lalu jawab: Aturan dibuat agar kehidupan menjadi ...",
+          "answer": "tertib",
+          "options": [
+            "kacau",
+            "tertib",
+            "berisik"
+          ],
+          "explanation": "Ingat kembali materi Bab 2 • Aturan dan Manfaatnya. Jawaban yang tepat adalah: tertib."
+        },
+        {
+          "type": "fill",
+          "question": "Tulis istilah atau jawaban yang paling tepat: Contoh aturan di sekolah adalah ...",
+          "answer": "datang tepat waktu",
+          "explanation": "Jawaban yang tepat: datang tepat waktu. Pelajari kembali bagian Bab 2 • Aturan dan Manfaatnya."
+        },
+        {
+          "type": "fill",
+          "question": "Lengkapi jawaban berdasarkan materi: Aturan dibuat agar kehidupan menjadi ...",
+          "answer": "tertib",
+          "explanation": "Jawaban yang tepat: tertib. Pelajari kembali bagian Bab 2 • Aturan dan Manfaatnya."
+        },
+        {
+          "type": "fill",
+          "question": "Jawablah tanpa melihat catatan: Contoh aturan di sekolah adalah ...",
+          "answer": "datang tepat waktu",
+          "explanation": "Jawaban yang tepat: datang tepat waktu. Pelajari kembali bagian Bab 2 • Aturan dan Manfaatnya."
+        },
+        {
+          "type": "mc",
+          "question": "Untuk menguji pemahamanmu, Saat antre, kita harus ...",
+          "answer": "menunggu giliran",
+          "options": [
+            "menyerobot",
+            "mendorong teman",
+            "menunggu giliran"
+          ],
+          "explanation": "Ingat kembali materi Bab 2 • Aturan dan Manfaatnya. Jawaban yang tepat adalah: menunggu giliran."
+        },
+        {
+          "type": "fill",
+          "question": "Isilah dengan jawaban yang tepat: Contoh aturan di sekolah adalah ...",
+          "answer": "datang tepat waktu",
+          "explanation": "Jawaban yang tepat: datang tepat waktu. Pelajari kembali bagian Bab 2 • Aturan dan Manfaatnya."
+        },
+        {
+          "type": "fill",
+          "question": "Lengkapi jawaban berdasarkan materi: Manfaat menaati aturan adalah ...",
+          "answer": "aman dan tertib",
+          "explanation": "Jawaban yang tepat: aman dan tertib. Pelajari kembali bagian Bab 2 • Aturan dan Manfaatnya."
+        },
+        {
+          "type": "fill",
+          "question": "Isilah dengan jawaban yang tepat: Saat antre, kita harus ...",
+          "answer": "menunggu giliran",
+          "explanation": "Jawaban yang tepat: menunggu giliran. Pelajari kembali bagian Bab 2 • Aturan dan Manfaatnya."
+        }
+      ]
+    }
+  ],
+  "semester_exam": [
+    {
+      "type": "mc",
+      "question": "Perhatikan materi pada bab ini. Contoh aturan di sekolah adalah ...",
+      "answer": "datang tepat waktu",
+      "options": [
+        "membuang sampah sembarangan",
+        "datang tepat waktu",
+        "mengganggu teman"
+      ],
+      "explanation": "Ingat kembali materi Bab 2 • Aturan dan Manfaatnya. Jawaban yang tepat adalah: datang tepat waktu.",
+      "chapter": "Bab 2 • Aturan dan Manfaatnya"
+    },
+    {
+      "type": "fill",
+      "question": "Tulis istilah atau jawaban yang paling tepat: Saat antre, kita harus ...",
+      "answer": "menunggu giliran",
+      "options": null,
+      "explanation": "Jawaban yang tepat: menunggu giliran. Pelajari kembali bagian Bab 2 • Aturan dan Manfaatnya.",
+      "chapter": "Bab 2 • Aturan dan Manfaatnya"
+    },
+    {
+      "type": "mc",
+      "question": "Pilih jawaban yang paling tepat: Aturan dibuat agar kehidupan menjadi ...",
+      "answer": "tertib",
+      "options": [
+        "kacau",
+        "tertib",
+        "berisik"
+      ],
+      "explanation": "Ingat kembali materi Bab 2 • Aturan dan Manfaatnya. Jawaban yang tepat adalah: tertib.",
+      "chapter": "Bab 2 • Aturan dan Manfaatnya"
+    },
+    {
+      "type": "fill",
+      "question": "Jawablah tanpa melihat catatan: Aturan dibuat agar kehidupan menjadi ...",
+      "answer": "tertib",
+      "options": null,
+      "explanation": "Jawaban yang tepat: tertib. Pelajari kembali bagian Bab 2 • Aturan dan Manfaatnya.",
+      "chapter": "Bab 2 • Aturan dan Manfaatnya"
+    },
+    {
+      "type": "fill",
+      "question": "Jawablah tanpa melihat catatan: Pohon beringin merupakan simbol sila ke ...",
+      "answer": "3",
+      "options": null,
+      "explanation": "Jawaban yang tepat: 3. Pelajari kembali bagian Bab 1 • Simbol dan Makna Pancasila.",
+      "chapter": "Bab 1 • Simbol dan Makna Pancasila"
+    },
+    {
+      "type": "mc",
+      "question": "Manakah jawaban yang benar untuk soal berikut? Contoh aturan di sekolah adalah ...",
+      "answer": "datang tepat waktu",
+      "options": [
+        "membuang sampah sembarangan",
+        "datang tepat waktu",
+        "mengganggu teman"
+      ],
+      "explanation": "Ingat kembali materi Bab 2 • Aturan dan Manfaatnya. Jawaban yang tepat adalah: datang tepat waktu.",
+      "chapter": "Bab 2 • Aturan dan Manfaatnya"
+    },
+    {
+      "type": "fill",
+      "question": "Isilah dengan jawaban yang tepat: Pohon beringin merupakan simbol sila ke ...",
+      "answer": "3",
+      "options": null,
+      "explanation": "Jawaban yang tepat: 3. Pelajari kembali bagian Bab 1 • Simbol dan Makna Pancasila.",
+      "chapter": "Bab 1 • Simbol dan Makna Pancasila"
+    },
+    {
+      "type": "mc",
+      "question": "Manakah jawaban yang benar untuk soal berikut? Simbol sila pertama adalah ...",
+      "answer": "bintang",
+      "options": [
+        "rantai",
+        "bintang",
+        "padi dan kapas"
+      ],
+      "explanation": "Ingat kembali materi Bab 1 • Simbol dan Makna Pancasila. Jawaban yang tepat adalah: bintang.",
+      "chapter": "Bab 1 • Simbol dan Makna Pancasila"
+    },
+    {
+      "type": "mc",
+      "question": "Bacalah dengan teliti, lalu jawab: Simbol sila pertama adalah ...",
+      "answer": "bintang",
+      "options": [
+        "rantai",
+        "bintang",
+        "padi dan kapas"
+      ],
+      "explanation": "Ingat kembali materi Bab 1 • Simbol dan Makna Pancasila. Jawaban yang tepat adalah: bintang.",
+      "chapter": "Bab 1 • Simbol dan Makna Pancasila"
+    },
+    {
+      "type": "fill",
+      "question": "Isilah dengan jawaban yang tepat: Musyawarah memilih ketua kelas sesuai sila ke ...",
+      "answer": "4",
+      "options": null,
+      "explanation": "Jawaban yang tepat: 4. Pelajari kembali bagian Bab 1 • Simbol dan Makna Pancasila.",
+      "chapter": "Bab 1 • Simbol dan Makna Pancasila"
+    },
+    {
+      "type": "mc",
+      "question": "Perhatikan materi pada bab ini. Saat antre, kita harus ...",
+      "answer": "menunggu giliran",
+      "options": [
+        "menyerobot",
+        "mendorong teman",
+        "menunggu giliran"
+      ],
+      "explanation": "Ingat kembali materi Bab 2 • Aturan dan Manfaatnya. Jawaban yang tepat adalah: menunggu giliran.",
+      "chapter": "Bab 2 • Aturan dan Manfaatnya"
+    },
+    {
+      "type": "mc",
+      "question": "Untuk menguji pemahamanmu, Menolong teman yang kesulitan mencerminkan sikap ...",
+      "answer": "peduli dan kemanusiaan",
+      "options": [
+        "sombong",
+        "peduli dan kemanusiaan",
+        "tidak adil"
+      ],
+      "explanation": "Ingat kembali materi Bab 1 • Simbol dan Makna Pancasila. Jawaban yang tepat adalah: peduli dan kemanusiaan.",
+      "chapter": "Bab 1 • Simbol dan Makna Pancasila"
+    },
+    {
+      "type": "fill",
+      "question": "Tuliskan jawaban singkat untuk pertanyaan berikut: Menolong teman yang kesulitan mencerminkan sikap ...",
+      "answer": "peduli dan kemanusiaan",
+      "options": null,
+      "explanation": "Jawaban yang tepat: peduli dan kemanusiaan. Pelajari kembali bagian Bab 1 • Simbol dan Makna Pancasila.",
+      "chapter": "Bab 1 • Simbol dan Makna Pancasila"
+    },
+    {
+      "type": "mc",
+      "question": "Pilih jawaban yang paling tepat: Simbol sila pertama adalah ...",
+      "answer": "bintang",
+      "options": [
+        "rantai",
+        "bintang",
+        "padi dan kapas"
+      ],
+      "explanation": "Ingat kembali materi Bab 1 • Simbol dan Makna Pancasila. Jawaban yang tepat adalah: bintang.",
+      "chapter": "Bab 1 • Simbol dan Makna Pancasila"
+    },
+    {
+      "type": "fill",
+      "question": "Lengkapi jawaban berdasarkan materi: Simbol sila pertama adalah ...",
+      "answer": "bintang",
+      "options": null,
+      "explanation": "Jawaban yang tepat: bintang. Pelajari kembali bagian Bab 1 • Simbol dan Makna Pancasila.",
+      "chapter": "Bab 1 • Simbol dan Makna Pancasila"
+    },
+    {
+      "type": "mc",
+      "question": "Untuk menguji pemahamanmu, Musyawarah memilih ketua kelas sesuai sila ke ...",
+      "answer": "4",
+      "options": [
+        "1",
+        "3",
+        "4"
+      ],
+      "explanation": "Ingat kembali materi Bab 1 • Simbol dan Makna Pancasila. Jawaban yang tepat adalah: 4.",
+      "chapter": "Bab 1 • Simbol dan Makna Pancasila"
+    },
+    {
+      "type": "mc",
+      "question": "Pilih jawaban yang paling tepat: Contoh aturan di sekolah adalah ...",
+      "answer": "datang tepat waktu",
+      "options": [
+        "membuang sampah sembarangan",
+        "datang tepat waktu",
+        "mengganggu teman"
+      ],
+      "explanation": "Ingat kembali materi Bab 2 • Aturan dan Manfaatnya. Jawaban yang tepat adalah: datang tepat waktu.",
+      "chapter": "Bab 2 • Aturan dan Manfaatnya"
+    },
+    {
+      "type": "fill",
+      "question": "Jawablah tanpa melihat catatan: Contoh aturan di sekolah adalah ...",
+      "answer": "datang tepat waktu",
+      "options": null,
+      "explanation": "Jawaban yang tepat: datang tepat waktu. Pelajari kembali bagian Bab 2 • Aturan dan Manfaatnya.",
+      "chapter": "Bab 2 • Aturan dan Manfaatnya"
+    },
+    {
+      "type": "fill",
+      "question": "Tuliskan jawaban singkat untuk pertanyaan berikut: Manfaat menaati aturan adalah ...",
+      "answer": "aman dan tertib",
+      "options": null,
+      "explanation": "Jawaban yang tepat: aman dan tertib. Pelajari kembali bagian Bab 2 • Aturan dan Manfaatnya.",
+      "chapter": "Bab 2 • Aturan dan Manfaatnya"
+    },
+    {
+      "type": "mc",
+      "question": "Perhatikan materi pada bab ini. Musyawarah memilih ketua kelas sesuai sila ke ...",
+      "answer": "4",
+      "options": [
+        "1",
+        "3",
+        "4"
+      ],
+      "explanation": "Ingat kembali materi Bab 1 • Simbol dan Makna Pancasila. Jawaban yang tepat adalah: 4.",
+      "chapter": "Bab 1 • Simbol dan Makna Pancasila"
+    },
+    {
+      "type": "mc",
+      "question": "Untuk menguji pemahamanmu, Manfaat menaati aturan adalah ...",
+      "answer": "aman dan tertib",
+      "options": [
+        "aman dan tertib",
+        "sering bertengkar",
+        "kelas kotor"
+      ],
+      "explanation": "Ingat kembali materi Bab 2 • Aturan dan Manfaatnya. Jawaban yang tepat adalah: aman dan tertib.",
+      "chapter": "Bab 2 • Aturan dan Manfaatnya"
+    },
+    {
+      "type": "fill",
+      "question": "Lengkapi jawaban berdasarkan materi: Aturan dibuat agar kehidupan menjadi ...",
+      "answer": "tertib",
+      "options": null,
+      "explanation": "Jawaban yang tepat: tertib. Pelajari kembali bagian Bab 2 • Aturan dan Manfaatnya.",
+      "chapter": "Bab 2 • Aturan dan Manfaatnya"
+    },
+    {
+      "type": "mc",
+      "question": "Manakah jawaban yang benar untuk soal berikut? Aturan dibuat agar kehidupan menjadi ...",
+      "answer": "tertib",
+      "options": [
+        "kacau",
+        "tertib",
+        "berisik"
+      ],
+      "explanation": "Ingat kembali materi Bab 2 • Aturan dan Manfaatnya. Jawaban yang tepat adalah: tertib.",
+      "chapter": "Bab 2 • Aturan dan Manfaatnya"
+    },
+    {
+      "type": "fill",
+      "question": "Jawablah tanpa melihat catatan: Simbol sila pertama adalah ...",
+      "answer": "bintang",
+      "options": null,
+      "explanation": "Jawaban yang tepat: bintang. Pelajari kembali bagian Bab 1 • Simbol dan Makna Pancasila.",
+      "chapter": "Bab 1 • Simbol dan Makna Pancasila"
+    },
+    {
+      "type": "fill",
+      "question": "Tulis istilah atau jawaban yang paling tepat: Contoh aturan di sekolah adalah ...",
+      "answer": "datang tepat waktu",
+      "options": null,
+      "explanation": "Jawaban yang tepat: datang tepat waktu. Pelajari kembali bagian Bab 2 • Aturan dan Manfaatnya.",
+      "chapter": "Bab 2 • Aturan dan Manfaatnya"
+    },
+    {
+      "type": "mc",
+      "question": "Manakah jawaban yang benar untuk soal berikut? Pohon beringin merupakan simbol sila ke ...",
+      "answer": "3",
+      "options": [
+        "2",
+        "3",
+        "5"
+      ],
+      "explanation": "Ingat kembali materi Bab 1 • Simbol dan Makna Pancasila. Jawaban yang tepat adalah: 3.",
+      "chapter": "Bab 1 • Simbol dan Makna Pancasila"
+    },
+    {
+      "type": "fill",
+      "question": "Tuliskan jawaban singkat untuk pertanyaan berikut: Saat antre, kita harus ...",
+      "answer": "menunggu giliran",
+      "options": null,
+      "explanation": "Jawaban yang tepat: menunggu giliran. Pelajari kembali bagian Bab 2 • Aturan dan Manfaatnya.",
+      "chapter": "Bab 2 • Aturan dan Manfaatnya"
+    },
+    {
+      "type": "mc",
+      "question": "Perhatikan materi pada bab ini. Pohon beringin merupakan simbol sila ke ...",
+      "answer": "3",
+      "options": [
+        "2",
+        "3",
+        "5"
+      ],
+      "explanation": "Ingat kembali materi Bab 1 • Simbol dan Makna Pancasila. Jawaban yang tepat adalah: 3.",
+      "chapter": "Bab 1 • Simbol dan Makna Pancasila"
+    },
+    {
+      "type": "fill",
+      "question": "Tulis istilah atau jawaban yang paling tepat: Musyawarah memilih ketua kelas sesuai sila ke ...",
+      "answer": "4",
+      "options": null,
+      "explanation": "Jawaban yang tepat: 4. Pelajari kembali bagian Bab 1 • Simbol dan Makna Pancasila.",
+      "chapter": "Bab 1 • Simbol dan Makna Pancasila"
+    },
+    {
+      "type": "fill",
+      "question": "Tulis istilah atau jawaban yang paling tepat: Pohon beringin merupakan simbol sila ke ...",
+      "answer": "3",
+      "options": null,
+      "explanation": "Jawaban yang tepat: 3. Pelajari kembali bagian Bab 1 • Simbol dan Makna Pancasila.",
+      "chapter": "Bab 1 • Simbol dan Makna Pancasila"
+    }
+  ]
+}

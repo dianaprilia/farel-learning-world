@@ -1,0 +1,56 @@
+[
+  {
+    "id": "math",
+    "name": "Matematika",
+    "emoji": "🔢",
+    "chapters": 4
+  },
+  {
+    "id": "indo",
+    "name": "Bahasa Indonesia",
+    "emoji": "📖",
+    "chapters": 4
+  },
+  {
+    "id": "pancasila",
+    "name": "Pendidikan Pancasila",
+    "emoji": "🇮🇩",
+    "chapters": 2
+  },
+  {
+    "id": "pai",
+    "name": "Pendidikan Agama Islam",
+    "emoji": "🕌",
+    "chapters": 3
+  },
+  {
+    "id": "english",
+    "name": "Bahasa Inggris",
+    "emoji": "🇬🇧",
+    "chapters": 5
+  },
+  {
+    "id": "tik",
+    "name": "TIK",
+    "emoji": "💻",
+    "chapters": 2
+  },
+  {
+    "id": "art",
+    "name": "Seni Rupa",
+    "emoji": "🎨",
+    "chapters": 4
+  },
+  {
+    "id": "pjok",
+    "name": "PJOK",
+    "emoji": "⚽",
+    "chapters": 3
+  },
+  {
+    "id": "arab",
+    "name": "Bahasa Arab",
+    "emoji": "🌙",
+    "chapters": 3
+  }
+]

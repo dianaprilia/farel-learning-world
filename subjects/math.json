@@ -1,0 +1,1017 @@
+{
+  "id": "math",
+  "name": "Matematika",
+  "emoji": "🔢",
+  "chapters": [
+    {
+      "title": "Bab 1 • Bilangan sampai 50",
+      "material": "Bilangan dapat dibaca dan ditulis sampai 50. Setiap bilangan terdiri dari puluhan dan satuan. Contoh: 34 = 3 puluhan + 4 satuan. Untuk membandingkan bilangan, perhatikan angka puluhannya terlebih dahulu. Jika puluhannya sama, bandingkan satuannya. Bilangan dapat diurutkan dari terkecil ke terbesar atau sebaliknya.",
+      "example": "42 dibaca empat puluh dua. 27 lebih kecil dari 32. Urutan 18, 35, 21 dari terkecil: 18, 21, 35.",
+      "question_bank": [
+        {
+          "type": "mc",
+          "question": "Perhatikan materi pada bab ini. Bilangan terbesar adalah ...",
+          "answer": "45",
+          "options": [
+            "35",
+            "40",
+            "45"
+          ],
+          "explanation": "Ingat kembali materi Bab 1 • Bilangan sampai 50. Jawaban yang tepat adalah: 45."
+        },
+        {
+          "type": "mc",
+          "question": "Bacalah dengan teliti, lalu jawab: Bilangan 36 terdiri dari ... puluhan dan ... satuan.",
+          "answer": "3 puluhan dan 6 satuan",
+          "options": [
+            "3 puluhan dan 6 satuan",
+            "6 puluhan dan 3 satuan",
+            "3 puluhan dan 3 satuan"
+          ],
+          "explanation": "Ingat kembali materi Bab 1 • Bilangan sampai 50. Jawaban yang tepat adalah: 3 puluhan dan 6 satuan."
+        },
+        {
+          "type": "fill",
+          "question": "Lengkapi jawaban berdasarkan materi: Urutan dari terkecil: 12, 28, 19 adalah ...",
+          "answer": "12, 19, 28",
+          "explanation": "Jawaban yang tepat: 12, 19, 28. Pelajari kembali bagian Bab 1 • Bilangan sampai 50."
+        },
+        {
+          "type": "mc",
+          "question": "Manakah jawaban yang benar untuk soal berikut? Bilangan setelah 49 adalah ...",
+          "answer": "50",
+          "options": [
+            "48",
+            "50",
+            "40"
+          ],
+          "explanation": "Ingat kembali materi Bab 1 • Bilangan sampai 50. Jawaban yang tepat adalah: 50."
+        },
+        {
+          "type": "fill",
+          "question": "Jawablah tanpa melihat catatan: Bilangan setelah 49 adalah ...",
+          "answer": "50",
+          "explanation": "Jawaban yang tepat: 50. Pelajari kembali bagian Bab 1 • Bilangan sampai 50."
+        },
+        {
+          "type": "mc",
+          "question": "Untuk menguji pemahamanmu, Bilangan terbesar adalah ...",
+          "answer": "45",
+          "options": [
+            "35",
+            "40",
+            "45"
+          ],
+          "explanation": "Ingat kembali materi Bab 1 • Bilangan sampai 50. Jawaban yang tepat adalah: 45."
+        },
+        {
+          "type": "fill",
+          "question": "Lengkapi jawaban berdasarkan materi: Bilangan 36 terdiri dari ... puluhan dan ... satuan.",
+          "answer": "3 puluhan dan 6 satuan",
+          "explanation": "Jawaban yang tepat: 3 puluhan dan 6 satuan. Pelajari kembali bagian Bab 1 • Bilangan sampai 50."
+        },
+        {
+          "type": "fill",
+          "question": "Tulis istilah atau jawaban yang paling tepat: Bilangan terbesar adalah ...",
+          "answer": "45",
+          "explanation": "Jawaban yang tepat: 45. Pelajari kembali bagian Bab 1 • Bilangan sampai 50."
+        },
+        {
+          "type": "mc",
+          "question": "Bacalah dengan teliti, lalu jawab: Urutan dari terkecil: 12, 28, 19 adalah ...",
+          "answer": "12, 19, 28",
+          "options": [
+            "28, 19, 12",
+            "12, 19, 28",
+            "19, 12, 28"
+          ],
+          "explanation": "Ingat kembali materi Bab 1 • Bilangan sampai 50. Jawaban yang tepat adalah: 12, 19, 28."
+        },
+        {
+          "type": "fill",
+          "question": "Jawablah tanpa melihat catatan: Bilangan 36 terdiri dari ... puluhan dan ... satuan.",
+          "answer": "3 puluhan dan 6 satuan",
+          "explanation": "Jawaban yang tepat: 3 puluhan dan 6 satuan. Pelajari kembali bagian Bab 1 • Bilangan sampai 50."
+        },
+        {
+          "type": "fill",
+          "question": "Isilah dengan jawaban yang tepat: Bilangan terbesar adalah ...",
+          "answer": "45",
+          "explanation": "Jawaban yang tepat: 45. Pelajari kembali bagian Bab 1 • Bilangan sampai 50."
+        },
+        {
+          "type": "fill",
+          "question": "Isilah dengan jawaban yang tepat: Bilangan setelah 49 adalah ...",
+          "answer": "50",
+          "explanation": "Jawaban yang tepat: 50. Pelajari kembali bagian Bab 1 • Bilangan sampai 50."
+        },
+        {
+          "type": "fill",
+          "question": "Tuliskan jawaban singkat untuk pertanyaan berikut: Urutan dari terkecil: 12, 28, 19 adalah ...",
+          "answer": "12, 19, 28",
+          "explanation": "Jawaban yang tepat: 12, 19, 28. Pelajari kembali bagian Bab 1 • Bilangan sampai 50."
+        },
+        {
+          "type": "mc",
+          "question": "Perhatikan materi pada bab ini. Bilangan setelah 49 adalah ...",
+          "answer": "50",
+          "options": [
+            "48",
+            "50",
+            "40"
+          ],
+          "explanation": "Ingat kembali materi Bab 1 • Bilangan sampai 50. Jawaban yang tepat adalah: 50."
+        },
+        {
+          "type": "fill",
+          "question": "Tuliskan jawaban singkat untuk pertanyaan berikut: Bilangan terbesar adalah ...",
+          "answer": "45",
+          "explanation": "Jawaban yang tepat: 45. Pelajari kembali bagian Bab 1 • Bilangan sampai 50."
+        },
+        {
+          "type": "mc",
+          "question": "Pilih jawaban yang paling tepat: Bilangan setelah 49 adalah ...",
+          "answer": "50",
+          "options": [
+            "48",
+            "50",
+            "40"
+          ],
+          "explanation": "Ingat kembali materi Bab 1 • Bilangan sampai 50. Jawaban yang tepat adalah: 50."
+        },
+        {
+          "type": "fill",
+          "question": "Tulis istilah atau jawaban yang paling tepat: Bilangan setelah 49 adalah ...",
+          "answer": "50",
+          "explanation": "Jawaban yang tepat: 50. Pelajari kembali bagian Bab 1 • Bilangan sampai 50."
+        },
+        {
+          "type": "mc",
+          "question": "Pilih jawaban yang paling tepat: Bilangan 36 terdiri dari ... puluhan dan ... satuan.",
+          "answer": "3 puluhan dan 6 satuan",
+          "options": [
+            "3 puluhan dan 6 satuan",
+            "6 puluhan dan 3 satuan",
+            "3 puluhan dan 3 satuan"
+          ],
+          "explanation": "Ingat kembali materi Bab 1 • Bilangan sampai 50. Jawaban yang tepat adalah: 3 puluhan dan 6 satuan."
+        },
+        {
+          "type": "mc",
+          "question": "Untuk menguji pemahamanmu, Urutan dari terkecil: 12, 28, 19 adalah ...",
+          "answer": "12, 19, 28",
+          "options": [
+            "28, 19, 12",
+            "12, 19, 28",
+            "19, 12, 28"
+          ],
+          "explanation": "Ingat kembali materi Bab 1 • Bilangan sampai 50. Jawaban yang tepat adalah: 12, 19, 28."
+        },
+        {
+          "type": "mc",
+          "question": "Manakah jawaban yang benar untuk soal berikut? Bilangan 36 terdiri dari ... puluhan dan ... satuan.",
+          "answer": "3 puluhan dan 6 satuan",
+          "options": [
+            "3 puluhan dan 6 satuan",
+            "6 puluhan dan 3 satuan",
+            "3 puluhan dan 3 satuan"
+          ],
+          "explanation": "Ingat kembali materi Bab 1 • Bilangan sampai 50. Jawaban yang tepat adalah: 3 puluhan dan 6 satuan."
+        }
+      ]
+    },
+    {
+      "title": "Bab 2 • Penjumlahan dan Pengurangan",
+      "material": "Penjumlahan berarti menggabungkan atau menambah jumlah. Pengurangan berarti mengambil atau mencari sisa. Pada soal cerita, baca informasi yang diketahui dan tentukan apa yang ditanyakan. Kata “bertambah”, “digabung”, dan “lebih banyak” sering menunjukkan penjumlahan. Kata “diberikan”, “dipakai”, dan “tersisa” sering menunjukkan pengurangan.",
+      "example": "Ibu punya 16 apel lalu memberi 5 apel. Sisa apel = 16 − 5 = 11. Ada 12 anak laki-laki dan 4 anak perempuan lebih banyak: anak perempuan 16, jumlah seluruhnya 28.",
+      "question_bank": [
+        {
+          "type": "fill",
+          "question": "Isilah dengan jawaban yang tepat: 40 − 17 = ...",
+          "answer": "23",
+          "explanation": "Jawaban yang tepat: 23. Pelajari kembali bagian Bab 2 • Penjumlahan dan Pengurangan."
+        },
+        {
+          "type": "fill",
+          "question": "Tulis istilah atau jawaban yang paling tepat: 40 − 17 = ...",
+          "answer": "23",
+          "explanation": "Jawaban yang tepat: 23. Pelajari kembali bagian Bab 2 • Penjumlahan dan Pengurangan."
+        },
+        {
+          "type": "fill",
+          "question": "Jawablah tanpa melihat catatan: 23 + 14 = ...",
+          "answer": "37",
+          "explanation": "Jawaban yang tepat: 37. Pelajari kembali bagian Bab 2 • Penjumlahan dan Pengurangan."
+        },
+        {
+          "type": "fill",
+          "question": "Tuliskan jawaban singkat untuk pertanyaan berikut: Ibu punya 16 apel, diberikan 5. Sisanya ...",
+          "answer": "11",
+          "explanation": "Jawaban yang tepat: 11. Pelajari kembali bagian Bab 2 • Penjumlahan dan Pengurangan."
+        },
+        {
+          "type": "mc",
+          "question": "Untuk menguji pemahamanmu, Raka punya 9 kelereng. Dimas punya 6 lebih banyak. Jumlah kelereng mereka ...",
+          "answer": "24",
+          "options": [
+            "15",
+            "21",
+            "24"
+          ],
+          "explanation": "Ingat kembali materi Bab 2 • Penjumlahan dan Pengurangan. Jawaban yang tepat adalah: 24."
+        },
+        {
+          "type": "fill",
+          "question": "Lengkapi jawaban berdasarkan materi: Raka punya 9 kelereng. Dimas punya 6 lebih banyak. Jumlah kelereng mereka ...",
+          "answer": "24",
+          "explanation": "Jawaban yang tepat: 24. Pelajari kembali bagian Bab 2 • Penjumlahan dan Pengurangan."
+        },
+        {
+          "type": "mc",
+          "question": "Manakah jawaban yang benar untuk soal berikut? 23 + 14 = ...",
+          "answer": "37",
+          "options": [
+            "37",
+            "36",
+            "39"
+          ],
+          "explanation": "Ingat kembali materi Bab 2 • Penjumlahan dan Pengurangan. Jawaban yang tepat adalah: 37."
+        },
+        {
+          "type": "mc",
+          "question": "Pilih jawaban yang paling tepat: 40 − 17 = ...",
+          "answer": "23",
+          "options": [
+            "23",
+            "27",
+            "33"
+          ],
+          "explanation": "Ingat kembali materi Bab 2 • Penjumlahan dan Pengurangan. Jawaban yang tepat adalah: 23."
+        },
+        {
+          "type": "fill",
+          "question": "Lengkapi jawaban berdasarkan materi: 23 + 14 = ...",
+          "answer": "37",
+          "explanation": "Jawaban yang tepat: 37. Pelajari kembali bagian Bab 2 • Penjumlahan dan Pengurangan."
+        },
+        {
+          "type": "fill",
+          "question": "Tuliskan jawaban singkat untuk pertanyaan berikut: Raka punya 9 kelereng. Dimas punya 6 lebih banyak. Jumlah kelereng mereka ...",
+          "answer": "24",
+          "explanation": "Jawaban yang tepat: 24. Pelajari kembali bagian Bab 2 • Penjumlahan dan Pengurangan."
+        },
+        {
+          "type": "fill",
+          "question": "Isilah dengan jawaban yang tepat: Ibu punya 16 apel, diberikan 5. Sisanya ...",
+          "answer": "11",
+          "explanation": "Jawaban yang tepat: 11. Pelajari kembali bagian Bab 2 • Penjumlahan dan Pengurangan."
+        },
+        {
+          "type": "fill",
+          "question": "Tulis istilah atau jawaban yang paling tepat: Ibu punya 16 apel, diberikan 5. Sisanya ...",
+          "answer": "11",
+          "explanation": "Jawaban yang tepat: 11. Pelajari kembali bagian Bab 2 • Penjumlahan dan Pengurangan."
+        },
+        {
+          "type": "mc",
+          "question": "Untuk menguji pemahamanmu, Ibu punya 16 apel, diberikan 5. Sisanya ...",
+          "answer": "11",
+          "options": [
+            "9",
+            "11",
+            "21"
+          ],
+          "explanation": "Ingat kembali materi Bab 2 • Penjumlahan dan Pengurangan. Jawaban yang tepat adalah: 11."
+        },
+        {
+          "type": "mc",
+          "question": "Bacalah dengan teliti, lalu jawab: Raka punya 9 kelereng. Dimas punya 6 lebih banyak. Jumlah kelereng mereka ...",
+          "answer": "24",
+          "options": [
+            "15",
+            "21",
+            "24"
+          ],
+          "explanation": "Ingat kembali materi Bab 2 • Penjumlahan dan Pengurangan. Jawaban yang tepat adalah: 24."
+        },
+        {
+          "type": "mc",
+          "question": "Perhatikan materi pada bab ini. Ibu punya 16 apel, diberikan 5. Sisanya ...",
+          "answer": "11",
+          "options": [
+            "9",
+            "11",
+            "21"
+          ],
+          "explanation": "Ingat kembali materi Bab 2 • Penjumlahan dan Pengurangan. Jawaban yang tepat adalah: 11."
+        },
+        {
+          "type": "mc",
+          "question": "Manakah jawaban yang benar untuk soal berikut? 40 − 17 = ...",
+          "answer": "23",
+          "options": [
+            "23",
+            "27",
+            "33"
+          ],
+          "explanation": "Ingat kembali materi Bab 2 • Penjumlahan dan Pengurangan. Jawaban yang tepat adalah: 23."
+        },
+        {
+          "type": "mc",
+          "question": "Bacalah dengan teliti, lalu jawab: 23 + 14 = ...",
+          "answer": "37",
+          "options": [
+            "37",
+            "36",
+            "39"
+          ],
+          "explanation": "Ingat kembali materi Bab 2 • Penjumlahan dan Pengurangan. Jawaban yang tepat adalah: 37."
+        },
+        {
+          "type": "mc",
+          "question": "Pilih jawaban yang paling tepat: 23 + 14 = ...",
+          "answer": "37",
+          "options": [
+            "37",
+            "36",
+            "39"
+          ],
+          "explanation": "Ingat kembali materi Bab 2 • Penjumlahan dan Pengurangan. Jawaban yang tepat adalah: 37."
+        },
+        {
+          "type": "fill",
+          "question": "Jawablah tanpa melihat catatan: 40 − 17 = ...",
+          "answer": "23",
+          "explanation": "Jawaban yang tepat: 23. Pelajari kembali bagian Bab 2 • Penjumlahan dan Pengurangan."
+        },
+        {
+          "type": "mc",
+          "question": "Perhatikan materi pada bab ini. 40 − 17 = ...",
+          "answer": "23",
+          "options": [
+            "23",
+            "27",
+            "33"
+          ],
+          "explanation": "Ingat kembali materi Bab 2 • Penjumlahan dan Pengurangan. Jawaban yang tepat adalah: 23."
+        }
+      ]
+    },
+    {
+      "title": "Bab 3 • Bangun Datar",
+      "material": "Bangun datar adalah bentuk dua dimensi. Segitiga memiliki 3 sisi. Persegi memiliki 4 sisi sama panjang. Persegi panjang memiliki 4 sisi dengan sisi berhadapan sama panjang. Lingkaran memiliki garis lengkung dan tidak memiliki sudut. Bangun dapat diurai menjadi beberapa bentuk sederhana dan disusun kembali menjadi gambar baru.",
+      "example": "Atap rumah dapat dibuat dari segitiga. Jendela dapat dibuat dari persegi atau persegi panjang. Jam dinding sering berbentuk lingkaran.",
+      "question_bank": [
+        {
+          "type": "fill",
+          "question": "Isilah dengan jawaban yang tepat: Bangun yang tidak memiliki sudut adalah ...",
+          "answer": "lingkaran",
+          "explanation": "Jawaban yang tepat: lingkaran. Pelajari kembali bagian Bab 3 • Bangun Datar."
+        },
+        {
+          "type": "mc",
+          "question": "Untuk menguji pemahamanmu, Persegi memiliki ... sisi sama panjang.",
+          "answer": "4",
+          "options": [
+            "3",
+            "4",
+            "5"
+          ],
+          "explanation": "Ingat kembali materi Bab 3 • Bangun Datar. Jawaban yang tepat adalah: 4."
+        },
+        {
+          "type": "mc",
+          "question": "Manakah jawaban yang benar untuk soal berikut? Bangun yang tidak memiliki sudut adalah ...",
+          "answer": "lingkaran",
+          "options": [
+            "persegi",
+            "segitiga",
+            "lingkaran"
+          ],
+          "explanation": "Ingat kembali materi Bab 3 • Bangun Datar. Jawaban yang tepat adalah: lingkaran."
+        },
+        {
+          "type": "mc",
+          "question": "Perhatikan materi pada bab ini. Bangun yang tidak memiliki sudut adalah ...",
+          "answer": "lingkaran",
+          "options": [
+            "persegi",
+            "segitiga",
+            "lingkaran"
+          ],
+          "explanation": "Ingat kembali materi Bab 3 • Bangun Datar. Jawaban yang tepat adalah: lingkaran."
+        },
+        {
+          "type": "fill",
+          "question": "Lengkapi jawaban berdasarkan materi: Dua segitiga dapat disusun menjadi bentuk baru. Kegiatan ini disebut ...",
+          "answer": "menyusun bangun datar",
+          "explanation": "Jawaban yang tepat: menyusun bangun datar. Pelajari kembali bagian Bab 3 • Bangun Datar."
+        },
+        {
+          "type": "mc",
+          "question": "Bacalah dengan teliti, lalu jawab: Dua segitiga dapat disusun menjadi bentuk baru. Kegiatan ini disebut ...",
+          "answer": "menyusun bangun datar",
+          "options": [
+            "mengukur waktu",
+            "menyusun bangun datar",
+            "mengurutkan bilangan"
+          ],
+          "explanation": "Ingat kembali materi Bab 3 • Bangun Datar. Jawaban yang tepat adalah: menyusun bangun datar."
+        },
+        {
+          "type": "mc",
+          "question": "Untuk menguji pemahamanmu, Dua segitiga dapat disusun menjadi bentuk baru. Kegiatan ini disebut ...",
+          "answer": "menyusun bangun datar",
+          "options": [
+            "mengukur waktu",
+            "menyusun bangun datar",
+            "mengurutkan bilangan"
+          ],
+          "explanation": "Ingat kembali materi Bab 3 • Bangun Datar. Jawaban yang tepat adalah: menyusun bangun datar."
+        },
+        {
+          "type": "fill",
+          "question": "Tuliskan jawaban singkat untuk pertanyaan berikut: Persegi memiliki ... sisi sama panjang.",
+          "answer": "4",
+          "explanation": "Jawaban yang tepat: 4. Pelajari kembali bagian Bab 3 • Bangun Datar."
+        },
+        {
+          "type": "fill",
+          "question": "Jawablah tanpa melihat catatan: Bangun yang tidak memiliki sudut adalah ...",
+          "answer": "lingkaran",
+          "explanation": "Jawaban yang tepat: lingkaran. Pelajari kembali bagian Bab 3 • Bangun Datar."
+        },
+        {
+          "type": "fill",
+          "question": "Tulis istilah atau jawaban yang paling tepat: Bangun yang tidak memiliki sudut adalah ...",
+          "answer": "lingkaran",
+          "explanation": "Jawaban yang tepat: lingkaran. Pelajari kembali bagian Bab 3 • Bangun Datar."
+        },
+        {
+          "type": "fill",
+          "question": "Jawablah tanpa melihat catatan: Bangun datar yang memiliki 3 sisi adalah ...",
+          "answer": "segitiga",
+          "explanation": "Jawaban yang tepat: segitiga. Pelajari kembali bagian Bab 3 • Bangun Datar."
+        },
+        {
+          "type": "fill",
+          "question": "Tulis istilah atau jawaban yang paling tepat: Persegi memiliki ... sisi sama panjang.",
+          "answer": "4",
+          "explanation": "Jawaban yang tepat: 4. Pelajari kembali bagian Bab 3 • Bangun Datar."
+        },
+        {
+          "type": "fill",
+          "question": "Isilah dengan jawaban yang tepat: Persegi memiliki ... sisi sama panjang.",
+          "answer": "4",
+          "explanation": "Jawaban yang tepat: 4. Pelajari kembali bagian Bab 3 • Bangun Datar."
+        },
+        {
+          "type": "mc",
+          "question": "Pilih jawaban yang paling tepat: Bangun datar yang memiliki 3 sisi adalah ...",
+          "answer": "segitiga",
+          "options": [
+            "lingkaran",
+            "segitiga",
+            "persegi"
+          ],
+          "explanation": "Ingat kembali materi Bab 3 • Bangun Datar. Jawaban yang tepat adalah: segitiga."
+        },
+        {
+          "type": "mc",
+          "question": "Perhatikan materi pada bab ini. Persegi memiliki ... sisi sama panjang.",
+          "answer": "4",
+          "options": [
+            "3",
+            "4",
+            "5"
+          ],
+          "explanation": "Ingat kembali materi Bab 3 • Bangun Datar. Jawaban yang tepat adalah: 4."
+        },
+        {
+          "type": "mc",
+          "question": "Pilih jawaban yang paling tepat: Bangun yang tidak memiliki sudut adalah ...",
+          "answer": "lingkaran",
+          "options": [
+            "persegi",
+            "segitiga",
+            "lingkaran"
+          ],
+          "explanation": "Ingat kembali materi Bab 3 • Bangun Datar. Jawaban yang tepat adalah: lingkaran."
+        },
+        {
+          "type": "fill",
+          "question": "Lengkapi jawaban berdasarkan materi: Bangun datar yang memiliki 3 sisi adalah ...",
+          "answer": "segitiga",
+          "explanation": "Jawaban yang tepat: segitiga. Pelajari kembali bagian Bab 3 • Bangun Datar."
+        },
+        {
+          "type": "mc",
+          "question": "Bacalah dengan teliti, lalu jawab: Bangun datar yang memiliki 3 sisi adalah ...",
+          "answer": "segitiga",
+          "options": [
+            "lingkaran",
+            "segitiga",
+            "persegi"
+          ],
+          "explanation": "Ingat kembali materi Bab 3 • Bangun Datar. Jawaban yang tepat adalah: segitiga."
+        },
+        {
+          "type": "mc",
+          "question": "Manakah jawaban yang benar untuk soal berikut? Bangun datar yang memiliki 3 sisi adalah ...",
+          "answer": "segitiga",
+          "options": [
+            "lingkaran",
+            "segitiga",
+            "persegi"
+          ],
+          "explanation": "Ingat kembali materi Bab 3 • Bangun Datar. Jawaban yang tepat adalah: segitiga."
+        },
+        {
+          "type": "fill",
+          "question": "Tuliskan jawaban singkat untuk pertanyaan berikut: Dua segitiga dapat disusun menjadi bentuk baru. Kegiatan ini disebut ...",
+          "answer": "menyusun bangun datar",
+          "explanation": "Jawaban yang tepat: menyusun bangun datar. Pelajari kembali bagian Bab 3 • Bangun Datar."
+        }
+      ]
+    },
+    {
+      "title": "Bab 4 • Posisi Benda dan Pola",
+      "material": "Posisi benda menjelaskan letak suatu benda, misalnya di atas, di bawah, di depan, di belakang, di samping, di antara, kanan, dan kiri. Pola adalah susunan yang berulang atau memiliki aturan tertentu. Untuk melanjutkan pola, amati urutan bentuk, warna, atau gambar.",
+      "example": "Pola 🔴🔵🔴🔵 dilanjutkan dengan 🔴. Jika buku berada di atas meja, meja berada di bawah buku.",
+      "question_bank": [
+        {
+          "type": "fill",
+          "question": "Tuliskan jawaban singkat untuk pertanyaan berikut: Pola 2, 4, 2, 4, ... angka berikutnya adalah ...",
+          "answer": "2",
+          "explanation": "Jawaban yang tepat: 2. Pelajari kembali bagian Bab 4 • Posisi Benda dan Pola."
+        },
+        {
+          "type": "mc",
+          "question": "Untuk menguji pemahamanmu, Bola berada di antara dua kotak. Artinya bola ada ...",
+          "answer": "di tengah dua kotak",
+          "options": [
+            "di atas kotak",
+            "di tengah dua kotak",
+            "di belakang kotak"
+          ],
+          "explanation": "Ingat kembali materi Bab 4 • Posisi Benda dan Pola. Jawaban yang tepat adalah: di tengah dua kotak."
+        },
+        {
+          "type": "mc",
+          "question": "Manakah jawaban yang benar untuk soal berikut? Jika pensil berada di bawah buku, buku berada ... pensil.",
+          "answer": "di atas",
+          "options": [
+            "di atas",
+            "di bawah",
+            "di belakang"
+          ],
+          "explanation": "Ingat kembali materi Bab 4 • Posisi Benda dan Pola. Jawaban yang tepat adalah: di atas."
+        },
+        {
+          "type": "fill",
+          "question": "Tuliskan jawaban singkat untuk pertanyaan berikut: Bola berada di antara dua kotak. Artinya bola ada ...",
+          "answer": "di tengah dua kotak",
+          "explanation": "Jawaban yang tepat: di tengah dua kotak. Pelajari kembali bagian Bab 4 • Posisi Benda dan Pola."
+        },
+        {
+          "type": "fill",
+          "question": "Tulis istilah atau jawaban yang paling tepat: Pola ⭐🌙⭐🌙⭐ ... berikutnya adalah ...",
+          "answer": "🌙",
+          "explanation": "Jawaban yang tepat: 🌙. Pelajari kembali bagian Bab 4 • Posisi Benda dan Pola."
+        },
+        {
+          "type": "mc",
+          "question": "Bacalah dengan teliti, lalu jawab: Pola 2, 4, 2, 4, ... angka berikutnya adalah ...",
+          "answer": "2",
+          "options": [
+            "2",
+            "3",
+            "4"
+          ],
+          "explanation": "Ingat kembali materi Bab 4 • Posisi Benda dan Pola. Jawaban yang tepat adalah: 2."
+        },
+        {
+          "type": "fill",
+          "question": "Lengkapi jawaban berdasarkan materi: Jika pensil berada di bawah buku, buku berada ... pensil.",
+          "answer": "di atas",
+          "explanation": "Jawaban yang tepat: di atas. Pelajari kembali bagian Bab 4 • Posisi Benda dan Pola."
+        },
+        {
+          "type": "mc",
+          "question": "Pilih jawaban yang paling tepat: Pola ⭐🌙⭐🌙⭐ ... berikutnya adalah ...",
+          "answer": "🌙",
+          "options": [
+            "⭐",
+            "🌙",
+            "☀️"
+          ],
+          "explanation": "Ingat kembali materi Bab 4 • Posisi Benda dan Pola. Jawaban yang tepat adalah: 🌙."
+        },
+        {
+          "type": "mc",
+          "question": "Untuk menguji pemahamanmu, Pola 2, 4, 2, 4, ... angka berikutnya adalah ...",
+          "answer": "2",
+          "options": [
+            "2",
+            "3",
+            "4"
+          ],
+          "explanation": "Ingat kembali materi Bab 4 • Posisi Benda dan Pola. Jawaban yang tepat adalah: 2."
+        },
+        {
+          "type": "fill",
+          "question": "Isilah dengan jawaban yang tepat: Bola berada di antara dua kotak. Artinya bola ada ...",
+          "answer": "di tengah dua kotak",
+          "explanation": "Jawaban yang tepat: di tengah dua kotak. Pelajari kembali bagian Bab 4 • Posisi Benda dan Pola."
+        },
+        {
+          "type": "mc",
+          "question": "Perhatikan materi pada bab ini. Pola ⭐🌙⭐🌙⭐ ... berikutnya adalah ...",
+          "answer": "🌙",
+          "options": [
+            "⭐",
+            "🌙",
+            "☀️"
+          ],
+          "explanation": "Ingat kembali materi Bab 4 • Posisi Benda dan Pola. Jawaban yang tepat adalah: 🌙."
+        },
+        {
+          "type": "mc",
+          "question": "Perhatikan materi pada bab ini. Bola berada di antara dua kotak. Artinya bola ada ...",
+          "answer": "di tengah dua kotak",
+          "options": [
+            "di atas kotak",
+            "di tengah dua kotak",
+            "di belakang kotak"
+          ],
+          "explanation": "Ingat kembali materi Bab 4 • Posisi Benda dan Pola. Jawaban yang tepat adalah: di tengah dua kotak."
+        },
+        {
+          "type": "mc",
+          "question": "Bacalah dengan teliti, lalu jawab: Jika pensil berada di bawah buku, buku berada ... pensil.",
+          "answer": "di atas",
+          "options": [
+            "di atas",
+            "di bawah",
+            "di belakang"
+          ],
+          "explanation": "Ingat kembali materi Bab 4 • Posisi Benda dan Pola. Jawaban yang tepat adalah: di atas."
+        },
+        {
+          "type": "fill",
+          "question": "Isilah dengan jawaban yang tepat: Pola ⭐🌙⭐🌙⭐ ... berikutnya adalah ...",
+          "answer": "🌙",
+          "explanation": "Jawaban yang tepat: 🌙. Pelajari kembali bagian Bab 4 • Posisi Benda dan Pola."
+        },
+        {
+          "type": "fill",
+          "question": "Tulis istilah atau jawaban yang paling tepat: Bola berada di antara dua kotak. Artinya bola ada ...",
+          "answer": "di tengah dua kotak",
+          "explanation": "Jawaban yang tepat: di tengah dua kotak. Pelajari kembali bagian Bab 4 • Posisi Benda dan Pola."
+        },
+        {
+          "type": "fill",
+          "question": "Jawablah tanpa melihat catatan: Jika pensil berada di bawah buku, buku berada ... pensil.",
+          "answer": "di atas",
+          "explanation": "Jawaban yang tepat: di atas. Pelajari kembali bagian Bab 4 • Posisi Benda dan Pola."
+        },
+        {
+          "type": "mc",
+          "question": "Manakah jawaban yang benar untuk soal berikut? Pola ⭐🌙⭐🌙⭐ ... berikutnya adalah ...",
+          "answer": "🌙",
+          "options": [
+            "⭐",
+            "🌙",
+            "☀️"
+          ],
+          "explanation": "Ingat kembali materi Bab 4 • Posisi Benda dan Pola. Jawaban yang tepat adalah: 🌙."
+        },
+        {
+          "type": "mc",
+          "question": "Pilih jawaban yang paling tepat: Jika pensil berada di bawah buku, buku berada ... pensil.",
+          "answer": "di atas",
+          "options": [
+            "di atas",
+            "di bawah",
+            "di belakang"
+          ],
+          "explanation": "Ingat kembali materi Bab 4 • Posisi Benda dan Pola. Jawaban yang tepat adalah: di atas."
+        },
+        {
+          "type": "fill",
+          "question": "Jawablah tanpa melihat catatan: Pola ⭐🌙⭐🌙⭐ ... berikutnya adalah ...",
+          "answer": "🌙",
+          "explanation": "Jawaban yang tepat: 🌙. Pelajari kembali bagian Bab 4 • Posisi Benda dan Pola."
+        },
+        {
+          "type": "fill",
+          "question": "Lengkapi jawaban berdasarkan materi: Pola 2, 4, 2, 4, ... angka berikutnya adalah ...",
+          "answer": "2",
+          "explanation": "Jawaban yang tepat: 2. Pelajari kembali bagian Bab 4 • Posisi Benda dan Pola."
+        }
+      ]
+    }
+  ],
+  "semester_exam": [
+    {
+      "type": "mc",
+      "question": "Bacalah dengan teliti, lalu jawab: Bilangan 36 terdiri dari ... puluhan dan ... satuan.",
+      "answer": "3 puluhan dan 6 satuan",
+      "options": [
+        "3 puluhan dan 6 satuan",
+        "6 puluhan dan 3 satuan",
+        "3 puluhan dan 3 satuan"
+      ],
+      "explanation": "Ingat kembali materi Bab 1 • Bilangan sampai 50. Jawaban yang tepat adalah: 3 puluhan dan 6 satuan.",
+      "chapter": "Bab 1 • Bilangan sampai 50"
+    },
+    {
+      "type": "fill",
+      "question": "Jawablah tanpa melihat catatan: Bilangan setelah 49 adalah ...",
+      "answer": "50",
+      "options": null,
+      "explanation": "Jawaban yang tepat: 50. Pelajari kembali bagian Bab 1 • Bilangan sampai 50.",
+      "chapter": "Bab 1 • Bilangan sampai 50"
+    },
+    {
+      "type": "fill",
+      "question": "Tuliskan jawaban singkat untuk pertanyaan berikut: Bola berada di antara dua kotak. Artinya bola ada ...",
+      "answer": "di tengah dua kotak",
+      "options": null,
+      "explanation": "Jawaban yang tepat: di tengah dua kotak. Pelajari kembali bagian Bab 4 • Posisi Benda dan Pola.",
+      "chapter": "Bab 4 • Posisi Benda dan Pola"
+    },
+    {
+      "type": "fill",
+      "question": "Isilah dengan jawaban yang tepat: 40 − 17 = ...",
+      "answer": "23",
+      "options": null,
+      "explanation": "Jawaban yang tepat: 23. Pelajari kembali bagian Bab 2 • Penjumlahan dan Pengurangan.",
+      "chapter": "Bab 2 • Penjumlahan dan Pengurangan"
+    },
+    {
+      "type": "mc",
+      "question": "Manakah jawaban yang benar untuk soal berikut? Jika pensil berada di bawah buku, buku berada ... pensil.",
+      "answer": "di atas",
+      "options": [
+        "di atas",
+        "di bawah",
+        "di belakang"
+      ],
+      "explanation": "Ingat kembali materi Bab 4 • Posisi Benda dan Pola. Jawaban yang tepat adalah: di atas.",
+      "chapter": "Bab 4 • Posisi Benda dan Pola"
+    },
+    {
+      "type": "mc",
+      "question": "Pilih jawaban yang paling tepat: 40 − 17 = ...",
+      "answer": "23",
+      "options": [
+        "23",
+        "27",
+        "33"
+      ],
+      "explanation": "Ingat kembali materi Bab 2 • Penjumlahan dan Pengurangan. Jawaban yang tepat adalah: 23.",
+      "chapter": "Bab 2 • Penjumlahan dan Pengurangan"
+    },
+    {
+      "type": "fill",
+      "question": "Lengkapi jawaban berdasarkan materi: Dua segitiga dapat disusun menjadi bentuk baru. Kegiatan ini disebut ...",
+      "answer": "menyusun bangun datar",
+      "options": null,
+      "explanation": "Jawaban yang tepat: menyusun bangun datar. Pelajari kembali bagian Bab 3 • Bangun Datar.",
+      "chapter": "Bab 3 • Bangun Datar"
+    },
+    {
+      "type": "fill",
+      "question": "Lengkapi jawaban berdasarkan materi: Urutan dari terkecil: 12, 28, 19 adalah ...",
+      "answer": "12, 19, 28",
+      "options": null,
+      "explanation": "Jawaban yang tepat: 12, 19, 28. Pelajari kembali bagian Bab 1 • Bilangan sampai 50.",
+      "chapter": "Bab 1 • Bilangan sampai 50"
+    },
+    {
+      "type": "mc",
+      "question": "Untuk menguji pemahamanmu, Ibu punya 16 apel, diberikan 5. Sisanya ...",
+      "answer": "11",
+      "options": [
+        "9",
+        "11",
+        "21"
+      ],
+      "explanation": "Ingat kembali materi Bab 2 • Penjumlahan dan Pengurangan. Jawaban yang tepat adalah: 11.",
+      "chapter": "Bab 2 • Penjumlahan dan Pengurangan"
+    },
+    {
+      "type": "fill",
+      "question": "Tulis istilah atau jawaban yang paling tepat: Bilangan terbesar adalah ...",
+      "answer": "45",
+      "options": null,
+      "explanation": "Jawaban yang tepat: 45. Pelajari kembali bagian Bab 1 • Bilangan sampai 50.",
+      "chapter": "Bab 1 • Bilangan sampai 50"
+    },
+    {
+      "type": "fill",
+      "question": "Tuliskan jawaban singkat untuk pertanyaan berikut: Pola 2, 4, 2, 4, ... angka berikutnya adalah ...",
+      "answer": "2",
+      "options": null,
+      "explanation": "Jawaban yang tepat: 2. Pelajari kembali bagian Bab 4 • Posisi Benda dan Pola.",
+      "chapter": "Bab 4 • Posisi Benda dan Pola"
+    },
+    {
+      "type": "mc",
+      "question": "Untuk menguji pemahamanmu, Persegi memiliki ... sisi sama panjang.",
+      "answer": "4",
+      "options": [
+        "3",
+        "4",
+        "5"
+      ],
+      "explanation": "Ingat kembali materi Bab 3 • Bangun Datar. Jawaban yang tepat adalah: 4.",
+      "chapter": "Bab 3 • Bangun Datar"
+    },
+    {
+      "type": "mc",
+      "question": "Manakah jawaban yang benar untuk soal berikut? Bilangan setelah 49 adalah ...",
+      "answer": "50",
+      "options": [
+        "48",
+        "50",
+        "40"
+      ],
+      "explanation": "Ingat kembali materi Bab 1 • Bilangan sampai 50. Jawaban yang tepat adalah: 50.",
+      "chapter": "Bab 1 • Bilangan sampai 50"
+    },
+    {
+      "type": "mc",
+      "question": "Untuk menguji pemahamanmu, Raka punya 9 kelereng. Dimas punya 6 lebih banyak. Jumlah kelereng mereka ...",
+      "answer": "24",
+      "options": [
+        "15",
+        "21",
+        "24"
+      ],
+      "explanation": "Ingat kembali materi Bab 2 • Penjumlahan dan Pengurangan. Jawaban yang tepat adalah: 24.",
+      "chapter": "Bab 2 • Penjumlahan dan Pengurangan"
+    },
+    {
+      "type": "fill",
+      "question": "Lengkapi jawaban berdasarkan materi: Bilangan 36 terdiri dari ... puluhan dan ... satuan.",
+      "answer": "3 puluhan dan 6 satuan",
+      "options": null,
+      "explanation": "Jawaban yang tepat: 3 puluhan dan 6 satuan. Pelajari kembali bagian Bab 1 • Bilangan sampai 50.",
+      "chapter": "Bab 1 • Bilangan sampai 50"
+    },
+    {
+      "type": "fill",
+      "question": "Tulis istilah atau jawaban yang paling tepat: Pola ⭐🌙⭐🌙⭐ ... berikutnya adalah ...",
+      "answer": "🌙",
+      "options": null,
+      "explanation": "Jawaban yang tepat: 🌙. Pelajari kembali bagian Bab 4 • Posisi Benda dan Pola.",
+      "chapter": "Bab 4 • Posisi Benda dan Pola"
+    },
+    {
+      "type": "fill",
+      "question": "Tuliskan jawaban singkat untuk pertanyaan berikut: Persegi memiliki ... sisi sama panjang.",
+      "answer": "4",
+      "options": null,
+      "explanation": "Jawaban yang tepat: 4. Pelajari kembali bagian Bab 3 • Bangun Datar.",
+      "chapter": "Bab 3 • Bangun Datar"
+    },
+    {
+      "type": "fill",
+      "question": "Tulis istilah atau jawaban yang paling tepat: 40 − 17 = ...",
+      "answer": "23",
+      "options": null,
+      "explanation": "Jawaban yang tepat: 23. Pelajari kembali bagian Bab 2 • Penjumlahan dan Pengurangan.",
+      "chapter": "Bab 2 • Penjumlahan dan Pengurangan"
+    },
+    {
+      "type": "mc",
+      "question": "Perhatikan materi pada bab ini. Bangun yang tidak memiliki sudut adalah ...",
+      "answer": "lingkaran",
+      "options": [
+        "persegi",
+        "segitiga",
+        "lingkaran"
+      ],
+      "explanation": "Ingat kembali materi Bab 3 • Bangun Datar. Jawaban yang tepat adalah: lingkaran.",
+      "chapter": "Bab 3 • Bangun Datar"
+    },
+    {
+      "type": "fill",
+      "question": "Jawablah tanpa melihat catatan: 23 + 14 = ...",
+      "answer": "37",
+      "options": null,
+      "explanation": "Jawaban yang tepat: 37. Pelajari kembali bagian Bab 2 • Penjumlahan dan Pengurangan.",
+      "chapter": "Bab 2 • Penjumlahan dan Pengurangan"
+    },
+    {
+      "type": "mc",
+      "question": "Bacalah dengan teliti, lalu jawab: Pola 2, 4, 2, 4, ... angka berikutnya adalah ...",
+      "answer": "2",
+      "options": [
+        "2",
+        "3",
+        "4"
+      ],
+      "explanation": "Ingat kembali materi Bab 4 • Posisi Benda dan Pola. Jawaban yang tepat adalah: 2.",
+      "chapter": "Bab 4 • Posisi Benda dan Pola"
+    },
+    {
+      "type": "fill",
+      "question": "Jawablah tanpa melihat catatan: Bangun yang tidak memiliki sudut adalah ...",
+      "answer": "lingkaran",
+      "options": null,
+      "explanation": "Jawaban yang tepat: lingkaran. Pelajari kembali bagian Bab 3 • Bangun Datar.",
+      "chapter": "Bab 3 • Bangun Datar"
+    },
+    {
+      "type": "fill",
+      "question": "Isilah dengan jawaban yang tepat: Bangun yang tidak memiliki sudut adalah ...",
+      "answer": "lingkaran",
+      "options": null,
+      "explanation": "Jawaban yang tepat: lingkaran. Pelajari kembali bagian Bab 3 • Bangun Datar.",
+      "chapter": "Bab 3 • Bangun Datar"
+    },
+    {
+      "type": "fill",
+      "question": "Tuliskan jawaban singkat untuk pertanyaan berikut: Ibu punya 16 apel, diberikan 5. Sisanya ...",
+      "answer": "11",
+      "options": null,
+      "explanation": "Jawaban yang tepat: 11. Pelajari kembali bagian Bab 2 • Penjumlahan dan Pengurangan.",
+      "chapter": "Bab 2 • Penjumlahan dan Pengurangan"
+    },
+    {
+      "type": "mc",
+      "question": "Manakah jawaban yang benar untuk soal berikut? 23 + 14 = ...",
+      "answer": "37",
+      "options": [
+        "37",
+        "36",
+        "39"
+      ],
+      "explanation": "Ingat kembali materi Bab 2 • Penjumlahan dan Pengurangan. Jawaban yang tepat adalah: 37.",
+      "chapter": "Bab 2 • Penjumlahan dan Pengurangan"
+    },
+    {
+      "type": "mc",
+      "question": "Manakah jawaban yang benar untuk soal berikut? Bangun yang tidak memiliki sudut adalah ...",
+      "answer": "lingkaran",
+      "options": [
+        "persegi",
+        "segitiga",
+        "lingkaran"
+      ],
+      "explanation": "Ingat kembali materi Bab 3 • Bangun Datar. Jawaban yang tepat adalah: lingkaran.",
+      "chapter": "Bab 3 • Bangun Datar"
+    },
+    {
+      "type": "mc",
+      "question": "Bacalah dengan teliti, lalu jawab: Dua segitiga dapat disusun menjadi bentuk baru. Kegiatan ini disebut ...",
+      "answer": "menyusun bangun datar",
+      "options": [
+        "mengukur waktu",
+        "menyusun bangun datar",
+        "mengurutkan bilangan"
+      ],
+      "explanation": "Ingat kembali materi Bab 3 • Bangun Datar. Jawaban yang tepat adalah: menyusun bangun datar.",
+      "chapter": "Bab 3 • Bangun Datar"
+    },
+    {
+      "type": "mc",
+      "question": "Untuk menguji pemahamanmu, Bola berada di antara dua kotak. Artinya bola ada ...",
+      "answer": "di tengah dua kotak",
+      "options": [
+        "di atas kotak",
+        "di tengah dua kotak",
+        "di belakang kotak"
+      ],
+      "explanation": "Ingat kembali materi Bab 4 • Posisi Benda dan Pola. Jawaban yang tepat adalah: di tengah dua kotak.",
+      "chapter": "Bab 4 • Posisi Benda dan Pola"
+    },
+    {
+      "type": "mc",
+      "question": "Perhatikan materi pada bab ini. Bilangan terbesar adalah ...",
+      "answer": "45",
+      "options": [
+        "35",
+        "40",
+        "45"
+      ],
+      "explanation": "Ingat kembali materi Bab 1 • Bilangan sampai 50. Jawaban yang tepat adalah: 45.",
+      "chapter": "Bab 1 • Bilangan sampai 50"
+    },
+    {
+      "type": "mc",
+      "question": "Untuk menguji pemahamanmu, Bilangan terbesar adalah ...",
+      "answer": "45",
+      "options": [
+        "35",
+        "40",
+        "45"
+      ],
+      "explanation": "Ingat kembali materi Bab 1 • Bilangan sampai 50. Jawaban yang tepat adalah: 45.",
+      "chapter": "Bab 1 • Bilangan sampai 50"
+    }
+  ]
+}

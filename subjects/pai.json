@@ -1,0 +1,840 @@
+{
+  "id": "pai",
+  "name": "Pendidikan Agama Islam",
+  "emoji": "🕌",
+  "chapters": [
+    {
+      "title": "Bab I • Adzan dan Iqomah",
+      "material": "Adzan adalah seruan untuk memberitahukan bahwa waktu salat telah tiba. Orang yang mengumandangkan adzan disebut muadzin. Iqomah adalah pemberitahuan bahwa salat berjamaah segera dimulai. Adzan dikumandangkan sebelum salat, sedangkan iqomah sesaat sebelum salat dimulai. Muadzin hendaknya muslim, berakal, dan mengetahui waktu salat. Adzan dan iqomah mengingatkan umat Islam untuk salat serta memiliki keutamaan.",
+      "example": "Adzan terdengar ketika waktu salat masuk. Setelah jamaah siap, iqomah dikumandangkan sebelum salat dimulai.",
+      "question_bank": [
+        {
+          "type": "fill",
+          "question": "Tuliskan jawaban singkat untuk pertanyaan berikut: Iqomah dikumandangkan ...",
+          "answer": "sesaat sebelum salat dimulai",
+          "explanation": "Jawaban yang tepat: sesaat sebelum salat dimulai. Pelajari kembali bagian Bab I • Adzan dan Iqomah."
+        },
+        {
+          "type": "fill",
+          "question": "Isilah dengan jawaban yang tepat: Adzan bertujuan memberitahukan bahwa ...",
+          "answer": "waktu salat telah tiba",
+          "explanation": "Jawaban yang tepat: waktu salat telah tiba. Pelajari kembali bagian Bab I • Adzan dan Iqomah."
+        },
+        {
+          "type": "mc",
+          "question": "Bacalah dengan teliti, lalu jawab: Pemberitahuan bahwa salat segera dimulai disebut ...",
+          "answer": "iqomah",
+          "options": [
+            "adzan",
+            "iqomah",
+            "takbir"
+          ],
+          "explanation": "Ingat kembali materi Bab I • Adzan dan Iqomah. Jawaban yang tepat adalah: iqomah."
+        },
+        {
+          "type": "fill",
+          "question": "Lengkapi jawaban berdasarkan materi: Pemberitahuan bahwa salat segera dimulai disebut ...",
+          "answer": "iqomah",
+          "explanation": "Jawaban yang tepat: iqomah. Pelajari kembali bagian Bab I • Adzan dan Iqomah."
+        },
+        {
+          "type": "mc",
+          "question": "Bacalah dengan teliti, lalu jawab: Orang yang mengumandangkan adzan disebut ...",
+          "answer": "muadzin",
+          "options": [
+            "imam",
+            "makmum",
+            "muadzin"
+          ],
+          "explanation": "Ingat kembali materi Bab I • Adzan dan Iqomah. Jawaban yang tepat adalah: muadzin."
+        },
+        {
+          "type": "mc",
+          "question": "Untuk menguji pemahamanmu, Iqomah dikumandangkan ...",
+          "answer": "sesaat sebelum salat dimulai",
+          "options": [
+            "setelah salat selesai",
+            "sesaat sebelum salat dimulai",
+            "sebelum adzan"
+          ],
+          "explanation": "Ingat kembali materi Bab I • Adzan dan Iqomah. Jawaban yang tepat adalah: sesaat sebelum salat dimulai."
+        },
+        {
+          "type": "mc",
+          "question": "Perhatikan materi pada bab ini. Iqomah dikumandangkan ...",
+          "answer": "sesaat sebelum salat dimulai",
+          "options": [
+            "setelah salat selesai",
+            "sesaat sebelum salat dimulai",
+            "sebelum adzan"
+          ],
+          "explanation": "Ingat kembali materi Bab I • Adzan dan Iqomah. Jawaban yang tepat adalah: sesaat sebelum salat dimulai."
+        },
+        {
+          "type": "fill",
+          "question": "Tuliskan jawaban singkat untuk pertanyaan berikut: Pemberitahuan bahwa salat segera dimulai disebut ...",
+          "answer": "iqomah",
+          "explanation": "Jawaban yang tepat: iqomah. Pelajari kembali bagian Bab I • Adzan dan Iqomah."
+        },
+        {
+          "type": "fill",
+          "question": "Tulis istilah atau jawaban yang paling tepat: Iqomah dikumandangkan ...",
+          "answer": "sesaat sebelum salat dimulai",
+          "explanation": "Jawaban yang tepat: sesaat sebelum salat dimulai. Pelajari kembali bagian Bab I • Adzan dan Iqomah."
+        },
+        {
+          "type": "fill",
+          "question": "Tulis istilah atau jawaban yang paling tepat: Adzan bertujuan memberitahukan bahwa ...",
+          "answer": "waktu salat telah tiba",
+          "explanation": "Jawaban yang tepat: waktu salat telah tiba. Pelajari kembali bagian Bab I • Adzan dan Iqomah."
+        },
+        {
+          "type": "fill",
+          "question": "Jawablah tanpa melihat catatan: Orang yang mengumandangkan adzan disebut ...",
+          "answer": "muadzin",
+          "explanation": "Jawaban yang tepat: muadzin. Pelajari kembali bagian Bab I • Adzan dan Iqomah."
+        },
+        {
+          "type": "fill",
+          "question": "Jawablah tanpa melihat catatan: Adzan bertujuan memberitahukan bahwa ...",
+          "answer": "waktu salat telah tiba",
+          "explanation": "Jawaban yang tepat: waktu salat telah tiba. Pelajari kembali bagian Bab I • Adzan dan Iqomah."
+        },
+        {
+          "type": "mc",
+          "question": "Manakah jawaban yang benar untuk soal berikut? Orang yang mengumandangkan adzan disebut ...",
+          "answer": "muadzin",
+          "options": [
+            "imam",
+            "makmum",
+            "muadzin"
+          ],
+          "explanation": "Ingat kembali materi Bab I • Adzan dan Iqomah. Jawaban yang tepat adalah: muadzin."
+        },
+        {
+          "type": "mc",
+          "question": "Pilih jawaban yang paling tepat: Adzan bertujuan memberitahukan bahwa ...",
+          "answer": "waktu salat telah tiba",
+          "options": [
+            "waktu bermain tiba",
+            "waktu salat telah tiba",
+            "salat telah selesai"
+          ],
+          "explanation": "Ingat kembali materi Bab I • Adzan dan Iqomah. Jawaban yang tepat adalah: waktu salat telah tiba."
+        },
+        {
+          "type": "fill",
+          "question": "Isilah dengan jawaban yang tepat: Iqomah dikumandangkan ...",
+          "answer": "sesaat sebelum salat dimulai",
+          "explanation": "Jawaban yang tepat: sesaat sebelum salat dimulai. Pelajari kembali bagian Bab I • Adzan dan Iqomah."
+        },
+        {
+          "type": "mc",
+          "question": "Perhatikan materi pada bab ini. Adzan bertujuan memberitahukan bahwa ...",
+          "answer": "waktu salat telah tiba",
+          "options": [
+            "waktu bermain tiba",
+            "waktu salat telah tiba",
+            "salat telah selesai"
+          ],
+          "explanation": "Ingat kembali materi Bab I • Adzan dan Iqomah. Jawaban yang tepat adalah: waktu salat telah tiba."
+        },
+        {
+          "type": "fill",
+          "question": "Lengkapi jawaban berdasarkan materi: Orang yang mengumandangkan adzan disebut ...",
+          "answer": "muadzin",
+          "explanation": "Jawaban yang tepat: muadzin. Pelajari kembali bagian Bab I • Adzan dan Iqomah."
+        },
+        {
+          "type": "mc",
+          "question": "Untuk menguji pemahamanmu, Pemberitahuan bahwa salat segera dimulai disebut ...",
+          "answer": "iqomah",
+          "options": [
+            "adzan",
+            "iqomah",
+            "takbir"
+          ],
+          "explanation": "Ingat kembali materi Bab I • Adzan dan Iqomah. Jawaban yang tepat adalah: iqomah."
+        },
+        {
+          "type": "mc",
+          "question": "Pilih jawaban yang paling tepat: Orang yang mengumandangkan adzan disebut ...",
+          "answer": "muadzin",
+          "options": [
+            "imam",
+            "makmum",
+            "muadzin"
+          ],
+          "explanation": "Ingat kembali materi Bab I • Adzan dan Iqomah. Jawaban yang tepat adalah: muadzin."
+        },
+        {
+          "type": "mc",
+          "question": "Manakah jawaban yang benar untuk soal berikut? Adzan bertujuan memberitahukan bahwa ...",
+          "answer": "waktu salat telah tiba",
+          "options": [
+            "waktu bermain tiba",
+            "waktu salat telah tiba",
+            "salat telah selesai"
+          ],
+          "explanation": "Ingat kembali materi Bab I • Adzan dan Iqomah. Jawaban yang tepat adalah: waktu salat telah tiba."
+        }
+      ]
+    },
+    {
+      "title": "Bab II • Sholat Berjamaah",
+      "material": "Salat berjamaah adalah salat yang dilakukan bersama-sama, dipimpin oleh seorang imam dan diikuti makmum. Orang yang memimpin salat disebut imam. Orang yang mengikuti imam disebut makmum. Makmum mengikuti gerakan imam dan tidak mendahuluinya. Salat berjamaah melatih kebersamaan, disiplin, persaudaraan, dan tertib.",
+      "example": "Salat berjamaah paling sedikit dilakukan oleh dua orang: seorang imam dan seorang makmum.",
+      "question_bank": [
+        {
+          "type": "fill",
+          "question": "Lengkapi jawaban berdasarkan materi: Orang yang memimpin salat berjamaah disebut ...",
+          "answer": "imam",
+          "explanation": "Jawaban yang tepat: imam. Pelajari kembali bagian Bab II • Sholat Berjamaah."
+        },
+        {
+          "type": "mc",
+          "question": "Perhatikan materi pada bab ini. Makmum harus ... gerakan imam.",
+          "answer": "mengikuti",
+          "options": [
+            "mendahului",
+            "mengikuti",
+            "mengabaikan"
+          ],
+          "explanation": "Ingat kembali materi Bab II • Sholat Berjamaah. Jawaban yang tepat adalah: mengikuti."
+        },
+        {
+          "type": "fill",
+          "question": "Isilah dengan jawaban yang tepat: Makmum harus ... gerakan imam.",
+          "answer": "mengikuti",
+          "explanation": "Jawaban yang tepat: mengikuti. Pelajari kembali bagian Bab II • Sholat Berjamaah."
+        },
+        {
+          "type": "mc",
+          "question": "Perhatikan materi pada bab ini. Orang yang mengikuti imam disebut ...",
+          "answer": "makmum",
+          "options": [
+            "imam",
+            "makmum",
+            "muadzin"
+          ],
+          "explanation": "Ingat kembali materi Bab II • Sholat Berjamaah. Jawaban yang tepat adalah: makmum."
+        },
+        {
+          "type": "fill",
+          "question": "Isilah dengan jawaban yang tepat: Orang yang mengikuti imam disebut ...",
+          "answer": "makmum",
+          "explanation": "Jawaban yang tepat: makmum. Pelajari kembali bagian Bab II • Sholat Berjamaah."
+        },
+        {
+          "type": "fill",
+          "question": "Tulis istilah atau jawaban yang paling tepat: Orang yang mengikuti imam disebut ...",
+          "answer": "makmum",
+          "explanation": "Jawaban yang tepat: makmum. Pelajari kembali bagian Bab II • Sholat Berjamaah."
+        },
+        {
+          "type": "mc",
+          "question": "Untuk menguji pemahamanmu, Makmum harus ... gerakan imam.",
+          "answer": "mengikuti",
+          "options": [
+            "mendahului",
+            "mengikuti",
+            "mengabaikan"
+          ],
+          "explanation": "Ingat kembali materi Bab II • Sholat Berjamaah. Jawaban yang tepat adalah: mengikuti."
+        },
+        {
+          "type": "mc",
+          "question": "Untuk menguji pemahamanmu, Salat berjamaah paling sedikit dilakukan oleh ...",
+          "answer": "dua orang",
+          "options": [
+            "satu orang",
+            "dua orang",
+            "tiga orang"
+          ],
+          "explanation": "Ingat kembali materi Bab II • Sholat Berjamaah. Jawaban yang tepat adalah: dua orang."
+        },
+        {
+          "type": "mc",
+          "question": "Pilih jawaban yang paling tepat: Orang yang memimpin salat berjamaah disebut ...",
+          "answer": "imam",
+          "options": [
+            "imam",
+            "makmum",
+            "muadzin"
+          ],
+          "explanation": "Ingat kembali materi Bab II • Sholat Berjamaah. Jawaban yang tepat adalah: imam."
+        },
+        {
+          "type": "mc",
+          "question": "Pilih jawaban yang paling tepat: Orang yang mengikuti imam disebut ...",
+          "answer": "makmum",
+          "options": [
+            "imam",
+            "makmum",
+            "muadzin"
+          ],
+          "explanation": "Ingat kembali materi Bab II • Sholat Berjamaah. Jawaban yang tepat adalah: makmum."
+        },
+        {
+          "type": "mc",
+          "question": "Manakah jawaban yang benar untuk soal berikut? Orang yang mengikuti imam disebut ...",
+          "answer": "makmum",
+          "options": [
+            "imam",
+            "makmum",
+            "muadzin"
+          ],
+          "explanation": "Ingat kembali materi Bab II • Sholat Berjamaah. Jawaban yang tepat adalah: makmum."
+        },
+        {
+          "type": "fill",
+          "question": "Tulis istilah atau jawaban yang paling tepat: Makmum harus ... gerakan imam.",
+          "answer": "mengikuti",
+          "explanation": "Jawaban yang tepat: mengikuti. Pelajari kembali bagian Bab II • Sholat Berjamaah."
+        },
+        {
+          "type": "mc",
+          "question": "Bacalah dengan teliti, lalu jawab: Orang yang memimpin salat berjamaah disebut ...",
+          "answer": "imam",
+          "options": [
+            "imam",
+            "makmum",
+            "muadzin"
+          ],
+          "explanation": "Ingat kembali materi Bab II • Sholat Berjamaah. Jawaban yang tepat adalah: imam."
+        },
+        {
+          "type": "mc",
+          "question": "Bacalah dengan teliti, lalu jawab: Salat berjamaah paling sedikit dilakukan oleh ...",
+          "answer": "dua orang",
+          "options": [
+            "satu orang",
+            "dua orang",
+            "tiga orang"
+          ],
+          "explanation": "Ingat kembali materi Bab II • Sholat Berjamaah. Jawaban yang tepat adalah: dua orang."
+        },
+        {
+          "type": "fill",
+          "question": "Tuliskan jawaban singkat untuk pertanyaan berikut: Salat berjamaah paling sedikit dilakukan oleh ...",
+          "answer": "dua orang",
+          "explanation": "Jawaban yang tepat: dua orang. Pelajari kembali bagian Bab II • Sholat Berjamaah."
+        },
+        {
+          "type": "fill",
+          "question": "Jawablah tanpa melihat catatan: Orang yang mengikuti imam disebut ...",
+          "answer": "makmum",
+          "explanation": "Jawaban yang tepat: makmum. Pelajari kembali bagian Bab II • Sholat Berjamaah."
+        },
+        {
+          "type": "mc",
+          "question": "Manakah jawaban yang benar untuk soal berikut? Orang yang memimpin salat berjamaah disebut ...",
+          "answer": "imam",
+          "options": [
+            "imam",
+            "makmum",
+            "muadzin"
+          ],
+          "explanation": "Ingat kembali materi Bab II • Sholat Berjamaah. Jawaban yang tepat adalah: imam."
+        },
+        {
+          "type": "fill",
+          "question": "Tuliskan jawaban singkat untuk pertanyaan berikut: Makmum harus ... gerakan imam.",
+          "answer": "mengikuti",
+          "explanation": "Jawaban yang tepat: mengikuti. Pelajari kembali bagian Bab II • Sholat Berjamaah."
+        },
+        {
+          "type": "fill",
+          "question": "Lengkapi jawaban berdasarkan materi: Salat berjamaah paling sedikit dilakukan oleh ...",
+          "answer": "dua orang",
+          "explanation": "Jawaban yang tepat: dua orang. Pelajari kembali bagian Bab II • Sholat Berjamaah."
+        },
+        {
+          "type": "fill",
+          "question": "Jawablah tanpa melihat catatan: Orang yang memimpin salat berjamaah disebut ...",
+          "answer": "imam",
+          "explanation": "Jawaban yang tepat: imam. Pelajari kembali bagian Bab II • Sholat Berjamaah."
+        }
+      ]
+    },
+    {
+      "title": "Bab III • Adab Membaca Al-Qur’an",
+      "material": "Membaca Al-Qur’an adalah membaca firman Allah SWT. Sebelum membaca Al-Qur’an, kita dianjurkan berwudhu, menjaga kebersihan, dan duduk dengan sopan. Membaca dengan tartil berarti perlahan, jelas, dan tidak tergesa-gesa. Membaca Al-Qur’an bertujuan mendekatkan diri kepada Allah, memperoleh petunjuk dan pahala, serta menumbuhkan kecintaan kepada Allah dan Rasul-Nya.",
+      "example": "Letakkan Al-Qur’an di tempat yang baik, membaca dengan tenang, dan menjaga adab.",
+      "question_bank": [
+        {
+          "type": "fill",
+          "question": "Tuliskan jawaban singkat untuk pertanyaan berikut: Salah satu adab membaca Al-Qur’an adalah ...",
+          "answer": "duduk dengan sopan",
+          "explanation": "Jawaban yang tepat: duduk dengan sopan. Pelajari kembali bagian Bab III • Adab Membaca Al-Qur’an."
+        },
+        {
+          "type": "fill",
+          "question": "Jawablah tanpa melihat catatan: Membaca Al-Qur’an perlahan dan tidak tergesa-gesa disebut ...",
+          "answer": "tartil",
+          "explanation": "Jawaban yang tepat: tartil. Pelajari kembali bagian Bab III • Adab Membaca Al-Qur’an."
+        },
+        {
+          "type": "fill",
+          "question": "Isilah dengan jawaban yang tepat: Salah satu adab membaca Al-Qur’an adalah ...",
+          "answer": "duduk dengan sopan",
+          "explanation": "Jawaban yang tepat: duduk dengan sopan. Pelajari kembali bagian Bab III • Adab Membaca Al-Qur’an."
+        },
+        {
+          "type": "fill",
+          "question": "Lengkapi jawaban berdasarkan materi: Membaca Al-Qur’an dapat mendatangkan ...",
+          "answer": "pahala",
+          "explanation": "Jawaban yang tepat: pahala. Pelajari kembali bagian Bab III • Adab Membaca Al-Qur’an."
+        },
+        {
+          "type": "fill",
+          "question": "Jawablah tanpa melihat catatan: Sebelum membaca Al-Qur’an, sebaiknya kita ...",
+          "answer": "berwudhu",
+          "explanation": "Jawaban yang tepat: berwudhu. Pelajari kembali bagian Bab III • Adab Membaca Al-Qur’an."
+        },
+        {
+          "type": "fill",
+          "question": "Isilah dengan jawaban yang tepat: Membaca Al-Qur’an perlahan dan tidak tergesa-gesa disebut ...",
+          "answer": "tartil",
+          "explanation": "Jawaban yang tepat: tartil. Pelajari kembali bagian Bab III • Adab Membaca Al-Qur’an."
+        },
+        {
+          "type": "mc",
+          "question": "Perhatikan materi pada bab ini. Salah satu adab membaca Al-Qur’an adalah ...",
+          "answer": "duduk dengan sopan",
+          "options": [
+            "bercanda keras",
+            "duduk dengan sopan",
+            "meletakkan sembarangan"
+          ],
+          "explanation": "Ingat kembali materi Bab III • Adab Membaca Al-Qur’an. Jawaban yang tepat adalah: duduk dengan sopan."
+        },
+        {
+          "type": "mc",
+          "question": "Pilih jawaban yang paling tepat: Membaca Al-Qur’an perlahan dan tidak tergesa-gesa disebut ...",
+          "answer": "tartil",
+          "options": [
+            "iqomah",
+            "tartil",
+            "takbir"
+          ],
+          "explanation": "Ingat kembali materi Bab III • Adab Membaca Al-Qur’an. Jawaban yang tepat adalah: tartil."
+        },
+        {
+          "type": "fill",
+          "question": "Tulis istilah atau jawaban yang paling tepat: Salah satu adab membaca Al-Qur’an adalah ...",
+          "answer": "duduk dengan sopan",
+          "explanation": "Jawaban yang tepat: duduk dengan sopan. Pelajari kembali bagian Bab III • Adab Membaca Al-Qur’an."
+        },
+        {
+          "type": "mc",
+          "question": "Bacalah dengan teliti, lalu jawab: Sebelum membaca Al-Qur’an, sebaiknya kita ...",
+          "answer": "berwudhu",
+          "options": [
+            "bermain dahulu",
+            "berwudhu",
+            "berlari"
+          ],
+          "explanation": "Ingat kembali materi Bab III • Adab Membaca Al-Qur’an. Jawaban yang tepat adalah: berwudhu."
+        },
+        {
+          "type": "mc",
+          "question": "Perhatikan materi pada bab ini. Membaca Al-Qur’an perlahan dan tidak tergesa-gesa disebut ...",
+          "answer": "tartil",
+          "options": [
+            "iqomah",
+            "tartil",
+            "takbir"
+          ],
+          "explanation": "Ingat kembali materi Bab III • Adab Membaca Al-Qur’an. Jawaban yang tepat adalah: tartil."
+        },
+        {
+          "type": "mc",
+          "question": "Untuk menguji pemahamanmu, Salah satu adab membaca Al-Qur’an adalah ...",
+          "answer": "duduk dengan sopan",
+          "options": [
+            "bercanda keras",
+            "duduk dengan sopan",
+            "meletakkan sembarangan"
+          ],
+          "explanation": "Ingat kembali materi Bab III • Adab Membaca Al-Qur’an. Jawaban yang tepat adalah: duduk dengan sopan."
+        },
+        {
+          "type": "mc",
+          "question": "Bacalah dengan teliti, lalu jawab: Membaca Al-Qur’an dapat mendatangkan ...",
+          "answer": "pahala",
+          "options": [
+            "dosa",
+            "pahala",
+            "keributan"
+          ],
+          "explanation": "Ingat kembali materi Bab III • Adab Membaca Al-Qur’an. Jawaban yang tepat adalah: pahala."
+        },
+        {
+          "type": "fill",
+          "question": "Tuliskan jawaban singkat untuk pertanyaan berikut: Membaca Al-Qur’an dapat mendatangkan ...",
+          "answer": "pahala",
+          "explanation": "Jawaban yang tepat: pahala. Pelajari kembali bagian Bab III • Adab Membaca Al-Qur’an."
+        },
+        {
+          "type": "mc",
+          "question": "Pilih jawaban yang paling tepat: Sebelum membaca Al-Qur’an, sebaiknya kita ...",
+          "answer": "berwudhu",
+          "options": [
+            "bermain dahulu",
+            "berwudhu",
+            "berlari"
+          ],
+          "explanation": "Ingat kembali materi Bab III • Adab Membaca Al-Qur’an. Jawaban yang tepat adalah: berwudhu."
+        },
+        {
+          "type": "fill",
+          "question": "Tulis istilah atau jawaban yang paling tepat: Membaca Al-Qur’an perlahan dan tidak tergesa-gesa disebut ...",
+          "answer": "tartil",
+          "explanation": "Jawaban yang tepat: tartil. Pelajari kembali bagian Bab III • Adab Membaca Al-Qur’an."
+        },
+        {
+          "type": "mc",
+          "question": "Manakah jawaban yang benar untuk soal berikut? Sebelum membaca Al-Qur’an, sebaiknya kita ...",
+          "answer": "berwudhu",
+          "options": [
+            "bermain dahulu",
+            "berwudhu",
+            "berlari"
+          ],
+          "explanation": "Ingat kembali materi Bab III • Adab Membaca Al-Qur’an. Jawaban yang tepat adalah: berwudhu."
+        },
+        {
+          "type": "fill",
+          "question": "Lengkapi jawaban berdasarkan materi: Sebelum membaca Al-Qur’an, sebaiknya kita ...",
+          "answer": "berwudhu",
+          "explanation": "Jawaban yang tepat: berwudhu. Pelajari kembali bagian Bab III • Adab Membaca Al-Qur’an."
+        },
+        {
+          "type": "mc",
+          "question": "Manakah jawaban yang benar untuk soal berikut? Membaca Al-Qur’an perlahan dan tidak tergesa-gesa disebut ...",
+          "answer": "tartil",
+          "options": [
+            "iqomah",
+            "tartil",
+            "takbir"
+          ],
+          "explanation": "Ingat kembali materi Bab III • Adab Membaca Al-Qur’an. Jawaban yang tepat adalah: tartil."
+        },
+        {
+          "type": "mc",
+          "question": "Untuk menguji pemahamanmu, Membaca Al-Qur’an dapat mendatangkan ...",
+          "answer": "pahala",
+          "options": [
+            "dosa",
+            "pahala",
+            "keributan"
+          ],
+          "explanation": "Ingat kembali materi Bab III • Adab Membaca Al-Qur’an. Jawaban yang tepat adalah: pahala."
+        }
+      ]
+    }
+  ],
+  "semester_exam": [
+    {
+      "type": "fill",
+      "question": "Tuliskan jawaban singkat untuk pertanyaan berikut: Iqomah dikumandangkan ...",
+      "answer": "sesaat sebelum salat dimulai",
+      "options": null,
+      "explanation": "Jawaban yang tepat: sesaat sebelum salat dimulai. Pelajari kembali bagian Bab I • Adzan dan Iqomah.",
+      "chapter": "Bab I • Adzan dan Iqomah"
+    },
+    {
+      "type": "fill",
+      "question": "Isilah dengan jawaban yang tepat: Makmum harus ... gerakan imam.",
+      "answer": "mengikuti",
+      "options": null,
+      "explanation": "Jawaban yang tepat: mengikuti. Pelajari kembali bagian Bab II • Sholat Berjamaah.",
+      "chapter": "Bab II • Sholat Berjamaah"
+    },
+    {
+      "type": "mc",
+      "question": "Pilih jawaban yang paling tepat: Membaca Al-Qur’an perlahan dan tidak tergesa-gesa disebut ...",
+      "answer": "tartil",
+      "options": [
+        "iqomah",
+        "tartil",
+        "takbir"
+      ],
+      "explanation": "Ingat kembali materi Bab III • Adab Membaca Al-Qur’an. Jawaban yang tepat adalah: tartil.",
+      "chapter": "Bab III • Adab Membaca Al-Qur’an"
+    },
+    {
+      "type": "mc",
+      "question": "Perhatikan materi pada bab ini. Iqomah dikumandangkan ...",
+      "answer": "sesaat sebelum salat dimulai",
+      "options": [
+        "setelah salat selesai",
+        "sesaat sebelum salat dimulai",
+        "sebelum adzan"
+      ],
+      "explanation": "Ingat kembali materi Bab I • Adzan dan Iqomah. Jawaban yang tepat adalah: sesaat sebelum salat dimulai.",
+      "chapter": "Bab I • Adzan dan Iqomah"
+    },
+    {
+      "type": "mc",
+      "question": "Bacalah dengan teliti, lalu jawab: Orang yang mengumandangkan adzan disebut ...",
+      "answer": "muadzin",
+      "options": [
+        "imam",
+        "makmum",
+        "muadzin"
+      ],
+      "explanation": "Ingat kembali materi Bab I • Adzan dan Iqomah. Jawaban yang tepat adalah: muadzin.",
+      "chapter": "Bab I • Adzan dan Iqomah"
+    },
+    {
+      "type": "fill",
+      "question": "Lengkapi jawaban berdasarkan materi: Membaca Al-Qur’an dapat mendatangkan ...",
+      "answer": "pahala",
+      "options": null,
+      "explanation": "Jawaban yang tepat: pahala. Pelajari kembali bagian Bab III • Adab Membaca Al-Qur’an.",
+      "chapter": "Bab III • Adab Membaca Al-Qur’an"
+    },
+    {
+      "type": "mc",
+      "question": "Bacalah dengan teliti, lalu jawab: Sebelum membaca Al-Qur’an, sebaiknya kita ...",
+      "answer": "berwudhu",
+      "options": [
+        "bermain dahulu",
+        "berwudhu",
+        "berlari"
+      ],
+      "explanation": "Ingat kembali materi Bab III • Adab Membaca Al-Qur’an. Jawaban yang tepat adalah: berwudhu.",
+      "chapter": "Bab III • Adab Membaca Al-Qur’an"
+    },
+    {
+      "type": "mc",
+      "question": "Untuk menguji pemahamanmu, Salat berjamaah paling sedikit dilakukan oleh ...",
+      "answer": "dua orang",
+      "options": [
+        "satu orang",
+        "dua orang",
+        "tiga orang"
+      ],
+      "explanation": "Ingat kembali materi Bab II • Sholat Berjamaah. Jawaban yang tepat adalah: dua orang.",
+      "chapter": "Bab II • Sholat Berjamaah"
+    },
+    {
+      "type": "mc",
+      "question": "Untuk menguji pemahamanmu, Makmum harus ... gerakan imam.",
+      "answer": "mengikuti",
+      "options": [
+        "mendahului",
+        "mengikuti",
+        "mengabaikan"
+      ],
+      "explanation": "Ingat kembali materi Bab II • Sholat Berjamaah. Jawaban yang tepat adalah: mengikuti.",
+      "chapter": "Bab II • Sholat Berjamaah"
+    },
+    {
+      "type": "mc",
+      "question": "Perhatikan materi pada bab ini. Salah satu adab membaca Al-Qur’an adalah ...",
+      "answer": "duduk dengan sopan",
+      "options": [
+        "bercanda keras",
+        "duduk dengan sopan",
+        "meletakkan sembarangan"
+      ],
+      "explanation": "Ingat kembali materi Bab III • Adab Membaca Al-Qur’an. Jawaban yang tepat adalah: duduk dengan sopan.",
+      "chapter": "Bab III • Adab Membaca Al-Qur’an"
+    },
+    {
+      "type": "fill",
+      "question": "Isilah dengan jawaban yang tepat: Salah satu adab membaca Al-Qur’an adalah ...",
+      "answer": "duduk dengan sopan",
+      "options": null,
+      "explanation": "Jawaban yang tepat: duduk dengan sopan. Pelajari kembali bagian Bab III • Adab Membaca Al-Qur’an.",
+      "chapter": "Bab III • Adab Membaca Al-Qur’an"
+    },
+    {
+      "type": "fill",
+      "question": "Isilah dengan jawaban yang tepat: Orang yang mengikuti imam disebut ...",
+      "answer": "makmum",
+      "options": null,
+      "explanation": "Jawaban yang tepat: makmum. Pelajari kembali bagian Bab II • Sholat Berjamaah.",
+      "chapter": "Bab II • Sholat Berjamaah"
+    },
+    {
+      "type": "mc",
+      "question": "Bacalah dengan teliti, lalu jawab: Pemberitahuan bahwa salat segera dimulai disebut ...",
+      "answer": "iqomah",
+      "options": [
+        "adzan",
+        "iqomah",
+        "takbir"
+      ],
+      "explanation": "Ingat kembali materi Bab I • Adzan dan Iqomah. Jawaban yang tepat adalah: iqomah.",
+      "chapter": "Bab I • Adzan dan Iqomah"
+    },
+    {
+      "type": "fill",
+      "question": "Lengkapi jawaban berdasarkan materi: Orang yang memimpin salat berjamaah disebut ...",
+      "answer": "imam",
+      "options": null,
+      "explanation": "Jawaban yang tepat: imam. Pelajari kembali bagian Bab II • Sholat Berjamaah.",
+      "chapter": "Bab II • Sholat Berjamaah"
+    },
+    {
+      "type": "fill",
+      "question": "Tulis istilah atau jawaban yang paling tepat: Iqomah dikumandangkan ...",
+      "answer": "sesaat sebelum salat dimulai",
+      "options": null,
+      "explanation": "Jawaban yang tepat: sesaat sebelum salat dimulai. Pelajari kembali bagian Bab I • Adzan dan Iqomah.",
+      "chapter": "Bab I • Adzan dan Iqomah"
+    },
+    {
+      "type": "fill",
+      "question": "Jawablah tanpa melihat catatan: Sebelum membaca Al-Qur’an, sebaiknya kita ...",
+      "answer": "berwudhu",
+      "options": null,
+      "explanation": "Jawaban yang tepat: berwudhu. Pelajari kembali bagian Bab III • Adab Membaca Al-Qur’an.",
+      "chapter": "Bab III • Adab Membaca Al-Qur’an"
+    },
+    {
+      "type": "mc",
+      "question": "Perhatikan materi pada bab ini. Membaca Al-Qur’an perlahan dan tidak tergesa-gesa disebut ...",
+      "answer": "tartil",
+      "options": [
+        "iqomah",
+        "tartil",
+        "takbir"
+      ],
+      "explanation": "Ingat kembali materi Bab III • Adab Membaca Al-Qur’an. Jawaban yang tepat adalah: tartil.",
+      "chapter": "Bab III • Adab Membaca Al-Qur’an"
+    },
+    {
+      "type": "fill",
+      "question": "Tulis istilah atau jawaban yang paling tepat: Orang yang mengikuti imam disebut ...",
+      "answer": "makmum",
+      "options": null,
+      "explanation": "Jawaban yang tepat: makmum. Pelajari kembali bagian Bab II • Sholat Berjamaah.",
+      "chapter": "Bab II • Sholat Berjamaah"
+    },
+    {
+      "type": "fill",
+      "question": "Tuliskan jawaban singkat untuk pertanyaan berikut: Pemberitahuan bahwa salat segera dimulai disebut ...",
+      "answer": "iqomah",
+      "options": null,
+      "explanation": "Jawaban yang tepat: iqomah. Pelajari kembali bagian Bab I • Adzan dan Iqomah.",
+      "chapter": "Bab I • Adzan dan Iqomah"
+    },
+    {
+      "type": "fill",
+      "question": "Tulis istilah atau jawaban yang paling tepat: Makmum harus ... gerakan imam.",
+      "answer": "mengikuti",
+      "options": null,
+      "explanation": "Jawaban yang tepat: mengikuti. Pelajari kembali bagian Bab II • Sholat Berjamaah.",
+      "chapter": "Bab II • Sholat Berjamaah"
+    },
+    {
+      "type": "mc",
+      "question": "Perhatikan materi pada bab ini. Makmum harus ... gerakan imam.",
+      "answer": "mengikuti",
+      "options": [
+        "mendahului",
+        "mengikuti",
+        "mengabaikan"
+      ],
+      "explanation": "Ingat kembali materi Bab II • Sholat Berjamaah. Jawaban yang tepat adalah: mengikuti.",
+      "chapter": "Bab II • Sholat Berjamaah"
+    },
+    {
+      "type": "fill",
+      "question": "Tuliskan jawaban singkat untuk pertanyaan berikut: Salah satu adab membaca Al-Qur’an adalah ...",
+      "answer": "duduk dengan sopan",
+      "options": null,
+      "explanation": "Jawaban yang tepat: duduk dengan sopan. Pelajari kembali bagian Bab III • Adab Membaca Al-Qur’an.",
+      "chapter": "Bab III • Adab Membaca Al-Qur’an"
+    },
+    {
+      "type": "fill",
+      "question": "Jawablah tanpa melihat catatan: Membaca Al-Qur’an perlahan dan tidak tergesa-gesa disebut ...",
+      "answer": "tartil",
+      "options": null,
+      "explanation": "Jawaban yang tepat: tartil. Pelajari kembali bagian Bab III • Adab Membaca Al-Qur’an.",
+      "chapter": "Bab III • Adab Membaca Al-Qur’an"
+    },
+    {
+      "type": "mc",
+      "question": "Pilih jawaban yang paling tepat: Orang yang memimpin salat berjamaah disebut ...",
+      "answer": "imam",
+      "options": [
+        "imam",
+        "makmum",
+        "muadzin"
+      ],
+      "explanation": "Ingat kembali materi Bab II • Sholat Berjamaah. Jawaban yang tepat adalah: imam.",
+      "chapter": "Bab II • Sholat Berjamaah"
+    },
+    {
+      "type": "mc",
+      "question": "Untuk menguji pemahamanmu, Salah satu adab membaca Al-Qur’an adalah ...",
+      "answer": "duduk dengan sopan",
+      "options": [
+        "bercanda keras",
+        "duduk dengan sopan",
+        "meletakkan sembarangan"
+      ],
+      "explanation": "Ingat kembali materi Bab III • Adab Membaca Al-Qur’an. Jawaban yang tepat adalah: duduk dengan sopan.",
+      "chapter": "Bab III • Adab Membaca Al-Qur’an"
+    },
+    {
+      "type": "fill",
+      "question": "Isilah dengan jawaban yang tepat: Adzan bertujuan memberitahukan bahwa ...",
+      "answer": "waktu salat telah tiba",
+      "options": null,
+      "explanation": "Jawaban yang tepat: waktu salat telah tiba. Pelajari kembali bagian Bab I • Adzan dan Iqomah.",
+      "chapter": "Bab I • Adzan dan Iqomah"
+    },
+    {
+      "type": "fill",
+      "question": "Lengkapi jawaban berdasarkan materi: Pemberitahuan bahwa salat segera dimulai disebut ...",
+      "answer": "iqomah",
+      "options": null,
+      "explanation": "Jawaban yang tepat: iqomah. Pelajari kembali bagian Bab I • Adzan dan Iqomah.",
+      "chapter": "Bab I • Adzan dan Iqomah"
+    },
+    {
+      "type": "mc",
+      "question": "Perhatikan materi pada bab ini. Orang yang mengikuti imam disebut ...",
+      "answer": "makmum",
+      "options": [
+        "imam",
+        "makmum",
+        "muadzin"
+      ],
+      "explanation": "Ingat kembali materi Bab II • Sholat Berjamaah. Jawaban yang tepat adalah: makmum.",
+      "chapter": "Bab II • Sholat Berjamaah"
+    },
+    {
+      "type": "mc",
+      "question": "Manakah jawaban yang benar untuk soal berikut? Orang yang mengumandangkan adzan disebut ...",
+      "answer": "muadzin",
+      "options": [
+        "imam",
+        "makmum",
+        "muadzin"
+      ],
+      "explanation": "Ingat kembali materi Bab I • Adzan dan Iqomah. Jawaban yang tepat adalah: muadzin.",
+      "chapter": "Bab I • Adzan dan Iqomah"
+    },
+    {
+      "type": "mc",
+      "question": "Untuk menguji pemahamanmu, Iqomah dikumandangkan ...",
+      "answer": "sesaat sebelum salat dimulai",
+      "options": [
+        "setelah salat selesai",
+        "sesaat sebelum salat dimulai",
+        "sebelum adzan"
+      ],
+      "explanation": "Ingat kembali materi Bab I • Adzan dan Iqomah. Jawaban yang tepat adalah: sesaat sebelum salat dimulai.",
+      "chapter": "Bab I • Adzan dan Iqomah"
+    }
+  ]
+}

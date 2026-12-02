@@ -1,0 +1,840 @@
+{
+  "id": "pjok",
+  "name": "PJOK",
+  "emoji": "⚽",
+  "chapters": [
+    {
+      "title": "Bab 1 • Pola Gerak Dasar",
+      "material": "Gerak lokomotor adalah gerak berpindah tempat, misalnya berjalan, berlari, dan melompat. Gerak nonlokomotor dilakukan tanpa berpindah tempat, misalnya menekuk, memutar, dan mengayun. Gerak manipulatif menggunakan benda, misalnya melempar, menangkap, menendang, dan menggiring bola.",
+      "example": "Berlari termasuk lokomotor. Mengayunkan tangan di tempat termasuk nonlokomotor. Melempar bola termasuk manipulatif.",
+      "question_bank": [
+        {
+          "type": "mc",
+          "question": "Manakah jawaban yang benar untuk soal berikut? Memutar badan di tempat termasuk ...",
+          "answer": "nonlokomotor",
+          "options": [
+            "lokomotor",
+            "nonlokomotor",
+            "manipulatif"
+          ],
+          "explanation": "Ingat kembali materi Bab 1 • Pola Gerak Dasar. Jawaban yang tepat adalah: nonlokomotor."
+        },
+        {
+          "type": "mc",
+          "question": "Pilih jawaban yang paling tepat: Berjalan termasuk gerak ...",
+          "answer": "lokomotor",
+          "options": [
+            "lokomotor",
+            "nonlokomotor",
+            "diam"
+          ],
+          "explanation": "Ingat kembali materi Bab 1 • Pola Gerak Dasar. Jawaban yang tepat adalah: lokomotor."
+        },
+        {
+          "type": "mc",
+          "question": "Untuk menguji pemahamanmu, Melompat berpindah tempat termasuk ...",
+          "answer": "lokomotor",
+          "options": [
+            "lokomotor",
+            "nonlokomotor",
+            "manipulatif"
+          ],
+          "explanation": "Ingat kembali materi Bab 1 • Pola Gerak Dasar. Jawaban yang tepat adalah: lokomotor."
+        },
+        {
+          "type": "fill",
+          "question": "Tulis istilah atau jawaban yang paling tepat: Melempar bola termasuk gerak ...",
+          "answer": "manipulatif",
+          "explanation": "Jawaban yang tepat: manipulatif. Pelajari kembali bagian Bab 1 • Pola Gerak Dasar."
+        },
+        {
+          "type": "fill",
+          "question": "Tuliskan jawaban singkat untuk pertanyaan berikut: Melompat berpindah tempat termasuk ...",
+          "answer": "lokomotor",
+          "explanation": "Jawaban yang tepat: lokomotor. Pelajari kembali bagian Bab 1 • Pola Gerak Dasar."
+        },
+        {
+          "type": "mc",
+          "question": "Untuk menguji pemahamanmu, Melempar bola termasuk gerak ...",
+          "answer": "manipulatif",
+          "options": [
+            "lokomotor",
+            "nonlokomotor",
+            "manipulatif"
+          ],
+          "explanation": "Ingat kembali materi Bab 1 • Pola Gerak Dasar. Jawaban yang tepat adalah: manipulatif."
+        },
+        {
+          "type": "mc",
+          "question": "Perhatikan materi pada bab ini. Melempar bola termasuk gerak ...",
+          "answer": "manipulatif",
+          "options": [
+            "lokomotor",
+            "nonlokomotor",
+            "manipulatif"
+          ],
+          "explanation": "Ingat kembali materi Bab 1 • Pola Gerak Dasar. Jawaban yang tepat adalah: manipulatif."
+        },
+        {
+          "type": "fill",
+          "question": "Isilah dengan jawaban yang tepat: Melempar bola termasuk gerak ...",
+          "answer": "manipulatif",
+          "explanation": "Jawaban yang tepat: manipulatif. Pelajari kembali bagian Bab 1 • Pola Gerak Dasar."
+        },
+        {
+          "type": "fill",
+          "question": "Jawablah tanpa melihat catatan: Berjalan termasuk gerak ...",
+          "answer": "lokomotor",
+          "explanation": "Jawaban yang tepat: lokomotor. Pelajari kembali bagian Bab 1 • Pola Gerak Dasar."
+        },
+        {
+          "type": "fill",
+          "question": "Lengkapi jawaban berdasarkan materi: Berjalan termasuk gerak ...",
+          "answer": "lokomotor",
+          "explanation": "Jawaban yang tepat: lokomotor. Pelajari kembali bagian Bab 1 • Pola Gerak Dasar."
+        },
+        {
+          "type": "mc",
+          "question": "Perhatikan materi pada bab ini. Memutar badan di tempat termasuk ...",
+          "answer": "nonlokomotor",
+          "options": [
+            "lokomotor",
+            "nonlokomotor",
+            "manipulatif"
+          ],
+          "explanation": "Ingat kembali materi Bab 1 • Pola Gerak Dasar. Jawaban yang tepat adalah: nonlokomotor."
+        },
+        {
+          "type": "mc",
+          "question": "Manakah jawaban yang benar untuk soal berikut? Berjalan termasuk gerak ...",
+          "answer": "lokomotor",
+          "options": [
+            "lokomotor",
+            "nonlokomotor",
+            "diam"
+          ],
+          "explanation": "Ingat kembali materi Bab 1 • Pola Gerak Dasar. Jawaban yang tepat adalah: lokomotor."
+        },
+        {
+          "type": "fill",
+          "question": "Tulis istilah atau jawaban yang paling tepat: Memutar badan di tempat termasuk ...",
+          "answer": "nonlokomotor",
+          "explanation": "Jawaban yang tepat: nonlokomotor. Pelajari kembali bagian Bab 1 • Pola Gerak Dasar."
+        },
+        {
+          "type": "fill",
+          "question": "Lengkapi jawaban berdasarkan materi: Melompat berpindah tempat termasuk ...",
+          "answer": "lokomotor",
+          "explanation": "Jawaban yang tepat: lokomotor. Pelajari kembali bagian Bab 1 • Pola Gerak Dasar."
+        },
+        {
+          "type": "mc",
+          "question": "Pilih jawaban yang paling tepat: Memutar badan di tempat termasuk ...",
+          "answer": "nonlokomotor",
+          "options": [
+            "lokomotor",
+            "nonlokomotor",
+            "manipulatif"
+          ],
+          "explanation": "Ingat kembali materi Bab 1 • Pola Gerak Dasar. Jawaban yang tepat adalah: nonlokomotor."
+        },
+        {
+          "type": "fill",
+          "question": "Jawablah tanpa melihat catatan: Memutar badan di tempat termasuk ...",
+          "answer": "nonlokomotor",
+          "explanation": "Jawaban yang tepat: nonlokomotor. Pelajari kembali bagian Bab 1 • Pola Gerak Dasar."
+        },
+        {
+          "type": "mc",
+          "question": "Bacalah dengan teliti, lalu jawab: Melompat berpindah tempat termasuk ...",
+          "answer": "lokomotor",
+          "options": [
+            "lokomotor",
+            "nonlokomotor",
+            "manipulatif"
+          ],
+          "explanation": "Ingat kembali materi Bab 1 • Pola Gerak Dasar. Jawaban yang tepat adalah: lokomotor."
+        },
+        {
+          "type": "fill",
+          "question": "Tuliskan jawaban singkat untuk pertanyaan berikut: Melempar bola termasuk gerak ...",
+          "answer": "manipulatif",
+          "explanation": "Jawaban yang tepat: manipulatif. Pelajari kembali bagian Bab 1 • Pola Gerak Dasar."
+        },
+        {
+          "type": "mc",
+          "question": "Bacalah dengan teliti, lalu jawab: Berjalan termasuk gerak ...",
+          "answer": "lokomotor",
+          "options": [
+            "lokomotor",
+            "nonlokomotor",
+            "diam"
+          ],
+          "explanation": "Ingat kembali materi Bab 1 • Pola Gerak Dasar. Jawaban yang tepat adalah: lokomotor."
+        },
+        {
+          "type": "fill",
+          "question": "Isilah dengan jawaban yang tepat: Memutar badan di tempat termasuk ...",
+          "answer": "nonlokomotor",
+          "explanation": "Jawaban yang tepat: nonlokomotor. Pelajari kembali bagian Bab 1 • Pola Gerak Dasar."
+        }
+      ]
+    },
+    {
+      "title": "Bab 2 • Ayo Bermain dan Fair Play",
+      "material": "Permainan oper bola dilakukan dengan mengoper atau melempar bola kepada teman. Permainan hitam putih melatih perhatian dan kecepatan bereaksi. Menggiring bola zig-zag dilakukan dengan membawa bola melewati rintangan secara berkelok. Fair play berarti bermain jujur, adil, menghargai lawan, dan menerima hasil permainan.",
+      "example": "Saat kalah, tetap memberi selamat kepada pemenang. Saat bermain, tidak curang dan mengikuti aturan.",
+      "question_bank": [
+        {
+          "type": "fill",
+          "question": "Lengkapi jawaban berdasarkan materi: Saat kalah dalam permainan sebaiknya ...",
+          "answer": "menerima dengan sportif",
+          "explanation": "Jawaban yang tepat: menerima dengan sportif. Pelajari kembali bagian Bab 2 • Ayo Bermain dan Fair Play."
+        },
+        {
+          "type": "fill",
+          "question": "Jawablah tanpa melihat catatan: Permainan mengoper bola dilakukan dengan cara ...",
+          "answer": "melempar atau mengoper bola",
+          "explanation": "Jawaban yang tepat: melempar atau mengoper bola. Pelajari kembali bagian Bab 2 • Ayo Bermain dan Fair Play."
+        },
+        {
+          "type": "fill",
+          "question": "Tulis istilah atau jawaban yang paling tepat: Menggiring bola zig-zag melewati ...",
+          "answer": "rintangan",
+          "explanation": "Jawaban yang tepat: rintangan. Pelajari kembali bagian Bab 2 • Ayo Bermain dan Fair Play."
+        },
+        {
+          "type": "mc",
+          "question": "Untuk menguji pemahamanmu, Fair play berarti ...",
+          "answer": "jujur dan menghargai lawan",
+          "options": [
+            "curang agar menang",
+            "jujur dan menghargai lawan",
+            "marah saat kalah"
+          ],
+          "explanation": "Ingat kembali materi Bab 2 • Ayo Bermain dan Fair Play. Jawaban yang tepat adalah: jujur dan menghargai lawan."
+        },
+        {
+          "type": "mc",
+          "question": "Pilih jawaban yang paling tepat: Permainan mengoper bola dilakukan dengan cara ...",
+          "answer": "melempar atau mengoper bola",
+          "options": [
+            "menyimpan bola",
+            "melempar atau mengoper bola",
+            "menendang lawan"
+          ],
+          "explanation": "Ingat kembali materi Bab 2 • Ayo Bermain dan Fair Play. Jawaban yang tepat adalah: melempar atau mengoper bola."
+        },
+        {
+          "type": "mc",
+          "question": "Bacalah dengan teliti, lalu jawab: Saat kalah dalam permainan sebaiknya ...",
+          "answer": "menerima dengan sportif",
+          "options": [
+            "mengejek pemenang",
+            "menerima dengan sportif",
+            "menyalahkan teman"
+          ],
+          "explanation": "Ingat kembali materi Bab 2 • Ayo Bermain dan Fair Play. Jawaban yang tepat adalah: menerima dengan sportif."
+        },
+        {
+          "type": "mc",
+          "question": "Manakah jawaban yang benar untuk soal berikut? Permainan mengoper bola dilakukan dengan cara ...",
+          "answer": "melempar atau mengoper bola",
+          "options": [
+            "menyimpan bola",
+            "melempar atau mengoper bola",
+            "menendang lawan"
+          ],
+          "explanation": "Ingat kembali materi Bab 2 • Ayo Bermain dan Fair Play. Jawaban yang tepat adalah: melempar atau mengoper bola."
+        },
+        {
+          "type": "mc",
+          "question": "Bacalah dengan teliti, lalu jawab: Permainan mengoper bola dilakukan dengan cara ...",
+          "answer": "melempar atau mengoper bola",
+          "options": [
+            "menyimpan bola",
+            "melempar atau mengoper bola",
+            "menendang lawan"
+          ],
+          "explanation": "Ingat kembali materi Bab 2 • Ayo Bermain dan Fair Play. Jawaban yang tepat adalah: melempar atau mengoper bola."
+        },
+        {
+          "type": "mc",
+          "question": "Manakah jawaban yang benar untuk soal berikut? Menggiring bola zig-zag melewati ...",
+          "answer": "rintangan",
+          "options": [
+            "rintangan",
+            "garis finis saja",
+            "teman"
+          ],
+          "explanation": "Ingat kembali materi Bab 2 • Ayo Bermain dan Fair Play. Jawaban yang tepat adalah: rintangan."
+        },
+        {
+          "type": "fill",
+          "question": "Tulis istilah atau jawaban yang paling tepat: Fair play berarti ...",
+          "answer": "jujur dan menghargai lawan",
+          "explanation": "Jawaban yang tepat: jujur dan menghargai lawan. Pelajari kembali bagian Bab 2 • Ayo Bermain dan Fair Play."
+        },
+        {
+          "type": "fill",
+          "question": "Tuliskan jawaban singkat untuk pertanyaan berikut: Saat kalah dalam permainan sebaiknya ...",
+          "answer": "menerima dengan sportif",
+          "explanation": "Jawaban yang tepat: menerima dengan sportif. Pelajari kembali bagian Bab 2 • Ayo Bermain dan Fair Play."
+        },
+        {
+          "type": "mc",
+          "question": "Perhatikan materi pada bab ini. Menggiring bola zig-zag melewati ...",
+          "answer": "rintangan",
+          "options": [
+            "rintangan",
+            "garis finis saja",
+            "teman"
+          ],
+          "explanation": "Ingat kembali materi Bab 2 • Ayo Bermain dan Fair Play. Jawaban yang tepat adalah: rintangan."
+        },
+        {
+          "type": "fill",
+          "question": "Isilah dengan jawaban yang tepat: Menggiring bola zig-zag melewati ...",
+          "answer": "rintangan",
+          "explanation": "Jawaban yang tepat: rintangan. Pelajari kembali bagian Bab 2 • Ayo Bermain dan Fair Play."
+        },
+        {
+          "type": "mc",
+          "question": "Perhatikan materi pada bab ini. Fair play berarti ...",
+          "answer": "jujur dan menghargai lawan",
+          "options": [
+            "curang agar menang",
+            "jujur dan menghargai lawan",
+            "marah saat kalah"
+          ],
+          "explanation": "Ingat kembali materi Bab 2 • Ayo Bermain dan Fair Play. Jawaban yang tepat adalah: jujur dan menghargai lawan."
+        },
+        {
+          "type": "fill",
+          "question": "Tuliskan jawaban singkat untuk pertanyaan berikut: Fair play berarti ...",
+          "answer": "jujur dan menghargai lawan",
+          "explanation": "Jawaban yang tepat: jujur dan menghargai lawan. Pelajari kembali bagian Bab 2 • Ayo Bermain dan Fair Play."
+        },
+        {
+          "type": "fill",
+          "question": "Lengkapi jawaban berdasarkan materi: Permainan mengoper bola dilakukan dengan cara ...",
+          "answer": "melempar atau mengoper bola",
+          "explanation": "Jawaban yang tepat: melempar atau mengoper bola. Pelajari kembali bagian Bab 2 • Ayo Bermain dan Fair Play."
+        },
+        {
+          "type": "fill",
+          "question": "Jawablah tanpa melihat catatan: Menggiring bola zig-zag melewati ...",
+          "answer": "rintangan",
+          "explanation": "Jawaban yang tepat: rintangan. Pelajari kembali bagian Bab 2 • Ayo Bermain dan Fair Play."
+        },
+        {
+          "type": "mc",
+          "question": "Untuk menguji pemahamanmu, Saat kalah dalam permainan sebaiknya ...",
+          "answer": "menerima dengan sportif",
+          "options": [
+            "mengejek pemenang",
+            "menerima dengan sportif",
+            "menyalahkan teman"
+          ],
+          "explanation": "Ingat kembali materi Bab 2 • Ayo Bermain dan Fair Play. Jawaban yang tepat adalah: menerima dengan sportif."
+        },
+        {
+          "type": "mc",
+          "question": "Pilih jawaban yang paling tepat: Menggiring bola zig-zag melewati ...",
+          "answer": "rintangan",
+          "options": [
+            "rintangan",
+            "garis finis saja",
+            "teman"
+          ],
+          "explanation": "Ingat kembali materi Bab 2 • Ayo Bermain dan Fair Play. Jawaban yang tepat adalah: rintangan."
+        },
+        {
+          "type": "fill",
+          "question": "Isilah dengan jawaban yang tepat: Fair play berarti ...",
+          "answer": "jujur dan menghargai lawan",
+          "explanation": "Jawaban yang tepat: jujur dan menghargai lawan. Pelajari kembali bagian Bab 2 • Ayo Bermain dan Fair Play."
+        }
+      ]
+    },
+    {
+      "title": "Bab 3 • Kebugaran untuk Kesehatan",
+      "material": "Latihan kecepatan melatih tubuh bergerak cepat. Latihan kelenturan membantu tubuh bergerak lebih lentur, misalnya peregangan. Latihan keseimbangan membantu tubuh menjaga posisi, misalnya berdiri satu kaki atau berjalan di atas balok titian. Lakukan pemanasan dan latihan dengan aman.",
+      "example": "Lari cepat melatih kecepatan. Peregangan mencium lutut melatih kelenturan. Berdiri satu kaki melatih keseimbangan.",
+      "question_bank": [
+        {
+          "type": "fill",
+          "question": "Jawablah tanpa melihat catatan: Lari cepat melatih ...",
+          "answer": "kecepatan",
+          "explanation": "Jawaban yang tepat: kecepatan. Pelajari kembali bagian Bab 3 • Kebugaran untuk Kesehatan."
+        },
+        {
+          "type": "fill",
+          "question": "Lengkapi jawaban berdasarkan materi: Berjalan di atas balok titian melatih ...",
+          "answer": "keseimbangan",
+          "explanation": "Jawaban yang tepat: keseimbangan. Pelajari kembali bagian Bab 3 • Kebugaran untuk Kesehatan."
+        },
+        {
+          "type": "mc",
+          "question": "Pilih jawaban yang paling tepat: Lari cepat melatih ...",
+          "answer": "kecepatan",
+          "options": [
+            "kelenturan",
+            "kecepatan",
+            "keseimbangan"
+          ],
+          "explanation": "Ingat kembali materi Bab 3 • Kebugaran untuk Kesehatan. Jawaban yang tepat adalah: kecepatan."
+        },
+        {
+          "type": "mc",
+          "question": "Pilih jawaban yang paling tepat: Peregangan melatih ...",
+          "answer": "kelenturan",
+          "options": [
+            "kelenturan",
+            "kecepatan",
+            "kekuatan suara"
+          ],
+          "explanation": "Ingat kembali materi Bab 3 • Kebugaran untuk Kesehatan. Jawaban yang tepat adalah: kelenturan."
+        },
+        {
+          "type": "mc",
+          "question": "Untuk menguji pemahamanmu, Berdiri dengan satu kaki melatih ...",
+          "answer": "keseimbangan",
+          "options": [
+            "kecepatan",
+            "kelenturan",
+            "keseimbangan"
+          ],
+          "explanation": "Ingat kembali materi Bab 3 • Kebugaran untuk Kesehatan. Jawaban yang tepat adalah: keseimbangan."
+        },
+        {
+          "type": "mc",
+          "question": "Bacalah dengan teliti, lalu jawab: Berjalan di atas balok titian melatih ...",
+          "answer": "keseimbangan",
+          "options": [
+            "keseimbangan",
+            "kecepatan",
+            "kelenturan"
+          ],
+          "explanation": "Ingat kembali materi Bab 3 • Kebugaran untuk Kesehatan. Jawaban yang tepat adalah: keseimbangan."
+        },
+        {
+          "type": "mc",
+          "question": "Perhatikan materi pada bab ini. Peregangan melatih ...",
+          "answer": "kelenturan",
+          "options": [
+            "kelenturan",
+            "kecepatan",
+            "kekuatan suara"
+          ],
+          "explanation": "Ingat kembali materi Bab 3 • Kebugaran untuk Kesehatan. Jawaban yang tepat adalah: kelenturan."
+        },
+        {
+          "type": "fill",
+          "question": "Tulis istilah atau jawaban yang paling tepat: Berdiri dengan satu kaki melatih ...",
+          "answer": "keseimbangan",
+          "explanation": "Jawaban yang tepat: keseimbangan. Pelajari kembali bagian Bab 3 • Kebugaran untuk Kesehatan."
+        },
+        {
+          "type": "fill",
+          "question": "Isilah dengan jawaban yang tepat: Peregangan melatih ...",
+          "answer": "kelenturan",
+          "explanation": "Jawaban yang tepat: kelenturan. Pelajari kembali bagian Bab 3 • Kebugaran untuk Kesehatan."
+        },
+        {
+          "type": "mc",
+          "question": "Perhatikan materi pada bab ini. Berdiri dengan satu kaki melatih ...",
+          "answer": "keseimbangan",
+          "options": [
+            "kecepatan",
+            "kelenturan",
+            "keseimbangan"
+          ],
+          "explanation": "Ingat kembali materi Bab 3 • Kebugaran untuk Kesehatan. Jawaban yang tepat adalah: keseimbangan."
+        },
+        {
+          "type": "fill",
+          "question": "Tuliskan jawaban singkat untuk pertanyaan berikut: Berdiri dengan satu kaki melatih ...",
+          "answer": "keseimbangan",
+          "explanation": "Jawaban yang tepat: keseimbangan. Pelajari kembali bagian Bab 3 • Kebugaran untuk Kesehatan."
+        },
+        {
+          "type": "fill",
+          "question": "Jawablah tanpa melihat catatan: Peregangan melatih ...",
+          "answer": "kelenturan",
+          "explanation": "Jawaban yang tepat: kelenturan. Pelajari kembali bagian Bab 3 • Kebugaran untuk Kesehatan."
+        },
+        {
+          "type": "mc",
+          "question": "Untuk menguji pemahamanmu, Berjalan di atas balok titian melatih ...",
+          "answer": "keseimbangan",
+          "options": [
+            "keseimbangan",
+            "kecepatan",
+            "kelenturan"
+          ],
+          "explanation": "Ingat kembali materi Bab 3 • Kebugaran untuk Kesehatan. Jawaban yang tepat adalah: keseimbangan."
+        },
+        {
+          "type": "fill",
+          "question": "Tuliskan jawaban singkat untuk pertanyaan berikut: Berjalan di atas balok titian melatih ...",
+          "answer": "keseimbangan",
+          "explanation": "Jawaban yang tepat: keseimbangan. Pelajari kembali bagian Bab 3 • Kebugaran untuk Kesehatan."
+        },
+        {
+          "type": "fill",
+          "question": "Lengkapi jawaban berdasarkan materi: Lari cepat melatih ...",
+          "answer": "kecepatan",
+          "explanation": "Jawaban yang tepat: kecepatan. Pelajari kembali bagian Bab 3 • Kebugaran untuk Kesehatan."
+        },
+        {
+          "type": "fill",
+          "question": "Tulis istilah atau jawaban yang paling tepat: Peregangan melatih ...",
+          "answer": "kelenturan",
+          "explanation": "Jawaban yang tepat: kelenturan. Pelajari kembali bagian Bab 3 • Kebugaran untuk Kesehatan."
+        },
+        {
+          "type": "mc",
+          "question": "Manakah jawaban yang benar untuk soal berikut? Lari cepat melatih ...",
+          "answer": "kecepatan",
+          "options": [
+            "kelenturan",
+            "kecepatan",
+            "keseimbangan"
+          ],
+          "explanation": "Ingat kembali materi Bab 3 • Kebugaran untuk Kesehatan. Jawaban yang tepat adalah: kecepatan."
+        },
+        {
+          "type": "mc",
+          "question": "Bacalah dengan teliti, lalu jawab: Lari cepat melatih ...",
+          "answer": "kecepatan",
+          "options": [
+            "kelenturan",
+            "kecepatan",
+            "keseimbangan"
+          ],
+          "explanation": "Ingat kembali materi Bab 3 • Kebugaran untuk Kesehatan. Jawaban yang tepat adalah: kecepatan."
+        },
+        {
+          "type": "mc",
+          "question": "Manakah jawaban yang benar untuk soal berikut? Peregangan melatih ...",
+          "answer": "kelenturan",
+          "options": [
+            "kelenturan",
+            "kecepatan",
+            "kekuatan suara"
+          ],
+          "explanation": "Ingat kembali materi Bab 3 • Kebugaran untuk Kesehatan. Jawaban yang tepat adalah: kelenturan."
+        },
+        {
+          "type": "fill",
+          "question": "Isilah dengan jawaban yang tepat: Berdiri dengan satu kaki melatih ...",
+          "answer": "keseimbangan",
+          "explanation": "Jawaban yang tepat: keseimbangan. Pelajari kembali bagian Bab 3 • Kebugaran untuk Kesehatan."
+        }
+      ]
+    }
+  ],
+  "semester_exam": [
+    {
+      "type": "fill",
+      "question": "Jawablah tanpa melihat catatan: Lari cepat melatih ...",
+      "answer": "kecepatan",
+      "options": null,
+      "explanation": "Jawaban yang tepat: kecepatan. Pelajari kembali bagian Bab 3 • Kebugaran untuk Kesehatan.",
+      "chapter": "Bab 3 • Kebugaran untuk Kesehatan"
+    },
+    {
+      "type": "mc",
+      "question": "Bacalah dengan teliti, lalu jawab: Permainan mengoper bola dilakukan dengan cara ...",
+      "answer": "melempar atau mengoper bola",
+      "options": [
+        "menyimpan bola",
+        "melempar atau mengoper bola",
+        "menendang lawan"
+      ],
+      "explanation": "Ingat kembali materi Bab 2 • Ayo Bermain dan Fair Play. Jawaban yang tepat adalah: melempar atau mengoper bola.",
+      "chapter": "Bab 2 • Ayo Bermain dan Fair Play"
+    },
+    {
+      "type": "mc",
+      "question": "Pilih jawaban yang paling tepat: Permainan mengoper bola dilakukan dengan cara ...",
+      "answer": "melempar atau mengoper bola",
+      "options": [
+        "menyimpan bola",
+        "melempar atau mengoper bola",
+        "menendang lawan"
+      ],
+      "explanation": "Ingat kembali materi Bab 2 • Ayo Bermain dan Fair Play. Jawaban yang tepat adalah: melempar atau mengoper bola.",
+      "chapter": "Bab 2 • Ayo Bermain dan Fair Play"
+    },
+    {
+      "type": "fill",
+      "question": "Tuliskan jawaban singkat untuk pertanyaan berikut: Berdiri dengan satu kaki melatih ...",
+      "answer": "keseimbangan",
+      "options": null,
+      "explanation": "Jawaban yang tepat: keseimbangan. Pelajari kembali bagian Bab 3 • Kebugaran untuk Kesehatan.",
+      "chapter": "Bab 3 • Kebugaran untuk Kesehatan"
+    },
+    {
+      "type": "mc",
+      "question": "Manakah jawaban yang benar untuk soal berikut? Permainan mengoper bola dilakukan dengan cara ...",
+      "answer": "melempar atau mengoper bola",
+      "options": [
+        "menyimpan bola",
+        "melempar atau mengoper bola",
+        "menendang lawan"
+      ],
+      "explanation": "Ingat kembali materi Bab 2 • Ayo Bermain dan Fair Play. Jawaban yang tepat adalah: melempar atau mengoper bola.",
+      "chapter": "Bab 2 • Ayo Bermain dan Fair Play"
+    },
+    {
+      "type": "fill",
+      "question": "Lengkapi jawaban berdasarkan materi: Berjalan di atas balok titian melatih ...",
+      "answer": "keseimbangan",
+      "options": null,
+      "explanation": "Jawaban yang tepat: keseimbangan. Pelajari kembali bagian Bab 3 • Kebugaran untuk Kesehatan.",
+      "chapter": "Bab 3 • Kebugaran untuk Kesehatan"
+    },
+    {
+      "type": "fill",
+      "question": "Lengkapi jawaban berdasarkan materi: Berjalan termasuk gerak ...",
+      "answer": "lokomotor",
+      "options": null,
+      "explanation": "Jawaban yang tepat: lokomotor. Pelajari kembali bagian Bab 1 • Pola Gerak Dasar.",
+      "chapter": "Bab 1 • Pola Gerak Dasar"
+    },
+    {
+      "type": "fill",
+      "question": "Tuliskan jawaban singkat untuk pertanyaan berikut: Saat kalah dalam permainan sebaiknya ...",
+      "answer": "menerima dengan sportif",
+      "options": null,
+      "explanation": "Jawaban yang tepat: menerima dengan sportif. Pelajari kembali bagian Bab 2 • Ayo Bermain dan Fair Play.",
+      "chapter": "Bab 2 • Ayo Bermain dan Fair Play"
+    },
+    {
+      "type": "mc",
+      "question": "Pilih jawaban yang paling tepat: Lari cepat melatih ...",
+      "answer": "kecepatan",
+      "options": [
+        "kelenturan",
+        "kecepatan",
+        "keseimbangan"
+      ],
+      "explanation": "Ingat kembali materi Bab 3 • Kebugaran untuk Kesehatan. Jawaban yang tepat adalah: kecepatan.",
+      "chapter": "Bab 3 • Kebugaran untuk Kesehatan"
+    },
+    {
+      "type": "mc",
+      "question": "Perhatikan materi pada bab ini. Peregangan melatih ...",
+      "answer": "kelenturan",
+      "options": [
+        "kelenturan",
+        "kecepatan",
+        "kekuatan suara"
+      ],
+      "explanation": "Ingat kembali materi Bab 3 • Kebugaran untuk Kesehatan. Jawaban yang tepat adalah: kelenturan.",
+      "chapter": "Bab 3 • Kebugaran untuk Kesehatan"
+    },
+    {
+      "type": "fill",
+      "question": "Lengkapi jawaban berdasarkan materi: Saat kalah dalam permainan sebaiknya ...",
+      "answer": "menerima dengan sportif",
+      "options": null,
+      "explanation": "Jawaban yang tepat: menerima dengan sportif. Pelajari kembali bagian Bab 2 • Ayo Bermain dan Fair Play.",
+      "chapter": "Bab 2 • Ayo Bermain dan Fair Play"
+    },
+    {
+      "type": "fill",
+      "question": "Isilah dengan jawaban yang tepat: Peregangan melatih ...",
+      "answer": "kelenturan",
+      "options": null,
+      "explanation": "Jawaban yang tepat: kelenturan. Pelajari kembali bagian Bab 3 • Kebugaran untuk Kesehatan.",
+      "chapter": "Bab 3 • Kebugaran untuk Kesehatan"
+    },
+    {
+      "type": "fill",
+      "question": "Jawablah tanpa melihat catatan: Permainan mengoper bola dilakukan dengan cara ...",
+      "answer": "melempar atau mengoper bola",
+      "options": null,
+      "explanation": "Jawaban yang tepat: melempar atau mengoper bola. Pelajari kembali bagian Bab 2 • Ayo Bermain dan Fair Play.",
+      "chapter": "Bab 2 • Ayo Bermain dan Fair Play"
+    },
+    {
+      "type": "mc",
+      "question": "Pilih jawaban yang paling tepat: Peregangan melatih ...",
+      "answer": "kelenturan",
+      "options": [
+        "kelenturan",
+        "kecepatan",
+        "kekuatan suara"
+      ],
+      "explanation": "Ingat kembali materi Bab 3 • Kebugaran untuk Kesehatan. Jawaban yang tepat adalah: kelenturan.",
+      "chapter": "Bab 3 • Kebugaran untuk Kesehatan"
+    },
+    {
+      "type": "mc",
+      "question": "Untuk menguji pemahamanmu, Melompat berpindah tempat termasuk ...",
+      "answer": "lokomotor",
+      "options": [
+        "lokomotor",
+        "nonlokomotor",
+        "manipulatif"
+      ],
+      "explanation": "Ingat kembali materi Bab 1 • Pola Gerak Dasar. Jawaban yang tepat adalah: lokomotor.",
+      "chapter": "Bab 1 • Pola Gerak Dasar"
+    },
+    {
+      "type": "mc",
+      "question": "Bacalah dengan teliti, lalu jawab: Saat kalah dalam permainan sebaiknya ...",
+      "answer": "menerima dengan sportif",
+      "options": [
+        "mengejek pemenang",
+        "menerima dengan sportif",
+        "menyalahkan teman"
+      ],
+      "explanation": "Ingat kembali materi Bab 2 • Ayo Bermain dan Fair Play. Jawaban yang tepat adalah: menerima dengan sportif.",
+      "chapter": "Bab 2 • Ayo Bermain dan Fair Play"
+    },
+    {
+      "type": "fill",
+      "question": "Jawablah tanpa melihat catatan: Berjalan termasuk gerak ...",
+      "answer": "lokomotor",
+      "options": null,
+      "explanation": "Jawaban yang tepat: lokomotor. Pelajari kembali bagian Bab 1 • Pola Gerak Dasar.",
+      "chapter": "Bab 1 • Pola Gerak Dasar"
+    },
+    {
+      "type": "mc",
+      "question": "Perhatikan materi pada bab ini. Melempar bola termasuk gerak ...",
+      "answer": "manipulatif",
+      "options": [
+        "lokomotor",
+        "nonlokomotor",
+        "manipulatif"
+      ],
+      "explanation": "Ingat kembali materi Bab 1 • Pola Gerak Dasar. Jawaban yang tepat adalah: manipulatif.",
+      "chapter": "Bab 1 • Pola Gerak Dasar"
+    },
+    {
+      "type": "mc",
+      "question": "Untuk menguji pemahamanmu, Berdiri dengan satu kaki melatih ...",
+      "answer": "keseimbangan",
+      "options": [
+        "kecepatan",
+        "kelenturan",
+        "keseimbangan"
+      ],
+      "explanation": "Ingat kembali materi Bab 3 • Kebugaran untuk Kesehatan. Jawaban yang tepat adalah: keseimbangan.",
+      "chapter": "Bab 3 • Kebugaran untuk Kesehatan"
+    },
+    {
+      "type": "fill",
+      "question": "Tulis istilah atau jawaban yang paling tepat: Melempar bola termasuk gerak ...",
+      "answer": "manipulatif",
+      "options": null,
+      "explanation": "Jawaban yang tepat: manipulatif. Pelajari kembali bagian Bab 1 • Pola Gerak Dasar.",
+      "chapter": "Bab 1 • Pola Gerak Dasar"
+    },
+    {
+      "type": "mc",
+      "question": "Untuk menguji pemahamanmu, Fair play berarti ...",
+      "answer": "jujur dan menghargai lawan",
+      "options": [
+        "curang agar menang",
+        "jujur dan menghargai lawan",
+        "marah saat kalah"
+      ],
+      "explanation": "Ingat kembali materi Bab 2 • Ayo Bermain dan Fair Play. Jawaban yang tepat adalah: jujur dan menghargai lawan.",
+      "chapter": "Bab 2 • Ayo Bermain dan Fair Play"
+    },
+    {
+      "type": "fill",
+      "question": "Tulis istilah atau jawaban yang paling tepat: Fair play berarti ...",
+      "answer": "jujur dan menghargai lawan",
+      "options": null,
+      "explanation": "Jawaban yang tepat: jujur dan menghargai lawan. Pelajari kembali bagian Bab 2 • Ayo Bermain dan Fair Play.",
+      "chapter": "Bab 2 • Ayo Bermain dan Fair Play"
+    },
+    {
+      "type": "fill",
+      "question": "Isilah dengan jawaban yang tepat: Melempar bola termasuk gerak ...",
+      "answer": "manipulatif",
+      "options": null,
+      "explanation": "Jawaban yang tepat: manipulatif. Pelajari kembali bagian Bab 1 • Pola Gerak Dasar.",
+      "chapter": "Bab 1 • Pola Gerak Dasar"
+    },
+    {
+      "type": "fill",
+      "question": "Tulis istilah atau jawaban yang paling tepat: Berdiri dengan satu kaki melatih ...",
+      "answer": "keseimbangan",
+      "options": null,
+      "explanation": "Jawaban yang tepat: keseimbangan. Pelajari kembali bagian Bab 3 • Kebugaran untuk Kesehatan.",
+      "chapter": "Bab 3 • Kebugaran untuk Kesehatan"
+    },
+    {
+      "type": "mc",
+      "question": "Manakah jawaban yang benar untuk soal berikut? Memutar badan di tempat termasuk ...",
+      "answer": "nonlokomotor",
+      "options": [
+        "lokomotor",
+        "nonlokomotor",
+        "manipulatif"
+      ],
+      "explanation": "Ingat kembali materi Bab 1 • Pola Gerak Dasar. Jawaban yang tepat adalah: nonlokomotor.",
+      "chapter": "Bab 1 • Pola Gerak Dasar"
+    },
+    {
+      "type": "mc",
+      "question": "Bacalah dengan teliti, lalu jawab: Berjalan di atas balok titian melatih ...",
+      "answer": "keseimbangan",
+      "options": [
+        "keseimbangan",
+        "kecepatan",
+        "kelenturan"
+      ],
+      "explanation": "Ingat kembali materi Bab 3 • Kebugaran untuk Kesehatan. Jawaban yang tepat adalah: keseimbangan.",
+      "chapter": "Bab 3 • Kebugaran untuk Kesehatan"
+    },
+    {
+      "type": "mc",
+      "question": "Pilih jawaban yang paling tepat: Berjalan termasuk gerak ...",
+      "answer": "lokomotor",
+      "options": [
+        "lokomotor",
+        "nonlokomotor",
+        "diam"
+      ],
+      "explanation": "Ingat kembali materi Bab 1 • Pola Gerak Dasar. Jawaban yang tepat adalah: lokomotor.",
+      "chapter": "Bab 1 • Pola Gerak Dasar"
+    },
+    {
+      "type": "fill",
+      "question": "Tuliskan jawaban singkat untuk pertanyaan berikut: Melompat berpindah tempat termasuk ...",
+      "answer": "lokomotor",
+      "options": null,
+      "explanation": "Jawaban yang tepat: lokomotor. Pelajari kembali bagian Bab 1 • Pola Gerak Dasar.",
+      "chapter": "Bab 1 • Pola Gerak Dasar"
+    },
+    {
+      "type": "fill",
+      "question": "Tulis istilah atau jawaban yang paling tepat: Menggiring bola zig-zag melewati ...",
+      "answer": "rintangan",
+      "options": null,
+      "explanation": "Jawaban yang tepat: rintangan. Pelajari kembali bagian Bab 2 • Ayo Bermain dan Fair Play.",
+      "chapter": "Bab 2 • Ayo Bermain dan Fair Play"
+    },
+    {
+      "type": "mc",
+      "question": "Untuk menguji pemahamanmu, Melempar bola termasuk gerak ...",
+      "answer": "manipulatif",
+      "options": [
+        "lokomotor",
+        "nonlokomotor",
+        "manipulatif"
+      ],
+      "explanation": "Ingat kembali materi Bab 1 • Pola Gerak Dasar. Jawaban yang tepat adalah: manipulatif.",
+      "chapter": "Bab 1 • Pola Gerak Dasar"
+    }
+  ]
+}
