@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#5c7cfa">
+<title>English Fun Quiz – Grade 2</title>
+<style>
+:root{--ink:#23305c;--pink:#ff6fae;--green:#71c85a;--purple:#9b70e8;--blue:#5c9df5;--yellow:#ffd65a;--paper:#fffdf8}
+*{box-sizing:border-box} body{margin:0;font-family:"Trebuchet MS",system-ui,sans-serif;color:var(--ink);background:linear-gradient(135deg,#eaf7ff,#fff0f7 55%,#f3ffe9);min-height:100vh}
+button,input{font:inherit} button{cursor:pointer;border:0}
+.wrap{max-width:960px;margin:auto;padding:18px}
+header{background:#fff;border:4px solid #b8ddff;border-radius:28px;padding:20px;text-align:center;box-shadow:0 8px 0 #d9ebff;position:relative;overflow:hidden}
+header:before,header:after{content:"⭐ 🌈 ⭐";position:absolute;top:10px;font-size:24px;opacity:.8}header:before{left:12px}header:after{right:12px}
+h1{font-size:clamp(27px,5vw,43px);margin:5px 0;color:#3157a6;text-shadow:2px 2px #d9e8ff}
+header p{margin:6px 0 0;color:#62719a;font-weight:700}
+.panel{background:#fff;border:3px solid #e5eaff;border-radius:24px;padding:20px;margin-top:20px;box-shadow:0 7px 0 rgba(62,91,150,.08)}
+.welcome{text-align:center}.welcome .mascot{font-size:64px}.welcome h2{margin:5px 0 8px;font-size:28px}.welcome p{line-height:1.55;color:#647096}
+.namebox{display:flex;gap:10px;max-width:480px;margin:18px auto;flex-wrap:wrap}.namebox input{flex:1;min-width:190px;border:2px solid #d8e2ff;border-radius:14px;padding:13px 15px;outline:none}
+.primary{background:linear-gradient(135deg,#638af5,#8b70e8);color:white;font-weight:900;padding:13px 22px;border-radius:15px;box-shadow:0 4px 0 #4d62bb}.primary:active{transform:translateY(2px);box-shadow:0 2px 0 #4d62bb}
+.topic-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:12px;margin-top:18px}
+.topic{padding:15px;border-radius:18px;text-align:left;border:2px solid transparent;min-height:112px}
+.topic b{display:block;font-size:18px;margin:5px 0}.topic span{font-size:30px}.topic small{color:#5b6684}
+.t-pink{background:#fff0f6;border-color:#ffc5df}.t-green{background:#f0ffeb;border-color:#c6efb9}.t-purple{background:#f5efff;border-color:#d9c9ff}.t-blue{background:#edf6ff;border-color:#c5e1ff}.t-yellow{background:#fff9e5;border-color:#ffe6a1}
+.how{text-align:left;line-height:1.7;color:#566487}.how b{color:#334c91}
+.quiz-head{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap}.pill{background:#edf3ff;padding:8px 12px;border-radius:999px;font-weight:800;font-size:14px}
+.progress{height:11px;background:#edf0fb;border-radius:20px;overflow:hidden;margin:14px 0}.progress>div{height:100%;background:linear-gradient(90deg,#6fcf69,#5d9cf5);width:0;transition:width .25s}
+.qtype{font-size:13px;font-weight:900;color:#8b70e8;text-transform:uppercase;letter-spacing:.08em}
+.question{font-size:clamp(22px,4vw,30px);font-weight:900;line-height:1.3;margin:12px 0 18px}
+.picture{font-size:64px;text-align:center;margin:10px}
+.answers{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:10px}
+.answer{background:#f7f8ff;border:2px solid #e1e6fb;border-radius:15px;padding:13px;text-align:left;font-weight:800;color:#35436d}
+.answer:hover{border-color:#8aa7ff;background:#eff4ff}.answer.selected{border-color:#688cf4;background:#eaf0ff}.answer.correct{border-color:#5bbd68;background:#edffef}.answer.wrong{border-color:#f0788c;background:#fff0f2}
+.text-answer{width:100%;padding:14px;border:2px solid #dce4fb;border-radius:14px;font-size:18px;margin:5px 0 12px}
+.feedback{min-height:28px;font-weight:900;margin:10px 0}.feedback.good{color:#278c45}.feedback.bad{color:#cf5268}
+.controls{display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;margin-top:18px}.secondary{background:#edf1ff;color:#41558d;padding:12px 18px;border-radius:14px;font-weight:900}
+.match-list{display:grid;grid-template-columns:1fr 1fr;gap:10px}.match-list button{text-align:center}
+.result{text-align:center}.score{font-size:58px;font-weight:1000;color:#4c75db}.stars{font-size:35px}
+.hidden{display:none!important}.muted{color:#75809f}.footer{text-align:center;padding:20px;color:#8791ad;font-size:12px}
+@media(max-width:560px){.wrap{padding:10px}.panel{padding:15px}.controls button{flex:1}.namebox button{width:100%}header:before,header:after{font-size:16px}.match-list{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header><h1>English Fun Quiz 🎈</h1><p>Grade 2 • Let's practice and have fun!</p></header>
+
+<section id="home" class="panel welcome">
+  <div class="mascot">🧒📚✨</div>
+  <h2>Hello, English Star!</h2>
+  <p>Practice English with pictures, words, matching games, and fun questions.<br>Ready to play and learn?</p>
+  <div class="namebox"><input id="studentName" maxlength="24" placeholder="Your name (optional)"><button class="primary" id="startBtn">Start Quiz 🚀</button></div>
+  <div class="topic-grid">
+    <div class="topic t-pink"><span>😊</span><b>Feelings</b><small>happy • sad • angry • sleepy</small></div>
+    <div class="topic t-green"><span>🏠</span><b>Rooms in a House</b><small>kitchen • living room • bedroom • bathroom</small></div>
+    <div class="topic t-purple"><span>🕒</span><b>Telling Time</b><small>o'clock • half past • quarter past</small></div>
+    <div class="topic t-blue"><span>🌦️</span><b>Seasons & Weather</b><small>winter • spring • summer • fall</small></div>
+    <div class="topic t-yellow"><span>🔤</span><b>Vocabulary & Phonics</b><small>word families • toys • animals</small></div>
+  </div>
+  <div class="how"><b>How to play:</b><br>• Read the question carefully.<br>• Choose an answer, type a word, or match the pairs.<br>• You will get your score and see the correct answers at the end.</div>
+</section>
+
+<section id="quiz" class="panel hidden">
+  <div class="quiz-head"><span class="pill" id="playerLabel">⭐ English Star</span><span class="pill" id="counter">Question 1 / 20</span></div>
+  <div class="progress"><div id="progressBar"></div></div>
+  <div class="qtype" id="qtype">Multiple choice</div>
+  <div class="question" id="question"></div>
+  <div class="picture" id="picture"></div>
+  <div id="answerArea"></div>
+  <div class="feedback" id="feedback" aria-live="polite"></div>
+  <div class="controls"><button class="secondary" id="homeBtn">⌂ Home</button><button class="primary" id="checkBtn">Check Answer ✓</button><button class="primary hidden" id="nextBtn">Next ➜</button></div>
+</section>
+
+<section id="result" class="panel result hidden">
+  <div class="stars" id="stars">🌟🌟🌟</div><h2 id="resultTitle">Well done!</h2><p id="resultText"></p>
+  <div class="score" id="score">0/20</div><p id="resultMessage"></p>
+  <button class="primary" id="retryBtn">Play Again 🔄</button> <button class="secondary" id="reviewBtn">Review Answers 📖</button>
+  <div id="review" class="how hidden"></div>
+</section>
+<div class="footer">Made for Grade 2 English practice • Keep learning, keep shining! 🌈</div>
+</div>
+<script>
+const questions = [
+ {type:"choice",cat:"Feelings",q:"How are you?",pic:"😊",opts:["happy","sad","angry"],a:"happy",why:"The smiling face is happy."},
+ {type:"choice",cat:"Feelings",q:"How are you?",pic:"😢",opts:["angry","sad","sleepy"],a:"sad",why:"The crying face is sad."},
+ {type:"choice",cat:"Feelings",q:"How are you?",pic:"😠",opts:["happy","sleepy","angry"],a:"angry",why:"The frowning face is angry."},
+ {type:"fill",cat:"Feelings",q:"Write the feeling: 😴",pic:"",a:["sleepy"],why:"Sleepy means mengantuk."},
+ {type:"choice",cat:"Rooms",q:"Where are you? You are cooking.",pic:"🍳🧑‍🍳",opts:["in the bedroom","in the kitchen","in the bathroom"],a:"in the kitchen",why:"We cook in the kitchen."},
+ {type:"choice",cat:"Rooms",q:"Where are you? You are watching TV on the sofa.",pic:"📺🛋️",opts:["in the living room","in the bathroom","in the kitchen"],a:"in the living room",why:"We relax and watch TV in the living room."},
+ {type:"fill",cat:"Rooms",q:"You are sleeping. Where are you? Write the full answer.",pic:"🛏️😴",a:["in the bedroom"],why:"We sleep in the bedroom."},
+ {type:"choice",cat:"Rooms",q:"You are brushing your teeth. Where are you?",pic:"🪥🚿",opts:["in the kitchen","in the bathroom","in the living room"],a:"in the bathroom",why:"We brush our teeth in the bathroom."},
+ {type:"choice",cat:"Telling Time",q:"What time is it?",pic:"🕒",opts:["Three o'clock","Six o'clock","Nine o'clock"],a:"Three o'clock",why:"The short hand points to 3 and the long hand points to 12."},
+ {type:"fill",cat:"Telling Time",q:"What time is it? 🕖 Write the answer without “It's”.",pic:"",a:["seven o'clock"],why:"Seven o'clock."},
+ {type:"choice",cat:"Telling Time",q:"What time is it? 🕧",pic:"",opts:["Twelve o'clock","Half past twelve","Quarter past twelve"],a:"Half past twelve",why:"12:30 is half past twelve."},
+ {type:"choice",cat:"Telling Time",q:"What time is it? 🕧",pic:"",opts:["Quarter past twelve","Half past twelve","Quarter to one"],a:"Half past twelve",why:"12:30 is half past twelve."},
+ {type:"choice",cat:"Seasons & Weather",q:"It's winter. What's the weather like?",pic:"❄️☃️",opts:["snowy and cold","sunny and hot","windy and warm"],a:"snowy and cold",why:"Winter: snowy and cold."},
+ {type:"choice",cat:"Seasons & Weather",q:"It's spring. What's the weather like?",pic:"🌸🌬️",opts:["cloudy and cool","windy and warm","snowy and cold"],a:"windy and warm",why:"Spring: windy and warm."},
+ {type:"choice",cat:"Seasons & Weather",q:"It's summer. What's the weather like?",pic:"☀️🏖️",opts:["sunny and hot","windy and warm","cloudy and cool"],a:"sunny and hot",why:"Summer: sunny and hot."},
+ {type:"choice",cat:"Seasons & Weather",q:"It's fall. What's the weather like?",pic:"🍂☁️",opts:["snowy and cold","cloudy and cool","sunny and hot"],a:"cloudy and cool",why:"Fall: cloudy and cool."},
+ {type:"fill",cat:"Vocabulary & Phonics",q:"Complete the word: c _ t 🐱",pic:"",a:["cat"],why:"The word is cat (at family)."},
+ {type:"choice",cat:"Vocabulary & Phonics",q:"Which word rhymes with cat?",pic:"🐱",opts:["hat","van","box"],a:"hat",why:"Cat and hat have the -at sound."},
+ {type:"choice",cat:"Vocabulary & Phonics",q:"What is this?",pic:"🦊",opts:["fox","box","rock"],a:"fox",why:"This is a fox."},
+ {type:"choice",cat:"Vocabulary & Phonics",q:"What is this?",pic:"⏰",opts:["clock","sock","rock"],a:"clock",why:"This is a clock."},
+ {type:"match",cat:"Vocabulary & Phonics",q:"Match the words with the correct pictures.",pic:"",pairs:[["kite","🪁"],["balloon","🎈"],["toy car","🚗"]],a:"kite|balloon|toy car",why:"kite = 🪁, balloon = 🎈, toy car = 🚗"},
+ {type:"choice",cat:"Vocabulary & Phonics",q:"Which one is a board game?",pic:"🎲",opts:["board games","video games","kites"],a:"board games",why:"Board games are played on a board."},
+ {type:"choice",cat:"Vocabulary & Phonics",q:"What animal is this?",pic:"🐢",opts:["rabbit","turtle","zebra"],a:"turtle",why:"This is a turtle."},
+ {type:"fill",cat:"Vocabulary & Phonics",q:"Complete the word: c _ ndy 🍬",pic:"",a:["candy"],why:"The word is candy."},
+ {type:"choice",cat:"Vocabulary & Phonics",q:"What do you wear on your feet?",pic:"🧦",opts:["socks","gloves","helmet"],a:"socks",why:"We wear socks on our feet."},
+ {type:"choice",cat:"Vocabulary & Phonics",q:"What is the opposite of hot?",pic:"🌡️",opts:["cold","warm","sunny"],a:"cold",why:"Hot and cold are opposites."}
+];
+let order=[],idx=0,score=0,answered=false,results=[],matchSelected=[];
+const $=id=>document.getElementById(id);
+function shuffle(a){return [...a].sort(()=>Math.random()-.5)}
+function start(){let name=$("studentName").value.trim();$("playerLabel").textContent="⭐ "+(name||"English Star");order=shuffle(questions).slice(0,20);idx=0;score=0;results=[];$("home").classList.add("hidden");$("result").classList.add("hidden");$("quiz").classList.remove("hidden");render()}
+function render(){answered=false;matchSelected=[];let q=order[idx];$("counter").textContent=`Question ${idx+1} / ${order.length}`;$("progressBar").style.width=(idx/order.length*100)+"%";$("qtype").textContent=q.cat+" • "+({choice:"Choose the correct answer",fill:"Write your answer",match:"Matching game"}[q.type]);$("question").textContent=q.q;$("picture").textContent=q.pic||"";$("feedback").textContent="";$("feedback").className="feedback";$("answerArea").innerHTML="";$("checkBtn").classList.remove("hidden");$("nextBtn").classList.add("hidden");
+ if(q.type==="choice"){let d=document.createElement("div");d.className="answers";shuffle(q.opts).forEach(v=>{let b=document.createElement("button");b.className="answer";b.textContent=v;b.onclick=()=>{if(answered)return;d.querySelectorAll("button").forEach(x=>x.classList.remove("selected"));b.classList.add("selected");b.dataset.selected="1"};d.appendChild(b)});$("answerArea").appendChild(d)}
+ if(q.type==="fill"){let i=document.createElement("input");i.className="text-answer";i.id="typed";i.placeholder="Type your answer here...";i.autocomplete="off";$("answerArea").appendChild(i)}
+ if(q.type==="match"){let d=document.createElement("div");d.className="match-list";let left=document.createElement("div"),right=document.createElement("div");left.className=right.className="answers";let chosen={};q.pairs.forEach((p,n)=>{let b=document.createElement("button");b.className="answer";b.textContent=p[0];b.onclick=()=>{if(answered)return;chosen.left=n;left.querySelectorAll("button").forEach(x=>x.classList.remove("selected"));b.classList.add("selected");updateMatch()};b.dataset.n=n;left.appendChild(b)});shuffle(q.pairs.map((p,n)=>({pic:p[1],n}))).forEach(p=>{let b=document.createElement("button");b.className="answer";b.textContent=p.pic;b.dataset.n=p.n;b.onclick=()=>{if(answered)return;chosen.right=p.n;right.querySelectorAll("button").forEach(x=>x.classList.remove("selected"));b.classList.add("selected");updateMatch()};right.appendChild(b)});function updateMatch(){if(chosen.left!==undefined&&chosen.right!==undefined){matchSelected[chosen.left]=chosen.right;chosen={};left.querySelectorAll("button").forEach(x=>x.classList.remove("selected"));right.querySelectorAll("button").forEach(x=>x.classList.remove("selected"));left.querySelectorAll("button").forEach((b,n)=>{if(matchSelected[n]!==undefined)b.textContent=q.pairs[n][0]+" ✓"})}}d.append(left,right);$("answerArea").appendChild(d);let note=document.createElement("p");note.className="muted";note.textContent="Tap a word, then tap its matching picture."; $("answerArea").appendChild(note)}
+}
+function check(){if(answered)return;let q=order[idx],ok=false,user="";
+ if(q.type==="choice"){let b=$("answerArea").querySelector(".selected");if(!b){$("feedback").textContent="Choose an answer first!";$("feedback").className="feedback bad";return}user=b.textContent;ok=user===q.a;b.classList.add(ok?"correct":"wrong")}
+ if(q.type==="fill"){user=$("typed").value.trim();if(!user){$("feedback").textContent="Write an answer first!";$("feedback").className="feedback bad";return}ok=q.a.some(a=>user.toLowerCase().replace(/[.!?]/g,"").trim()===a.toLowerCase());$("typed").style.borderColor=ok?"#5bbd68":"#f0788c"}
+ if(q.type==="match"){if(matchSelected.filter(x=>x!==undefined).length!==q.pairs.length){$("feedback").textContent="Match all the pairs first!";$("feedback").className="feedback bad";return}ok=matchSelected.every((v,n)=>v===n);user=matchSelected.map((v,n)=>q.pairs[n][0]+" → "+q.pairs[v][1]).join(", ")}
+ answered=true;if(ok)score++;results.push({q,user,ok});$("feedback").textContent=(ok?"🌟 Correct! Great job! ":"💛 Good try! ")+q.why;$("feedback").className="feedback "+(ok?"good":"bad");$("checkBtn").classList.add("hidden");$("nextBtn").classList.remove("hidden");$("progressBar").style.width=((idx+1)/order.length*100)+"%";if(idx===order.length-1)$("nextBtn").textContent="See My Score 🏆"}
+function next(){if(!answered)return;if(idx<order.length-1){idx++;render()}else showResult()}
+function showResult(){$("quiz").classList.add("hidden");$("result").classList.remove("hidden");$("score").textContent=score+"/"+order.length;let pct=score/order.length;$("stars").textContent=pct>=.85?"🌟🌟🌟":pct>=.6?"🌟🌟":"🌟";$("resultTitle").textContent=pct>=.85?"Amazing work! 🎉":pct>=.6?"Well done! 👏":"Keep practicing! 💪";$("resultText").textContent="You finished the English quiz!";$("resultMessage").textContent=pct>=.85?"You are an English superstar!":pct>=.6?"Good effort. Practice a little more and you will improve.":"It's okay! Learning takes practice. Try again!";$("review").classList.add("hidden")}
+function review(){let d=$("review");d.innerHTML="<h3>Answer Review</h3>";results.forEach((r,n)=>{let p=document.createElement("p");p.innerHTML=`<b>${n+1}. ${r.q.q}</b><br>Your answer: ${String(r.user||"—")}<br><span style="color:${r.ok?"#278c45":"#c34c63"}">${r.ok?"Correct":"Correct answer: "+(Array.isArray(r.q.a)?r.q.a.join(" / "):r.q.a)}</span><br><small>${r.q.why}</small>`;d.appendChild(p)});d.classList.toggle("hidden")}
+$("startBtn").onclick=start;$("checkBtn").onclick=check;$("nextBtn").onclick=next;$("retryBtn").onclick=start;$("reviewBtn").onclick=review;$("homeBtn").onclick=()=>{$("quiz").classList.add("hidden");$("result").classList.add("hidden");$("home").classList.remove("hidden")};
+</script>
+</body></html>
