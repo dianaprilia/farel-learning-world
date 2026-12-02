@@ -18,7 +18,7 @@
           ],
           "answer": "happy",
           "visual": "😀",
-          "visual_caption": "A big smile",
+          "visual_caption": "",
           "explanation": "A smiling face shows happy."
         },
         {
@@ -31,7 +31,7 @@
           ],
           "answer": "sleepy",
           "visual": "🥱",
-          "visual_caption": "Yawning and sleepy",
+          "visual_caption": "",
           "explanation": "A yawn can show that someone is sleepy."
         },
         {
@@ -44,7 +44,7 @@
           ],
           "answer": "angry",
           "visual": "😠",
-          "visual_caption": "An angry face",
+          "visual_caption": "",
           "explanation": "The face shows anger."
         },
         {
@@ -57,7 +57,7 @@
           ],
           "answer": "sick",
           "visual": "🤒",
-          "visual_caption": "She has a fever",
+          "visual_caption": "",
           "explanation": "Sick means tidak sehat."
         },
         {
@@ -70,7 +70,7 @@
           ],
           "answer": "cold",
           "visual": "🥶",
-          "visual_caption": "He feels very cold",
+          "visual_caption": "",
           "explanation": "Cold means dingin."
         },
         {
@@ -83,7 +83,7 @@
           ],
           "answer": "hungry",
           "visual": "🍽️😋",
-          "visual_caption": "Ready to eat",
+          "visual_caption": "",
           "explanation": "Hungry means lapar."
         },
         {
@@ -96,7 +96,7 @@
           ],
           "answer": "scared",
           "visual": "😨",
-          "visual_caption": "A frightened face",
+          "visual_caption": "",
           "explanation": "Scared means takut."
         },
         {
@@ -109,7 +109,7 @@
           ],
           "answer": "hot",
           "visual": "🥵",
-          "visual_caption": "She feels hot",
+          "visual_caption": "",
           "explanation": "Hot means panas."
         },
         {
@@ -122,7 +122,7 @@
           ],
           "answer": "sad",
           "visual": "🧒 🧸❌",
-          "visual_caption": "Ben cannot find his toy",
+          "visual_caption": "",
           "explanation": "The story says Ben lost his toy and is not smiling."
         },
         {
@@ -135,7 +135,7 @@
           ],
           "answer": "sleepy",
           "visual": "👧 🥱 🛏️",
-          "visual_caption": "Ana is ready to sleep",
+          "visual_caption": "",
           "explanation": "Yawning and wanting bed show sleepy."
         },
         {
@@ -147,7 +147,7 @@
             "glad"
           ],
           "visual": "😊",
-          "visual_caption": "A smiling face",
+          "visual_caption": "",
           "explanation": "The correct answer is happy."
         },
         {
@@ -159,7 +159,7 @@
             "unhappy"
           ],
           "visual": "😢",
-          "visual_caption": "A crying face",
+          "visual_caption": "",
           "explanation": "The correct answer is sad."
         },
         {
@@ -171,7 +171,7 @@
             "tired"
           ],
           "visual": "😴",
-          "visual_caption": "A sleepy face",
+          "visual_caption": "",
           "explanation": "The correct answer is sleepy."
         },
         {
@@ -183,7 +183,7 @@
             "mad"
           ],
           "visual": "😠",
-          "visual_caption": "An angry face",
+          "visual_caption": "",
           "explanation": "The correct answer is angry."
         },
         {
@@ -195,7 +195,7 @@
             "ill"
           ],
           "visual": "🤒",
-          "visual_caption": "A sick face",
+          "visual_caption": "",
           "explanation": "The correct answer is sick."
         },
         {
@@ -206,7 +206,7 @@
             "hot"
           ],
           "visual": "🥵",
-          "visual_caption": "Feeling hot",
+          "visual_caption": "",
           "explanation": "The correct answer is hot."
         },
         {
@@ -217,7 +217,7 @@
             "cold"
           ],
           "visual": "🥶",
-          "visual_caption": "Feeling cold",
+          "visual_caption": "",
           "explanation": "The correct answer is cold."
         },
         {
@@ -229,7 +229,7 @@
             "afraid"
           ],
           "visual": "😨",
-          "visual_caption": "A scared face",
+          "visual_caption": "",
           "explanation": "The correct answer is scared."
         },
         {
@@ -240,7 +240,7 @@
             "hungry"
           ],
           "visual": "🥣➡️🧒",
-          "visual_caption": "Tom needs food",
+          "visual_caption": "",
           "explanation": "He has not eaten, so he is hungry."
         },
         {
@@ -251,7 +251,7 @@
             "happy"
           ],
           "visual": "👩‍👧 💬 😊",
-          "visual_caption": "How are you? — I am happy.",
+          "visual_caption": "",
           "explanation": "Rina answers, “I am happy.”"
         }
       ]
@@ -271,7 +271,7 @@
           ],
           "answer": "in the kitchen",
           "visual": "🍳 🥘",
-          "visual_caption": "Cooking place",
+          "visual_caption": "",
           "explanation": "We cook in the kitchen."
         },
         {
@@ -284,7 +284,7 @@
           ],
           "answer": "in the bedroom",
           "visual": "🛏️ 🌙",
-          "visual_caption": "A bed in the bedroom",
+          "visual_caption": "",
           "explanation": "We sleep in the bedroom."
         },
         {
@@ -297,7 +297,7 @@
           ],
           "answer": "in the bathroom",
           "visual": "🪥 🚿",
-          "visual_caption": "Toothbrush and sink",
+          "visual_caption": "",
           "explanation": "We brush our teeth in the bathroom."
         },
         {
@@ -310,7 +310,7 @@
           ],
           "answer": "in the living room",
           "visual": "📺 🛋️",
-          "visual_caption": "A sofa and television",
+          "visual_caption": "",
           "explanation": "We often watch TV in the living room."
         },
         {
@@ -323,7 +323,7 @@
           ],
           "answer": "in the dining room",
           "visual": "🍽️ 🪑",
-          "visual_caption": "A dining table",
+          "visual_caption": "",
           "explanation": "The dining room is for meals."
         },
         {
@@ -336,7 +336,7 @@
           ],
           "answer": "in the kitchen",
           "visual": "👦 🍲 🍳",
-          "visual_caption": "Donny is cooking soup",
+          "visual_caption": "",
           "explanation": "A stove and pan are in the kitchen."
         },
         {
@@ -349,7 +349,7 @@
           ],
           "answer": "in the bedroom",
           "visual": "👧 🛏️",
-          "visual_caption": "Sita is sleeping",
+          "visual_caption": "",
           "explanation": "A bed for sleeping is in the bedroom."
         },
         {
@@ -362,7 +362,7 @@
           ],
           "answer": "in the bathroom",
           "visual": "🚿 🧼",
-          "visual_caption": "Dad is taking a shower",
+          "visual_caption": "",
           "explanation": "A shower is in the bathroom."
         },
         {
@@ -375,7 +375,7 @@
           ],
           "answer": "in the living room",
           "visual": "👨‍👩‍👧‍👦 🛋️ 📺",
-          "visual_caption": "The family watches together",
+          "visual_caption": "",
           "explanation": "A sofa and TV are in the living room."
         },
         {
@@ -388,7 +388,7 @@
           ],
           "answer": "in the dining room",
           "visual": "🍽️ 🥄",
-          "visual_caption": "Plates and dining table",
+          "visual_caption": "",
           "explanation": "The dining room is where the family eats."
         },
         {
@@ -401,7 +401,7 @@
             "in the kitchen"
           ],
           "visual": "🍳",
-          "visual_caption": "Cooking room",
+          "visual_caption": "",
           "explanation": "The correct answer is kitchen."
         },
         {
@@ -414,7 +414,7 @@
             "in the bedroom"
           ],
           "visual": "🛏️",
-          "visual_caption": "Sleeping room",
+          "visual_caption": "",
           "explanation": "The correct answer is bedroom."
         },
         {
@@ -427,7 +427,7 @@
             "in the bathroom"
           ],
           "visual": "🪥",
-          "visual_caption": "Room with a sink",
+          "visual_caption": "",
           "explanation": "The correct answer is bathroom."
         },
         {
@@ -438,7 +438,7 @@
             "living"
           ],
           "visual": "📺 🛋️",
-          "visual_caption": "Living room",
+          "visual_caption": "",
           "explanation": "The correct answer is living."
         },
         {
@@ -449,7 +449,7 @@
             "dining"
           ],
           "visual": "🍽️",
-          "visual_caption": "Dining room",
+          "visual_caption": "",
           "explanation": "The correct answer is dining."
         },
         {
@@ -462,7 +462,7 @@
             "the kitchen"
           ],
           "visual": "👦 ➜ 🍳",
-          "visual_caption": "Where is Donny? — He is in the kitchen.",
+          "visual_caption": "",
           "explanation": "The answer in the dialogue is in the kitchen."
         },
         {
@@ -475,7 +475,7 @@
             "in the bedroom"
           ],
           "visual": "👧 ➜ 🛏️",
-          "visual_caption": "Mira is in the bedroom",
+          "visual_caption": "",
           "explanation": "The room is bedroom."
         },
         {
@@ -488,7 +488,7 @@
             "in the bathroom"
           ],
           "visual": "🧼 🚿",
-          "visual_caption": "Ali takes a bath",
+          "visual_caption": "",
           "explanation": "Bathing takes place in the bathroom."
         },
         {
@@ -501,7 +501,7 @@
             "in the dining room"
           ],
           "visual": "🍛 🍽️ 👨‍👩‍👧",
-          "visual_caption": "Family lunch",
+          "visual_caption": "",
           "explanation": "They eat in the dining room."
         },
         {
@@ -514,7 +514,7 @@
             "in the living room"
           ],
           "visual": "🛋️ 📺",
-          "visual_caption": "Sofa and television",
+          "visual_caption": "",
           "explanation": "The correct answer is living room."
         }
       ]
@@ -534,7 +534,7 @@
           ],
           "answer": "sunny",
           "visual": "☀️ 🌤️",
-          "visual_caption": "The sun is shining",
+          "visual_caption": "",
           "explanation": "The correct answer is sunny."
         },
         {
@@ -547,7 +547,7 @@
           ],
           "answer": "cloudy",
           "visual": "☁️ ☁️",
-          "visual_caption": "Clouds cover the sky",
+          "visual_caption": "",
           "explanation": "The correct answer is cloudy."
         },
         {
@@ -560,7 +560,7 @@
           ],
           "answer": "windy",
           "visual": "🌳🍃💨",
-          "visual_caption": "Leaves are blown by the wind",
+          "visual_caption": "",
           "explanation": "The correct answer is windy."
         },
         {
@@ -573,7 +573,7 @@
           ],
           "answer": "rainy",
           "visual": "🌧️ ☔",
-          "visual_caption": "Rain is falling",
+          "visual_caption": "",
           "explanation": "The correct answer is rainy."
         },
         {
@@ -586,7 +586,7 @@
           ],
           "answer": "foggy",
           "visual": "🌫️ 🌁",
-          "visual_caption": "It is hard to see far away",
+          "visual_caption": "",
           "explanation": "The correct answer is foggy."
         },
         {
@@ -599,7 +599,7 @@
           ],
           "answer": "winter",
           "visual": "❄️ ☃️",
-          "visual_caption": "Snow and cold weather",
+          "visual_caption": "",
           "explanation": "The correct answer is winter."
         },
         {
@@ -612,7 +612,7 @@
           ],
           "answer": "summer",
           "visual": "🏖️ ☀️",
-          "visual_caption": "A hot sunny season",
+          "visual_caption": "",
           "explanation": "The correct answer is summer."
         },
         {
@@ -625,7 +625,7 @@
           ],
           "answer": "spring",
           "visual": "🌷🌼🦋",
-          "visual_caption": "Flowers bloom",
+          "visual_caption": "",
           "explanation": "The correct answer is spring."
         },
         {
@@ -638,7 +638,7 @@
           ],
           "answer": "fall",
           "visual": "🍂 🍁",
-          "visual_caption": "Leaves fall from trees",
+          "visual_caption": "",
           "explanation": "The correct answer is fall."
         },
         {
@@ -651,7 +651,7 @@
           ],
           "answer": "rainy",
           "visual": "👧 ☔ 🌧️",
-          "visual_caption": "Mia uses an umbrella",
+          "visual_caption": "",
           "explanation": "The story says it is raining."
         },
         {
@@ -662,7 +662,7 @@
             "sunny"
           ],
           "visual": "☀️",
-          "visual_caption": "The sun is shining",
+          "visual_caption": "",
           "explanation": "The correct answer is sunny."
         },
         {
@@ -673,7 +673,7 @@
             "cloudy"
           ],
           "visual": "☁️☁️",
-          "visual_caption": "Clouds in the sky",
+          "visual_caption": "",
           "explanation": "The correct answer is cloudy."
         },
         {
@@ -684,7 +684,7 @@
             "windy"
           ],
           "visual": "🍃💨",
-          "visual_caption": "The wind is blowing",
+          "visual_caption": "",
           "explanation": "The correct answer is windy."
         },
         {
@@ -695,7 +695,7 @@
             "rainy"
           ],
           "visual": "🌧️",
-          "visual_caption": "Rain is falling",
+          "visual_caption": "",
           "explanation": "The correct answer is rainy."
         },
         {
@@ -706,7 +706,7 @@
             "foggy"
           ],
           "visual": "🌫️",
-          "visual_caption": "Fog in the air",
+          "visual_caption": "",
           "explanation": "The correct answer is foggy."
         },
         {
@@ -717,7 +717,7 @@
             "winter"
           ],
           "visual": "❄️☃️",
-          "visual_caption": "Cold and snowy season",
+          "visual_caption": "",
           "explanation": "The correct answer is winter."
         },
         {
@@ -728,7 +728,7 @@
             "summer"
           ],
           "visual": "🏖️☀️",
-          "visual_caption": "Hot and sunny season",
+          "visual_caption": "",
           "explanation": "The correct answer is summer."
         },
         {
@@ -739,7 +739,7 @@
             "spring"
           ],
           "visual": "🌸🌷",
-          "visual_caption": "Flowers bloom",
+          "visual_caption": "",
           "explanation": "The correct answer is spring."
         },
         {
@@ -751,7 +751,7 @@
             "autumn"
           ],
           "visual": "🍂🍁",
-          "visual_caption": "Leaves fall in autumn",
+          "visual_caption": "",
           "explanation": "The correct answer is fall."
         },
         {
@@ -762,7 +762,7 @@
             "cloudy"
           ],
           "visual": "☁️ ☁️ ☁️",
-          "visual_caption": "Clouds cover the sky",
+          "visual_caption": "",
           "explanation": "The correct answer is cloudy."
         }
       ]
@@ -782,7 +782,7 @@
           ],
           "answer": "three o’clock",
           "visual": "🕒",
-          "visual_caption": "3:00",
+          "visual_caption": "",
           "explanation": "The correct answer is three o’clock."
         },
         {
@@ -795,7 +795,7 @@
           ],
           "answer": "six o’clock",
           "visual": "🕕",
-          "visual_caption": "6:00",
+          "visual_caption": "",
           "explanation": "The correct answer is six o’clock."
         },
         {
@@ -808,7 +808,7 @@
           ],
           "answer": "nine o’clock",
           "visual": "🕘",
-          "visual_caption": "9:00",
+          "visual_caption": "",
           "explanation": "The correct answer is nine o’clock."
         },
         {
@@ -821,7 +821,7 @@
           ],
           "answer": "quarter past four",
           "visual": "🕓",
-          "visual_caption": "4:15 — 15 minutes past four",
+          "visual_caption": "",
           "explanation": "The correct answer is quarter past four."
         },
         {
@@ -834,7 +834,7 @@
           ],
           "answer": "half past seven",
           "visual": "🕢",
-          "visual_caption": "7:30 — 30 minutes past seven",
+          "visual_caption": "",
           "explanation": "The correct answer is half past seven."
         },
         {
@@ -847,7 +847,7 @@
           ],
           "answer": "quarter to six",
           "visual": "🕕",
-          "visual_caption": "5:45 — 15 minutes to six",
+          "visual_caption": "",
           "explanation": "The correct answer is quarter to six."
         },
         {
@@ -860,7 +860,7 @@
           ],
           "answer": "two o’clock",
           "visual": "🕑",
-          "visual_caption": "2:00",
+          "visual_caption": "",
           "explanation": "The correct answer is two o’clock."
         },
         {
@@ -873,7 +873,7 @@
           ],
           "answer": "quarter past ten",
           "visual": "🕙",
-          "visual_caption": "10:15",
+          "visual_caption": "",
           "explanation": "The correct answer is quarter past ten."
         },
         {
@@ -886,7 +886,7 @@
           ],
           "answer": "half past eight",
           "visual": "🕣",
-          "visual_caption": "8:30",
+          "visual_caption": "",
           "explanation": "The correct answer is half past eight."
         },
         {
@@ -899,7 +899,7 @@
           ],
           "answer": "quarter to seven",
           "visual": "🕖",
-          "visual_caption": "6:45",
+          "visual_caption": "",
           "explanation": "The correct answer is quarter to seven."
         },
         {
@@ -912,7 +912,7 @@
             "3 o'clock"
           ],
           "visual": "🕒",
-          "visual_caption": "3:00",
+          "visual_caption": "",
           "explanation": "The correct answer is three o’clock."
         },
         {
@@ -925,7 +925,7 @@
             "6 o'clock"
           ],
           "visual": "🕕",
-          "visual_caption": "6:00",
+          "visual_caption": "",
           "explanation": "The correct answer is six o’clock."
         },
         {
@@ -938,7 +938,7 @@
             "9 o'clock"
           ],
           "visual": "🕘",
-          "visual_caption": "9:00",
+          "visual_caption": "",
           "explanation": "The correct answer is nine o’clock."
         },
         {
@@ -949,7 +949,7 @@
             "quarter past four"
           ],
           "visual": "🕓",
-          "visual_caption": "4:15",
+          "visual_caption": "",
           "explanation": "The correct answer is quarter past four."
         },
         {
@@ -960,7 +960,7 @@
             "half past seven"
           ],
           "visual": "🕢",
-          "visual_caption": "7:30",
+          "visual_caption": "",
           "explanation": "The correct answer is half past seven."
         },
         {
@@ -971,7 +971,7 @@
             "quarter to six"
           ],
           "visual": "🕕",
-          "visual_caption": "5:45",
+          "visual_caption": "",
           "explanation": "The correct answer is quarter to six."
         },
         {
@@ -982,7 +982,7 @@
             "two"
           ],
           "visual": "🕝",
-          "visual_caption": "2:30",
+          "visual_caption": "",
           "explanation": "The correct answer is two."
         },
         {
@@ -993,7 +993,7 @@
             "eleven"
           ],
           "visual": "🕚",
-          "visual_caption": "11:15",
+          "visual_caption": "",
           "explanation": "The correct answer is eleven."
         },
         {
@@ -1004,7 +1004,7 @@
             "nine"
           ],
           "visual": "🕘",
-          "visual_caption": "8:45",
+          "visual_caption": "",
           "explanation": "The correct answer is nine."
         },
         {
@@ -1015,7 +1015,7 @@
             "half past one"
           ],
           "visual": "🏫 🕜",
-          "visual_caption": "1:30 — half past one",
+          "visual_caption": "",
           "explanation": "The correct answer is half past one."
         }
       ]
@@ -1035,7 +1035,7 @@
           ],
           "answer": "kite",
           "visual": "🪁",
-          "visual_caption": "A kite",
+          "visual_caption": "",
           "explanation": "The correct answer is kite."
         },
         {
@@ -1048,7 +1048,7 @@
           ],
           "answer": "video games",
           "visual": "🎮",
-          "visual_caption": "Video games",
+          "visual_caption": "",
           "explanation": "The correct answer is video games."
         },
         {
@@ -1061,7 +1061,7 @@
           ],
           "answer": "board games",
           "visual": "🎲♟️",
-          "visual_caption": "Board games",
+          "visual_caption": "",
           "explanation": "The correct answer is board games."
         },
         {
@@ -1074,7 +1074,7 @@
           ],
           "answer": "toy cars",
           "visual": "🚗🚙",
-          "visual_caption": "Small toy vehicles",
+          "visual_caption": "",
           "explanation": "The correct answer is toy cars."
         },
         {
@@ -1087,7 +1087,7 @@
           ],
           "answer": "comic books",
           "visual": "📚💥",
-          "visual_caption": "Comic books",
+          "visual_caption": "",
           "explanation": "The correct answer is comic books."
         },
         {
@@ -1100,7 +1100,7 @@
           ],
           "answer": "yo-yo",
           "visual": "🪀",
-          "visual_caption": "A yo-yo",
+          "visual_caption": "",
           "explanation": "The correct answer is yo-yo."
         },
         {
@@ -1113,7 +1113,7 @@
           ],
           "answer": "balloons",
           "visual": "🎈🎈",
-          "visual_caption": "Balloons",
+          "visual_caption": "",
           "explanation": "The correct answer is balloons."
         },
         {
@@ -1126,7 +1126,7 @@
           ],
           "answer": "rocket",
           "visual": "🚀",
-          "visual_caption": "A rocket",
+          "visual_caption": "",
           "explanation": "The correct answer is rocket."
         },
         {
@@ -1139,7 +1139,7 @@
           ],
           "answer": "kite",
           "visual": "👦 🏬 🪁",
-          "visual_caption": "Ben wants a flying toy",
+          "visual_caption": "",
           "explanation": "A kite flies in the wind."
         },
         {
@@ -1152,7 +1152,7 @@
           ],
           "answer": "board games",
           "visual": "👧 🎲 ♟️",
-          "visual_caption": "A game with a board and pieces",
+          "visual_caption": "",
           "explanation": "She chooses board games."
         },
         {
@@ -1163,7 +1163,7 @@
             "kite"
           ],
           "visual": "🪁",
-          "visual_caption": "A kite",
+          "visual_caption": "",
           "explanation": "The correct answer is kite."
         },
         {
@@ -1175,7 +1175,7 @@
             "video game"
           ],
           "visual": "🎮",
-          "visual_caption": "Video games",
+          "visual_caption": "",
           "explanation": "The correct answer is video games."
         },
         {
@@ -1187,7 +1187,7 @@
             "board game"
           ],
           "visual": "🎲♟️",
-          "visual_caption": "Board games",
+          "visual_caption": "",
           "explanation": "The correct answer is board games."
         },
         {
@@ -1199,7 +1199,7 @@
             "toy car"
           ],
           "visual": "🚗🚙",
-          "visual_caption": "Toy cars",
+          "visual_caption": "",
           "explanation": "The correct answer is toy cars."
         },
         {
@@ -1211,7 +1211,7 @@
             "comic book"
           ],
           "visual": "📚💥",
-          "visual_caption": "Comic books",
+          "visual_caption": "",
           "explanation": "The correct answer is comic books."
         },
         {
@@ -1224,7 +1224,7 @@
             "yo-yo"
           ],
           "visual": "🪀",
-          "visual_caption": "Yo-yos",
+          "visual_caption": "",
           "explanation": "The correct answer is yo-yos."
         },
         {
@@ -1236,7 +1236,7 @@
             "balloon"
           ],
           "visual": "🎈🎈",
-          "visual_caption": "Balloons",
+          "visual_caption": "",
           "explanation": "The correct answer is balloons."
         },
         {
@@ -1248,7 +1248,7 @@
             "rocket"
           ],
           "visual": "🚀",
-          "visual_caption": "Rockets",
+          "visual_caption": "",
           "explanation": "The correct answer is rockets."
         },
         {
@@ -1260,7 +1260,7 @@
             "balloon"
           ],
           "visual": "🎂🎈🎈",
-          "visual_caption": "Colorful things at a party",
+          "visual_caption": "",
           "explanation": "The correct answer is balloons."
         },
         {
@@ -1272,7 +1272,7 @@
             "toy cars"
           ],
           "visual": "🚗",
-          "visual_caption": "A toy with four wheels",
+          "visual_caption": "",
           "explanation": "The correct answer is toy car."
         }
       ]
@@ -1292,7 +1292,7 @@
           ],
           "answer": "pot",
           "visual": "🍲",
-          "visual_caption": "A cooking pot",
+          "visual_caption": "",
           "explanation": "The correct answer is pot."
         },
         {
@@ -1305,7 +1305,7 @@
           ],
           "answer": "fox",
           "visual": "🦊",
-          "visual_caption": "Fox",
+          "visual_caption": "",
           "explanation": "The correct answer is fox."
         },
         {
@@ -1318,7 +1318,7 @@
           ],
           "answer": "clock",
           "visual": "⏰",
-          "visual_caption": "A clock",
+          "visual_caption": "",
           "explanation": "The correct answer is clock."
         },
         {
@@ -1331,7 +1331,7 @@
           ],
           "answer": "rock",
           "visual": "🪨",
-          "visual_caption": "Rock means batu",
+          "visual_caption": "",
           "explanation": "The correct answer is rock."
         },
         {
@@ -1344,7 +1344,7 @@
           ],
           "answer": "monkey",
           "visual": "🐒",
-          "visual_caption": "Monkey",
+          "visual_caption": "",
           "explanation": "The correct answer is monkey."
         },
         {
@@ -1357,7 +1357,7 @@
           ],
           "answer": "notebook",
           "visual": "📓",
-          "visual_caption": "Notebook",
+          "visual_caption": "",
           "explanation": "The correct answer is notebook."
         },
         {
@@ -1370,7 +1370,7 @@
           ],
           "answer": "octopus",
           "visual": "🐙",
-          "visual_caption": "Octopus",
+          "visual_caption": "",
           "explanation": "The correct answer is octopus."
         },
         {
@@ -1383,7 +1383,7 @@
           ],
           "answer": "parrot",
           "visual": "🦜",
-          "visual_caption": "Parrot",
+          "visual_caption": "",
           "explanation": "The correct answer is parrot."
         },
         {
@@ -1396,7 +1396,7 @@
           ],
           "answer": "umbrella",
           "visual": "☂️",
-          "visual_caption": "Umbrella means payung",
+          "visual_caption": "",
           "explanation": "The correct answer is umbrella."
         },
         {
@@ -1409,7 +1409,7 @@
           ],
           "answer": "pink",
           "visual": "🩷",
-          "visual_caption": "Pink is a color",
+          "visual_caption": "",
           "explanation": "The correct answer is pink."
         },
         {
@@ -1420,7 +1420,7 @@
             "cat"
           ],
           "visual": "🐈",
-          "visual_caption": "Cat",
+          "visual_caption": "",
           "explanation": "The correct answer is cat."
         },
         {
@@ -1431,7 +1431,7 @@
             "hat"
           ],
           "visual": "🎩",
-          "visual_caption": "Hat",
+          "visual_caption": "",
           "explanation": "The correct answer is hat."
         },
         {
@@ -1442,7 +1442,7 @@
             "can"
           ],
           "visual": "🥫",
-          "visual_caption": "Can",
+          "visual_caption": "",
           "explanation": "The correct answer is can."
         },
         {
@@ -1453,7 +1453,7 @@
             "van"
           ],
           "visual": "🚐",
-          "visual_caption": "Van",
+          "visual_caption": "",
           "explanation": "The correct answer is van."
         },
         {
@@ -1464,7 +1464,7 @@
             "sad"
           ],
           "visual": "😔",
-          "visual_caption": "Sad",
+          "visual_caption": "",
           "explanation": "The correct answer is sad."
         },
         {
@@ -1475,7 +1475,7 @@
             "dad"
           ],
           "visual": "👨",
-          "visual_caption": "Dad",
+          "visual_caption": "",
           "explanation": "The correct answer is dad."
         },
         {
@@ -1486,7 +1486,7 @@
             "rabbit"
           ],
           "visual": "🐇",
-          "visual_caption": "Rabbit means kelinci",
+          "visual_caption": "",
           "explanation": "The correct answer is rabbit."
         },
         {
@@ -1497,7 +1497,7 @@
             "snake"
           ],
           "visual": "🐍",
-          "visual_caption": "Snake means ular",
+          "visual_caption": "",
           "explanation": "The correct answer is snake."
         },
         {
@@ -1508,7 +1508,7 @@
             "clock"
           ],
           "visual": "⏰",
-          "visual_caption": "The missing letters are oc",
+          "visual_caption": "",
           "explanation": "The correct answer is clock."
         },
         {
@@ -1520,7 +1520,7 @@
             "sock"
           ],
           "visual": "🧦",
-          "visual_caption": "Socks means kaus kaki",
+          "visual_caption": "",
           "explanation": "The correct answer is socks."
         }
       ]
@@ -1537,7 +1537,7 @@
       ],
       "answer": "kite",
       "visual": "🪁",
-      "visual_caption": "A kite",
+      "visual_caption": "",
       "explanation": "The correct answer is kite.",
       "chapter": "Unit 5 • In a Toy Store"
     },
@@ -1551,7 +1551,7 @@
       ],
       "answer": "sunny",
       "visual": "☀️ 🌤️",
-      "visual_caption": "The sun is shining",
+      "visual_caption": "",
       "explanation": "The correct answer is sunny.",
       "chapter": "Unit 3 • Weather and Seasons"
     },
@@ -1565,7 +1565,7 @@
         "3 o'clock"
       ],
       "visual": "🕒",
-      "visual_caption": "3:00",
+      "visual_caption": "",
       "explanation": "The correct answer is three o’clock.",
       "chapter": "Unit 4 • Telling Time"
     },
@@ -1577,7 +1577,7 @@
         "hat"
       ],
       "visual": "🎩",
-      "visual_caption": "Hat",
+      "visual_caption": "",
       "explanation": "The correct answer is hat.",
       "chapter": "Vocabulary Tambahan • Phonics Review"
     },
@@ -1591,7 +1591,7 @@
         "in the bedroom"
       ],
       "visual": "🛏️",
-      "visual_caption": "Sleeping room",
+      "visual_caption": "",
       "explanation": "The correct answer is bedroom.",
       "chapter": "Unit 2 • Our House"
     },
@@ -1605,7 +1605,7 @@
       ],
       "answer": "clock",
       "visual": "⏰",
-      "visual_caption": "A clock",
+      "visual_caption": "",
       "explanation": "The correct answer is clock.",
       "chapter": "Vocabulary Tambahan • Phonics Review"
     },
@@ -1618,7 +1618,7 @@
         "video game"
       ],
       "visual": "🎮",
-      "visual_caption": "Video games",
+      "visual_caption": "",
       "explanation": "The correct answer is video games.",
       "chapter": "Unit 5 • In a Toy Store"
     },
@@ -1632,7 +1632,7 @@
         "in the kitchen"
       ],
       "visual": "🍳",
-      "visual_caption": "Cooking room",
+      "visual_caption": "",
       "explanation": "The correct answer is kitchen.",
       "chapter": "Unit 2 • Our House"
     },
@@ -1646,7 +1646,7 @@
       ],
       "answer": "angry",
       "visual": "😠",
-      "visual_caption": "An angry face",
+      "visual_caption": "",
       "explanation": "The face shows anger.",
       "chapter": "Unit 1 • Feelings"
     },
@@ -1660,7 +1660,7 @@
       ],
       "answer": "windy",
       "visual": "🌳🍃💨",
-      "visual_caption": "Leaves are blown by the wind",
+      "visual_caption": "",
       "explanation": "The correct answer is windy.",
       "chapter": "Unit 3 • Weather and Seasons"
     },
@@ -1674,7 +1674,7 @@
       ],
       "answer": "happy",
       "visual": "😀",
-      "visual_caption": "A big smile",
+      "visual_caption": "",
       "explanation": "A smiling face shows happy.",
       "chapter": "Unit 1 • Feelings"
     },
@@ -1687,7 +1687,7 @@
         "glad"
       ],
       "visual": "😊",
-      "visual_caption": "A smiling face",
+      "visual_caption": "",
       "explanation": "The correct answer is happy.",
       "chapter": "Unit 1 • Feelings"
     },
@@ -1699,7 +1699,7 @@
         "cloudy"
       ],
       "visual": "☁️☁️",
-      "visual_caption": "Clouds in the sky",
+      "visual_caption": "",
       "explanation": "The correct answer is cloudy.",
       "chapter": "Unit 3 • Weather and Seasons"
     },
@@ -1713,7 +1713,7 @@
       ],
       "answer": "fox",
       "visual": "🦊",
-      "visual_caption": "Fox",
+      "visual_caption": "",
       "explanation": "The correct answer is fox.",
       "chapter": "Vocabulary Tambahan • Phonics Review"
     },
@@ -1727,7 +1727,7 @@
       ],
       "answer": "cloudy",
       "visual": "☁️ ☁️",
-      "visual_caption": "Clouds cover the sky",
+      "visual_caption": "",
       "explanation": "The correct answer is cloudy.",
       "chapter": "Unit 3 • Weather and Seasons"
     },
@@ -1741,7 +1741,7 @@
       ],
       "answer": "in the bathroom",
       "visual": "🪥 🚿",
-      "visual_caption": "Toothbrush and sink",
+      "visual_caption": "",
       "explanation": "We brush our teeth in the bathroom.",
       "chapter": "Unit 2 • Our House"
     },
@@ -1755,7 +1755,7 @@
       ],
       "answer": "pot",
       "visual": "🍲",
-      "visual_caption": "A cooking pot",
+      "visual_caption": "",
       "explanation": "The correct answer is pot.",
       "chapter": "Vocabulary Tambahan • Phonics Review"
     },
@@ -1769,7 +1769,7 @@
       ],
       "answer": "in the kitchen",
       "visual": "🍳 🥘",
-      "visual_caption": "Cooking place",
+      "visual_caption": "",
       "explanation": "We cook in the kitchen.",
       "chapter": "Unit 2 • Our House"
     },
@@ -1783,7 +1783,7 @@
       ],
       "answer": "six o’clock",
       "visual": "🕕",
-      "visual_caption": "6:00",
+      "visual_caption": "",
       "explanation": "The correct answer is six o’clock.",
       "chapter": "Unit 4 • Telling Time"
     },
@@ -1797,7 +1797,7 @@
       ],
       "answer": "board games",
       "visual": "🎲♟️",
-      "visual_caption": "Board games",
+      "visual_caption": "",
       "explanation": "The correct answer is board games.",
       "chapter": "Unit 5 • In a Toy Store"
     },
@@ -1811,7 +1811,7 @@
       ],
       "answer": "three o’clock",
       "visual": "🕒",
-      "visual_caption": "3:00",
+      "visual_caption": "",
       "explanation": "The correct answer is three o’clock.",
       "chapter": "Unit 4 • Telling Time"
     },
@@ -1824,7 +1824,7 @@
         "unhappy"
       ],
       "visual": "😢",
-      "visual_caption": "A crying face",
+      "visual_caption": "",
       "explanation": "The correct answer is sad.",
       "chapter": "Unit 1 • Feelings"
     },
@@ -1838,7 +1838,7 @@
       ],
       "answer": "sleepy",
       "visual": "🥱",
-      "visual_caption": "Yawning and sleepy",
+      "visual_caption": "",
       "explanation": "A yawn can show that someone is sleepy.",
       "chapter": "Unit 1 • Feelings"
     },
@@ -1852,7 +1852,7 @@
       ],
       "answer": "nine o’clock",
       "visual": "🕘",
-      "visual_caption": "9:00",
+      "visual_caption": "",
       "explanation": "The correct answer is nine o’clock.",
       "chapter": "Unit 4 • Telling Time"
     },
@@ -1866,7 +1866,7 @@
         "6 o'clock"
       ],
       "visual": "🕕",
-      "visual_caption": "6:00",
+      "visual_caption": "",
       "explanation": "The correct answer is six o’clock.",
       "chapter": "Unit 4 • Telling Time"
     },
@@ -1878,7 +1878,7 @@
         "sunny"
       ],
       "visual": "☀️",
-      "visual_caption": "The sun is shining",
+      "visual_caption": "",
       "explanation": "The correct answer is sunny.",
       "chapter": "Unit 3 • Weather and Seasons"
     },
@@ -1890,7 +1890,7 @@
         "cat"
       ],
       "visual": "🐈",
-      "visual_caption": "Cat",
+      "visual_caption": "",
       "explanation": "The correct answer is cat.",
       "chapter": "Vocabulary Tambahan • Phonics Review"
     },
@@ -1904,7 +1904,7 @@
       ],
       "answer": "video games",
       "visual": "🎮",
-      "visual_caption": "Video games",
+      "visual_caption": "",
       "explanation": "The correct answer is video games.",
       "chapter": "Unit 5 • In a Toy Store"
     },
@@ -1918,7 +1918,7 @@
       ],
       "answer": "in the bedroom",
       "visual": "🛏️ 🌙",
-      "visual_caption": "A bed in the bedroom",
+      "visual_caption": "",
       "explanation": "We sleep in the bedroom.",
       "chapter": "Unit 2 • Our House"
     },
@@ -1930,7 +1930,7 @@
         "kite"
       ],
       "visual": "🪁",
-      "visual_caption": "A kite",
+      "visual_caption": "",
       "explanation": "The correct answer is kite.",
       "chapter": "Unit 5 • In a Toy Store"
     }
