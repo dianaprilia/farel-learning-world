@@ -1,840 +1,1434 @@
 {
-  "id": "arab",
-  "name": "Bahasa Arab",
-  "emoji": "🌙",
+  "subject": "Bahasa Arab",
+  "semester": "Semester 1",
+  "grade": "Kelas 2 SD",
   "chapters": [
     {
-      "title": "Bab I • Kosakata Hobiku",
-      "material": "Kosakata hobi yang dapat dipelajari: القِرَاءَةُ (membaca), الكِتَابَةُ (menulis), الرِّيَاضَةُ (olahraga), الرَّسْمُ (menggambar), السِّبَاحَةُ (berenang). Ucapkan kosakata perlahan dan cocokkan dengan artinya.",
-      "example": "الرَّسْمُ artinya menggambar. السِّبَاحَةُ artinya berenang.",
+      "title": "BAB 1 • Kosakata Hobiku",
+      "material": "Kosakata hobi sesuai bahan belajar yang dikirim: membaca, berenang, melukis, bernyanyi, memasak, sepak bola, menari, memotret, dan bulu tangkis. هَوَايَتِي (Hiwāyatī) berarti hobiku.\n\nDAFTAR KOSAKATA:\n🎯 هَوَايَتِي — Hiwāyatī — Hobiku\n📖 قِرَاءَةٌ — Qirā'ah — Membaca\n🏊 سِبَاحَةٌ — Sibāḥah — Berenang\n🎨 الرَّسْمُ — Ar-rasmu — Melukis\n🎤 الْغِنَاءُ — Al-ghinā'u — Bernyanyi\n🍳 الطَّبْخُ — Aṭ-ṭabkhu — Memasak\n⚽ كُرَةُ الْقَدَمِ — Kuratul-qadami — Sepak bola\n💃 الرَّقْصُ — Ar-raqṣu — Menari\n📷 التَّصْوِيرُ — At-taṣwīru — Memotret\n🏸 كُرَةُ الرِّيشَةِ — Kurat ar-rīsyah — Bulu tangkis",
+      "example": "📖 قِرَاءَةٌ — Qirā'ah — Membaca\n🏊 سِبَاحَةٌ — Sibāḥah — Berenang\n🎨 الرَّسْمُ — Ar-rasmu — Melukis",
+      "vocabulary": [
+        {
+          "arabic": "هَوَايَتِي",
+          "latin": "Hiwāyatī",
+          "meaning": "Hobiku",
+          "visual": "🎯"
+        },
+        {
+          "arabic": "قِرَاءَةٌ",
+          "latin": "Qirā'ah",
+          "meaning": "Membaca",
+          "visual": "📖"
+        },
+        {
+          "arabic": "سِبَاحَةٌ",
+          "latin": "Sibāḥah",
+          "meaning": "Berenang",
+          "visual": "🏊"
+        },
+        {
+          "arabic": "الرَّسْمُ",
+          "latin": "Ar-rasmu",
+          "meaning": "Melukis",
+          "visual": "🎨"
+        },
+        {
+          "arabic": "الْغِنَاءُ",
+          "latin": "Al-ghinā'u",
+          "meaning": "Bernyanyi",
+          "visual": "🎤"
+        },
+        {
+          "arabic": "الطَّبْخُ",
+          "latin": "Aṭ-ṭabkhu",
+          "meaning": "Memasak",
+          "visual": "🍳"
+        },
+        {
+          "arabic": "كُرَةُ الْقَدَمِ",
+          "latin": "Kuratul-qadami",
+          "meaning": "Sepak bola",
+          "visual": "⚽"
+        },
+        {
+          "arabic": "الرَّقْصُ",
+          "latin": "Ar-raqṣu",
+          "meaning": "Menari",
+          "visual": "💃"
+        },
+        {
+          "arabic": "التَّصْوِيرُ",
+          "latin": "At-taṣwīru",
+          "meaning": "Memotret",
+          "visual": "📷"
+        },
+        {
+          "arabic": "كُرَةُ الرِّيشَةِ",
+          "latin": "Kurat ar-rīsyah",
+          "meaning": "Bulu tangkis",
+          "visual": "🏸"
+        }
+      ],
       "question_bank": [
         {
           "type": "mc",
-          "question": "Bacalah dengan teliti, lalu jawab: الرَّسْمُ artinya ...",
-          "answer": "menggambar",
+          "question": "Perhatikan gambar. Apa bahasa Arab dari hobiku?",
           "options": [
-            "membaca",
-            "menggambar",
-            "berenang"
+            "الْغِنَاءُ",
+            "سِبَاحَةٌ",
+            "هَوَايَتِي"
           ],
-          "explanation": "Ingat kembali materi Bab I • Kosakata Hobiku. Jawaban yang tepat adalah: menggambar."
+          "answer": "هَوَايَتِي",
+          "visual": "🎯",
+          "visual_caption": "",
+          "explanation": "Jawaban yang tepat: هَوَايَتِي."
         },
         {
           "type": "mc",
-          "question": "Pilih jawaban yang paling tepat: القِرَاءَةُ artinya ...",
-          "answer": "membaca",
+          "question": "Perhatikan gambar. Apa bahasa Arab dari membaca?",
           "options": [
-            "membaca",
-            "menggambar",
-            "berlari"
+            "الرَّسْمُ",
+            "قِرَاءَةٌ",
+            "الطَّبْخُ"
           ],
-          "explanation": "Ingat kembali materi Bab I • Kosakata Hobiku. Jawaban yang tepat adalah: membaca."
+          "answer": "قِرَاءَةٌ",
+          "visual": "📖",
+          "visual_caption": "",
+          "explanation": "Jawaban yang tepat: قِرَاءَةٌ."
         },
         {
           "type": "mc",
-          "question": "Untuk menguji pemahamanmu, السِّبَاحَةُ artinya ...",
-          "answer": "berenang",
+          "question": "Perhatikan gambar. Apa bahasa Arab dari berenang?",
           "options": [
-            "menulis",
-            "olahraga",
-            "berenang"
+            "كُرَةُ الْقَدَمِ",
+            "الْغِنَاءُ",
+            "سِبَاحَةٌ"
           ],
-          "explanation": "Ingat kembali materi Bab I • Kosakata Hobiku. Jawaban yang tepat adalah: berenang."
-        },
-        {
-          "type": "fill",
-          "question": "Jawablah tanpa melihat catatan: الرَّسْمُ artinya ...",
-          "answer": "menggambar",
-          "explanation": "Jawaban yang tepat: menggambar. Pelajari kembali bagian Bab I • Kosakata Hobiku."
-        },
-        {
-          "type": "fill",
-          "question": "Tuliskan jawaban singkat untuk pertanyaan berikut: القِرَاءَةُ artinya ...",
-          "answer": "membaca",
-          "explanation": "Jawaban yang tepat: membaca. Pelajari kembali bagian Bab I • Kosakata Hobiku."
-        },
-        {
-          "type": "fill",
-          "question": "Isilah dengan jawaban yang tepat: الرَّسْمُ artinya ...",
-          "answer": "menggambar",
-          "explanation": "Jawaban yang tepat: menggambar. Pelajari kembali bagian Bab I • Kosakata Hobiku."
+          "answer": "سِبَاحَةٌ",
+          "visual": "🏊",
+          "visual_caption": "",
+          "explanation": "Jawaban yang tepat: سِبَاحَةٌ."
         },
         {
           "type": "mc",
-          "question": "Perhatikan materi pada bab ini. الرَّسْمُ artinya ...",
-          "answer": "menggambar",
+          "question": "Perhatikan gambar. Apa bahasa Arab dari melukis?",
           "options": [
-            "membaca",
-            "menggambar",
-            "berenang"
+            "الرَّسْمُ",
+            "الطَّبْخُ",
+            "الرَّقْصُ"
           ],
-          "explanation": "Ingat kembali materi Bab I • Kosakata Hobiku. Jawaban yang tepat adalah: menggambar."
-        },
-        {
-          "type": "fill",
-          "question": "Tulis istilah atau jawaban yang paling tepat: القِرَاءَةُ artinya ...",
-          "answer": "membaca",
-          "explanation": "Jawaban yang tepat: membaca. Pelajari kembali bagian Bab I • Kosakata Hobiku."
-        },
-        {
-          "type": "fill",
-          "question": "Isilah dengan jawaban yang tepat: السِّبَاحَةُ artinya ...",
-          "answer": "berenang",
-          "explanation": "Jawaban yang tepat: berenang. Pelajari kembali bagian Bab I • Kosakata Hobiku."
+          "answer": "الرَّسْمُ",
+          "visual": "🎨",
+          "visual_caption": "",
+          "explanation": "Jawaban yang tepat: الرَّسْمُ."
         },
         {
           "type": "mc",
-          "question": "Perhatikan materi pada bab ini. السِّبَاحَةُ artinya ...",
-          "answer": "berenang",
+          "question": "Perhatikan gambar. Apa bahasa Arab dari bernyanyi?",
           "options": [
-            "menulis",
-            "olahraga",
-            "berenang"
+            "كُرَةُ الْقَدَمِ",
+            "التَّصْوِيرُ",
+            "الْغِنَاءُ"
           ],
-          "explanation": "Ingat kembali materi Bab I • Kosakata Hobiku. Jawaban yang tepat adalah: berenang."
+          "answer": "الْغِنَاءُ",
+          "visual": "🎤",
+          "visual_caption": "",
+          "explanation": "Jawaban yang tepat: الْغِنَاءُ."
         },
         {
           "type": "mc",
-          "question": "Bacalah dengan teliti, lalu jawab: القِرَاءَةُ artinya ...",
-          "answer": "membaca",
+          "question": "Perhatikan gambar. Apa bahasa Arab dari memasak?",
           "options": [
-            "membaca",
-            "menggambar",
-            "berlari"
+            "الطَّبْخُ",
+            "الرَّقْصُ",
+            "كُرَةُ الرِّيشَةِ"
           ],
-          "explanation": "Ingat kembali materi Bab I • Kosakata Hobiku. Jawaban yang tepat adalah: membaca."
-        },
-        {
-          "type": "fill",
-          "question": "Lengkapi jawaban berdasarkan materi: القِرَاءَةُ artinya ...",
-          "answer": "membaca",
-          "explanation": "Jawaban yang tepat: membaca. Pelajari kembali bagian Bab I • Kosakata Hobiku."
-        },
-        {
-          "type": "fill",
-          "question": "Tuliskan jawaban singkat untuk pertanyaan berikut: السِّبَاحَةُ artinya ...",
-          "answer": "berenang",
-          "explanation": "Jawaban yang tepat: berenang. Pelajari kembali bagian Bab I • Kosakata Hobiku."
-        },
-        {
-          "type": "fill",
-          "question": "Lengkapi jawaban berdasarkan materi: الرَّسْمُ artinya ...",
-          "answer": "menggambar",
-          "explanation": "Jawaban yang tepat: menggambar. Pelajari kembali bagian Bab I • Kosakata Hobiku."
+          "answer": "الطَّبْخُ",
+          "visual": "🍳",
+          "visual_caption": "",
+          "explanation": "Jawaban yang tepat: الطَّبْخُ."
         },
         {
           "type": "mc",
-          "question": "Manakah jawaban yang benar untuk soal berikut? الرَّسْمُ artinya ...",
-          "answer": "menggambar",
+          "question": "Perhatikan gambar. Apa bahasa Arab dari sepak bola?",
           "options": [
-            "membaca",
-            "menggambar",
-            "berenang"
+            "كُرَةُ الْقَدَمِ",
+            "التَّصْوِيرُ",
+            "هَوَايَتِي"
           ],
-          "explanation": "Ingat kembali materi Bab I • Kosakata Hobiku. Jawaban yang tepat adalah: menggambar."
+          "answer": "كُرَةُ الْقَدَمِ",
+          "visual": "⚽",
+          "visual_caption": "",
+          "explanation": "Jawaban yang tepat: كُرَةُ الْقَدَمِ."
         },
         {
           "type": "mc",
-          "question": "Manakah jawaban yang benar untuk soal berikut? السِّبَاحَةُ artinya ...",
-          "answer": "berenang",
+          "question": "Perhatikan gambar. Apa bahasa Arab dari menari?",
           "options": [
-            "menulis",
-            "olahraga",
-            "berenang"
+            "قِرَاءَةٌ",
+            "كُرَةُ الرِّيشَةِ",
+            "الرَّقْصُ"
           ],
-          "explanation": "Ingat kembali materi Bab I • Kosakata Hobiku. Jawaban yang tepat adalah: berenang."
+          "answer": "الرَّقْصُ",
+          "visual": "💃",
+          "visual_caption": "",
+          "explanation": "Jawaban yang tepat: الرَّقْصُ."
+        },
+        {
+          "type": "mc",
+          "question": "Perhatikan gambar. Apa bahasa Arab dari memotret?",
+          "options": [
+            "هَوَايَتِي",
+            "سِبَاحَةٌ",
+            "التَّصْوِيرُ"
+          ],
+          "answer": "التَّصْوِيرُ",
+          "visual": "📷",
+          "visual_caption": "",
+          "explanation": "Jawaban yang tepat: التَّصْوِيرُ."
+        },
+        {
+          "type": "mc",
+          "question": "Perhatikan gambar. Apa bahasa Arab dari bulu tangkis?",
+          "options": [
+            "الرَّسْمُ",
+            "كُرَةُ الرِّيشَةِ",
+            "قِرَاءَةٌ"
+          ],
+          "answer": "كُرَةُ الرِّيشَةِ",
+          "visual": "🏸",
+          "visual_caption": "",
+          "explanation": "Jawaban yang tepat: كُرَةُ الرِّيشَةِ."
         },
         {
           "type": "fill",
-          "question": "Jawablah tanpa melihat catatan: السِّبَاحَةُ artinya ...",
-          "answer": "berenang",
-          "explanation": "Jawaban yang tepat: berenang. Pelajari kembali bagian Bab I • Kosakata Hobiku."
+          "question": "Tuliskan kosakata bahasa Arab untuk hobiku.",
+          "answer": "هَوَايَتِي",
+          "accepted_answers": [
+            "هَوَايَتِي",
+            "Hiwāyatī",
+            "hiwāyatī"
+          ],
+          "visual": "🎯",
+          "visual_caption": "",
+          "explanation": "Jawaban yang tepat: هَوَايَتِي."
         },
         {
           "type": "fill",
-          "question": "Tulis istilah atau jawaban yang paling tepat: السِّبَاحَةُ artinya ...",
-          "answer": "berenang",
-          "explanation": "Jawaban yang tepat: berenang. Pelajari kembali bagian Bab I • Kosakata Hobiku."
+          "question": "Tuliskan kosakata bahasa Arab untuk membaca.",
+          "answer": "قِرَاءَةٌ",
+          "accepted_answers": [
+            "قِرَاءَةٌ",
+            "Qirā'ah",
+            "qirā'ah"
+          ],
+          "visual": "📖",
+          "visual_caption": "",
+          "explanation": "Jawaban yang tepat: قِرَاءَةٌ."
         },
         {
-          "type": "mc",
-          "question": "Pilih jawaban yang paling tepat: الرَّسْمُ artinya ...",
-          "answer": "menggambar",
-          "options": [
-            "membaca",
-            "menggambar",
-            "berenang"
+          "type": "fill",
+          "question": "Tuliskan kosakata bahasa Arab untuk berenang.",
+          "answer": "سِبَاحَةٌ",
+          "accepted_answers": [
+            "سِبَاحَةٌ",
+            "Sibāḥah",
+            "sibāḥah"
           ],
-          "explanation": "Ingat kembali materi Bab I • Kosakata Hobiku. Jawaban yang tepat adalah: menggambar."
+          "visual": "🏊",
+          "visual_caption": "",
+          "explanation": "Jawaban yang tepat: سِبَاحَةٌ."
         },
         {
-          "type": "mc",
-          "question": "Untuk menguji pemahamanmu, القِرَاءَةُ artinya ...",
-          "answer": "membaca",
-          "options": [
-            "membaca",
-            "menggambar",
-            "berlari"
+          "type": "fill",
+          "question": "Tuliskan kosakata bahasa Arab untuk melukis.",
+          "answer": "الرَّسْمُ",
+          "accepted_answers": [
+            "الرَّسْمُ",
+            "Ar-rasmu",
+            "ar-rasmu"
           ],
-          "explanation": "Ingat kembali materi Bab I • Kosakata Hobiku. Jawaban yang tepat adalah: membaca."
+          "visual": "🎨",
+          "visual_caption": "",
+          "explanation": "Jawaban yang tepat: الرَّسْمُ."
+        },
+        {
+          "type": "fill",
+          "question": "Tuliskan kosakata bahasa Arab untuk bernyanyi.",
+          "answer": "الْغِنَاءُ",
+          "accepted_answers": [
+            "الْغِنَاءُ",
+            "Al-ghinā'u",
+            "al-ghinā'u"
+          ],
+          "visual": "🎤",
+          "visual_caption": "",
+          "explanation": "Jawaban yang tepat: الْغِنَاءُ."
+        },
+        {
+          "type": "fill",
+          "question": "Tuliskan kosakata bahasa Arab untuk memasak.",
+          "answer": "الطَّبْخُ",
+          "accepted_answers": [
+            "الطَّبْخُ",
+            "Aṭ-ṭabkhu",
+            "aṭ-ṭabkhu"
+          ],
+          "visual": "🍳",
+          "visual_caption": "",
+          "explanation": "Jawaban yang tepat: الطَّبْخُ."
+        },
+        {
+          "type": "fill",
+          "question": "Tuliskan kosakata bahasa Arab untuk sepak bola.",
+          "answer": "كُرَةُ الْقَدَمِ",
+          "accepted_answers": [
+            "كُرَةُ الْقَدَمِ",
+            "Kuratul-qadami",
+            "kuratul-qadami"
+          ],
+          "visual": "⚽",
+          "visual_caption": "",
+          "explanation": "Jawaban yang tepat: كُرَةُ الْقَدَمِ."
+        },
+        {
+          "type": "fill",
+          "question": "Tuliskan kosakata bahasa Arab untuk menari.",
+          "answer": "الرَّقْصُ",
+          "accepted_answers": [
+            "الرَّقْصُ",
+            "Ar-raqṣu",
+            "ar-raqṣu"
+          ],
+          "visual": "💃",
+          "visual_caption": "",
+          "explanation": "Jawaban yang tepat: الرَّقْصُ."
+        },
+        {
+          "type": "fill",
+          "question": "Tuliskan kosakata bahasa Arab untuk memotret.",
+          "answer": "التَّصْوِيرُ",
+          "accepted_answers": [
+            "التَّصْوِيرُ",
+            "At-taṣwīru",
+            "at-taṣwīru"
+          ],
+          "visual": "📷",
+          "visual_caption": "",
+          "explanation": "Jawaban yang tepat: التَّصْوِيرُ."
+        },
+        {
+          "type": "fill",
+          "question": "Tuliskan kosakata bahasa Arab untuk bulu tangkis.",
+          "answer": "كُرَةُ الرِّيشَةِ",
+          "accepted_answers": [
+            "كُرَةُ الرِّيشَةِ",
+            "Kurat ar-rīsyah",
+            "kurat ar-rīsyah"
+          ],
+          "visual": "🏸",
+          "visual_caption": "",
+          "explanation": "Jawaban yang tepat: كُرَةُ الرِّيشَةِ."
         }
       ]
     },
     {
-      "title": "Bab 2 • Kosakata Buah-buahan",
-      "material": "Kosakata buah: تُفَّاحٌ (apel), مَوْزٌ (pisang), بُرْتُقَالٌ (jeruk), عِنَبٌ (anggur), فَرَاوِلَةٌ (stroberi). Latih membaca dan mengingat arti setiap kata.",
-      "example": "تُفَّاحٌ = apel. مَوْزٌ = pisang. بُرْتُقَالٌ = jeruk.",
+      "title": "BAB 2 • Kosakata Buah-buahan",
+      "material": "Kosakata buah-buahan sesuai gambar yang dikirim: stroberi, mangga, apel, jeruk, semangka, pisang, kurma, nanas, pepaya, alpukat, jambu biji, dan anggur.\n\nDAFTAR KOSAKATA:\n🍓 فَرَاوِلَةٌ — Farāwilah — Stroberi\n🥭 مَانْجَا — Mānjā — Mangga\n🍎 تُفَّاحٌ — Tuffāḥ — Apel\n🍊 بُرْتُقَالٌ — Burtuqāl — Jeruk\n🍉 بِطِّيخٌ — Biṭṭīkh — Semangka\n🍌 مَوْزٌ — Mauz — Pisang\n🌴 تَمْرٌ — Tamr — Kurma\n🍍 أَنَانَاسٌ — Anānās — Nanas\n🍈 بَابَايَا — Bābāyā — Pepaya\n🥑 أَفُوكَادُو — Afūkādū — Alpukat\n🍐 جَوَّافَةٌ — Jawwāfah — Jambu biji\n🍇 عِنَبٌ — 'Inab — Anggur",
+      "example": "🍓 فَرَاوِلَةٌ — Farāwilah — Stroberi\n🥭 مَانْجَا — Mānjā — Mangga\n🍎 تُفَّاحٌ — Tuffāḥ — Apel",
+      "vocabulary": [
+        {
+          "arabic": "فَرَاوِلَةٌ",
+          "latin": "Farāwilah",
+          "meaning": "Stroberi",
+          "visual": "🍓"
+        },
+        {
+          "arabic": "مَانْجَا",
+          "latin": "Mānjā",
+          "meaning": "Mangga",
+          "visual": "🥭"
+        },
+        {
+          "arabic": "تُفَّاحٌ",
+          "latin": "Tuffāḥ",
+          "meaning": "Apel",
+          "visual": "🍎"
+        },
+        {
+          "arabic": "بُرْتُقَالٌ",
+          "latin": "Burtuqāl",
+          "meaning": "Jeruk",
+          "visual": "🍊"
+        },
+        {
+          "arabic": "بِطِّيخٌ",
+          "latin": "Biṭṭīkh",
+          "meaning": "Semangka",
+          "visual": "🍉"
+        },
+        {
+          "arabic": "مَوْزٌ",
+          "latin": "Mauz",
+          "meaning": "Pisang",
+          "visual": "🍌"
+        },
+        {
+          "arabic": "تَمْرٌ",
+          "latin": "Tamr",
+          "meaning": "Kurma",
+          "visual": "🌴"
+        },
+        {
+          "arabic": "أَنَانَاسٌ",
+          "latin": "Anānās",
+          "meaning": "Nanas",
+          "visual": "🍍"
+        },
+        {
+          "arabic": "بَابَايَا",
+          "latin": "Bābāyā",
+          "meaning": "Pepaya",
+          "visual": "🍈"
+        },
+        {
+          "arabic": "أَفُوكَادُو",
+          "latin": "Afūkādū",
+          "meaning": "Alpukat",
+          "visual": "🥑"
+        },
+        {
+          "arabic": "جَوَّافَةٌ",
+          "latin": "Jawwāfah",
+          "meaning": "Jambu biji",
+          "visual": "🍐"
+        },
+        {
+          "arabic": "عِنَبٌ",
+          "latin": "'Inab",
+          "meaning": "Anggur",
+          "visual": "🍇"
+        }
+      ],
       "question_bank": [
         {
           "type": "mc",
-          "question": "Pilih jawaban yang paling tepat: مَوْزٌ artinya ...",
-          "answer": "pisang",
+          "question": "Perhatikan gambar. Apa bahasa Arab dari stroberi?",
           "options": [
-            "apel",
-            "pisang",
-            "anggur"
+            "بِطِّيخٌ",
+            "تُفَّاحٌ",
+            "فَرَاوِلَةٌ"
           ],
-          "explanation": "Ingat kembali materi Bab 2 • Kosakata Buah-buahan. Jawaban yang tepat adalah: pisang."
+          "answer": "فَرَاوِلَةٌ",
+          "visual": "🍓",
+          "visual_caption": "",
+          "explanation": "Jawaban yang tepat: فَرَاوِلَةٌ."
         },
         {
           "type": "mc",
-          "question": "Manakah jawaban yang benar untuk soal berikut? مَوْزٌ artinya ...",
-          "answer": "pisang",
+          "question": "Perhatikan gambar. Apa bahasa Arab dari mangga?",
           "options": [
-            "apel",
-            "pisang",
-            "anggur"
+            "بُرْتُقَالٌ",
+            "مَانْجَا",
+            "مَوْزٌ"
           ],
-          "explanation": "Ingat kembali materi Bab 2 • Kosakata Buah-buahan. Jawaban yang tepat adalah: pisang."
+          "answer": "مَانْجَا",
+          "visual": "🥭",
+          "visual_caption": "",
+          "explanation": "Jawaban yang tepat: مَانْجَا."
         },
         {
           "type": "mc",
-          "question": "Manakah jawaban yang benar untuk soal berikut? تُفَّاحٌ artinya ...",
-          "answer": "apel",
+          "question": "Perhatikan gambar. Apa bahasa Arab dari apel?",
           "options": [
-            "apel",
-            "jeruk",
-            "stroberi"
+            "تَمْرٌ",
+            "بِطِّيخٌ",
+            "تُفَّاحٌ"
           ],
-          "explanation": "Ingat kembali materi Bab 2 • Kosakata Buah-buahan. Jawaban yang tepat adalah: apel."
+          "answer": "تُفَّاحٌ",
+          "visual": "🍎",
+          "visual_caption": "",
+          "explanation": "Jawaban yang tepat: تُفَّاحٌ."
         },
         {
           "type": "mc",
-          "question": "Pilih jawaban yang paling tepat: عِنَبٌ artinya ...",
-          "answer": "anggur",
+          "question": "Perhatikan gambar. Apa bahasa Arab dari jeruk?",
           "options": [
-            "anggur",
-            "pisang",
-            "apel"
+            "بُرْتُقَالٌ",
+            "مَوْزٌ",
+            "أَنَانَاسٌ"
           ],
-          "explanation": "Ingat kembali materi Bab 2 • Kosakata Buah-buahan. Jawaban yang tepat adalah: anggur."
-        },
-        {
-          "type": "fill",
-          "question": "Isilah dengan jawaban yang tepat: تُفَّاحٌ artinya ...",
-          "answer": "apel",
-          "explanation": "Jawaban yang tepat: apel. Pelajari kembali bagian Bab 2 • Kosakata Buah-buahan."
-        },
-        {
-          "type": "fill",
-          "question": "Isilah dengan jawaban yang tepat: مَوْزٌ artinya ...",
-          "answer": "pisang",
-          "explanation": "Jawaban yang tepat: pisang. Pelajari kembali bagian Bab 2 • Kosakata Buah-buahan."
+          "answer": "بُرْتُقَالٌ",
+          "visual": "🍊",
+          "visual_caption": "",
+          "explanation": "Jawaban yang tepat: بُرْتُقَالٌ."
         },
         {
           "type": "mc",
-          "question": "Untuk menguji pemahamanmu, تُفَّاحٌ artinya ...",
-          "answer": "apel",
+          "question": "Perhatikan gambar. Apa bahasa Arab dari semangka?",
           "options": [
-            "apel",
-            "jeruk",
-            "stroberi"
+            "تَمْرٌ",
+            "بَابَايَا",
+            "بِطِّيخٌ"
           ],
-          "explanation": "Ingat kembali materi Bab 2 • Kosakata Buah-buahan. Jawaban yang tepat adalah: apel."
-        },
-        {
-          "type": "fill",
-          "question": "Lengkapi jawaban berdasarkan materi: مَوْزٌ artinya ...",
-          "answer": "pisang",
-          "explanation": "Jawaban yang tepat: pisang. Pelajari kembali bagian Bab 2 • Kosakata Buah-buahan."
-        },
-        {
-          "type": "fill",
-          "question": "Lengkapi jawaban berdasarkan materi: عِنَبٌ artinya ...",
-          "answer": "anggur",
-          "explanation": "Jawaban yang tepat: anggur. Pelajari kembali bagian Bab 2 • Kosakata Buah-buahan."
+          "answer": "بِطِّيخٌ",
+          "visual": "🍉",
+          "visual_caption": "",
+          "explanation": "Jawaban yang tepat: بِطِّيخٌ."
         },
         {
           "type": "mc",
-          "question": "Bacalah dengan teliti, lalu jawab: مَوْزٌ artinya ...",
-          "answer": "pisang",
+          "question": "Perhatikan gambar. Apa bahasa Arab dari pisang?",
           "options": [
-            "apel",
-            "pisang",
-            "anggur"
+            "مَوْزٌ",
+            "أَنَانَاسٌ",
+            "أَفُوكَادُو"
           ],
-          "explanation": "Ingat kembali materi Bab 2 • Kosakata Buah-buahan. Jawaban yang tepat adalah: pisang."
-        },
-        {
-          "type": "fill",
-          "question": "Tuliskan jawaban singkat untuk pertanyaan berikut: عِنَبٌ artinya ...",
-          "answer": "anggur",
-          "explanation": "Jawaban yang tepat: anggur. Pelajari kembali bagian Bab 2 • Kosakata Buah-buahan."
-        },
-        {
-          "type": "fill",
-          "question": "Jawablah tanpa melihat catatan: تُفَّاحٌ artinya ...",
-          "answer": "apel",
-          "explanation": "Jawaban yang tepat: apel. Pelajari kembali bagian Bab 2 • Kosakata Buah-buahan."
-        },
-        {
-          "type": "fill",
-          "question": "Tuliskan jawaban singkat untuk pertanyaan berikut: تُفَّاحٌ artinya ...",
-          "answer": "apel",
-          "explanation": "Jawaban yang tepat: apel. Pelajari kembali bagian Bab 2 • Kosakata Buah-buahan."
-        },
-        {
-          "type": "fill",
-          "question": "Tulis istilah atau jawaban yang paling tepat: عِنَبٌ artinya ...",
-          "answer": "anggur",
-          "explanation": "Jawaban yang tepat: anggur. Pelajari kembali bagian Bab 2 • Kosakata Buah-buahan."
+          "answer": "مَوْزٌ",
+          "visual": "🍌",
+          "visual_caption": "",
+          "explanation": "Jawaban yang tepat: مَوْزٌ."
         },
         {
           "type": "mc",
-          "question": "Bacalah dengan teliti, lalu jawab: عِنَبٌ artinya ...",
-          "answer": "anggur",
+          "question": "Perhatikan gambar. Apa bahasa Arab dari kurma?",
           "options": [
-            "anggur",
-            "pisang",
-            "apel"
+            "تَمْرٌ",
+            "بَابَايَا",
+            "جَوَّافَةٌ"
           ],
-          "explanation": "Ingat kembali materi Bab 2 • Kosakata Buah-buahan. Jawaban yang tepat adalah: anggur."
+          "answer": "تَمْرٌ",
+          "visual": "🌴",
+          "visual_caption": "",
+          "explanation": "Jawaban yang tepat: تَمْرٌ."
+        },
+        {
+          "type": "mc",
+          "question": "Perhatikan gambar. Apa bahasa Arab dari nanas?",
+          "options": [
+            "عِنَبٌ",
+            "أَفُوكَادُو",
+            "أَنَانَاسٌ"
+          ],
+          "answer": "أَنَانَاسٌ",
+          "visual": "🍍",
+          "visual_caption": "",
+          "explanation": "Jawaban yang tepat: أَنَانَاسٌ."
+        },
+        {
+          "type": "mc",
+          "question": "Perhatikan gambar. Apa bahasa Arab dari pepaya?",
+          "options": [
+            "جَوَّافَةٌ",
+            "فَرَاوِلَةٌ",
+            "بَابَايَا"
+          ],
+          "answer": "بَابَايَا",
+          "visual": "🍈",
+          "visual_caption": "",
+          "explanation": "Jawaban yang tepat: بَابَايَا."
+        },
+        {
+          "type": "mc",
+          "question": "Perhatikan gambar. Apa bahasa Arab dari alpukat?",
+          "options": [
+            "مَانْجَا",
+            "أَفُوكَادُو",
+            "عِنَبٌ"
+          ],
+          "answer": "أَفُوكَادُو",
+          "visual": "🥑",
+          "visual_caption": "",
+          "explanation": "Jawaban yang tepat: أَفُوكَادُو."
         },
         {
           "type": "fill",
-          "question": "Tulis istilah atau jawaban yang paling tepat: تُفَّاحٌ artinya ...",
-          "answer": "apel",
-          "explanation": "Jawaban yang tepat: apel. Pelajari kembali bagian Bab 2 • Kosakata Buah-buahan."
+          "question": "Tuliskan kosakata bahasa Arab untuk stroberi.",
+          "answer": "فَرَاوِلَةٌ",
+          "accepted_answers": [
+            "فَرَاوِلَةٌ",
+            "Farāwilah",
+            "farāwilah"
+          ],
+          "visual": "🍓",
+          "visual_caption": "",
+          "explanation": "Jawaban yang tepat: فَرَاوِلَةٌ."
         },
         {
           "type": "fill",
-          "question": "Jawablah tanpa melihat catatan: مَوْزٌ artinya ...",
-          "answer": "pisang",
-          "explanation": "Jawaban yang tepat: pisang. Pelajari kembali bagian Bab 2 • Kosakata Buah-buahan."
+          "question": "Tuliskan kosakata bahasa Arab untuk mangga.",
+          "answer": "مَانْجَا",
+          "accepted_answers": [
+            "مَانْجَا",
+            "Mānjā",
+            "mānjā"
+          ],
+          "visual": "🥭",
+          "visual_caption": "",
+          "explanation": "Jawaban yang tepat: مَانْجَا."
         },
         {
-          "type": "mc",
-          "question": "Perhatikan materi pada bab ini. تُفَّاحٌ artinya ...",
-          "answer": "apel",
-          "options": [
-            "apel",
-            "jeruk",
-            "stroberi"
+          "type": "fill",
+          "question": "Tuliskan kosakata bahasa Arab untuk apel.",
+          "answer": "تُفَّاحٌ",
+          "accepted_answers": [
+            "تُفَّاحٌ",
+            "Tuffāḥ",
+            "tuffāḥ"
           ],
-          "explanation": "Ingat kembali materi Bab 2 • Kosakata Buah-buahan. Jawaban yang tepat adalah: apel."
+          "visual": "🍎",
+          "visual_caption": "",
+          "explanation": "Jawaban yang tepat: تُفَّاحٌ."
         },
         {
-          "type": "mc",
-          "question": "Untuk menguji pemahamanmu, عِنَبٌ artinya ...",
-          "answer": "anggur",
-          "options": [
-            "anggur",
-            "pisang",
-            "apel"
+          "type": "fill",
+          "question": "Tuliskan kosakata bahasa Arab untuk jeruk.",
+          "answer": "بُرْتُقَالٌ",
+          "accepted_answers": [
+            "بُرْتُقَالٌ",
+            "Burtuqāl",
+            "burtuqāl"
           ],
-          "explanation": "Ingat kembali materi Bab 2 • Kosakata Buah-buahan. Jawaban yang tepat adalah: anggur."
+          "visual": "🍊",
+          "visual_caption": "",
+          "explanation": "Jawaban yang tepat: بُرْتُقَالٌ."
         },
         {
-          "type": "mc",
-          "question": "Perhatikan materi pada bab ini. مَوْزٌ artinya ...",
-          "answer": "pisang",
-          "options": [
-            "apel",
-            "pisang",
-            "anggur"
+          "type": "fill",
+          "question": "Tuliskan kosakata bahasa Arab untuk semangka.",
+          "answer": "بِطِّيخٌ",
+          "accepted_answers": [
+            "بِطِّيخٌ",
+            "Biṭṭīkh",
+            "biṭṭīkh"
           ],
-          "explanation": "Ingat kembali materi Bab 2 • Kosakata Buah-buahan. Jawaban yang tepat adalah: pisang."
+          "visual": "🍉",
+          "visual_caption": "",
+          "explanation": "Jawaban yang tepat: بِطِّيخٌ."
+        },
+        {
+          "type": "fill",
+          "question": "Tuliskan kosakata bahasa Arab untuk pisang.",
+          "answer": "مَوْزٌ",
+          "accepted_answers": [
+            "مَوْزٌ",
+            "Mauz",
+            "mauz"
+          ],
+          "visual": "🍌",
+          "visual_caption": "",
+          "explanation": "Jawaban yang tepat: مَوْزٌ."
+        },
+        {
+          "type": "fill",
+          "question": "Tuliskan kosakata bahasa Arab untuk kurma.",
+          "answer": "تَمْرٌ",
+          "accepted_answers": [
+            "تَمْرٌ",
+            "Tamr",
+            "tamr"
+          ],
+          "visual": "🌴",
+          "visual_caption": "",
+          "explanation": "Jawaban yang tepat: تَمْرٌ."
+        },
+        {
+          "type": "fill",
+          "question": "Tuliskan kosakata bahasa Arab untuk nanas.",
+          "answer": "أَنَانَاسٌ",
+          "accepted_answers": [
+            "أَنَانَاسٌ",
+            "Anānās",
+            "anānās"
+          ],
+          "visual": "🍍",
+          "visual_caption": "",
+          "explanation": "Jawaban yang tepat: أَنَانَاسٌ."
+        },
+        {
+          "type": "fill",
+          "question": "Tuliskan kosakata bahasa Arab untuk pepaya.",
+          "answer": "بَابَايَا",
+          "accepted_answers": [
+            "بَابَايَا",
+            "Bābāyā",
+            "bābāyā"
+          ],
+          "visual": "🍈",
+          "visual_caption": "",
+          "explanation": "Jawaban yang tepat: بَابَايَا."
+        },
+        {
+          "type": "fill",
+          "question": "Tuliskan kosakata bahasa Arab untuk alpukat.",
+          "answer": "أَفُوكَادُو",
+          "accepted_answers": [
+            "أَفُوكَادُو",
+            "Afūkādū",
+            "afūkādū"
+          ],
+          "visual": "🥑",
+          "visual_caption": "",
+          "explanation": "Jawaban yang tepat: أَفُوكَادُو."
         }
       ]
     },
     {
-      "title": "Bab 3 • Kosakata Warna",
-      "material": "Kosakata warna: أَحْمَرُ (merah), أَزْرَقُ (biru), أَصْفَرُ (kuning), أَخْضَرُ (hijau), أَبْيَضُ (putih), أَسْوَدُ (hitam). Cocokkan kata Arab dengan warna yang tepat.",
-      "example": "أَحْمَرُ = merah. أَخْضَرُ = hijau. أَصْفَرُ = kuning.",
+      "title": "BAB 3 • Kosakata Warna",
+      "material": "Kosakata warna sesuai lagu/gambar yang dikirim: merah, putih, hijau, biru, hitam, kuning, cokelat, merah muda, abu-abu, oranye, dan ungu. أَلْوَانٌ (Alwānun) berarti warna-warna.\n\nDAFTAR KOSAKATA:\n🟥 أَحْمَرُ — Aḥmaru — Merah\n⬜ أَبْيَضُ — Abyaḍu — Putih\n🟩 أَخْضَرُ — Akhdaru — Hijau\n🟦 أَزْرَقُ — Azraqu — Biru\n⬛ أَسْوَدُ — Aswadu — Hitam\n🟨 أَصْفَرُ — Aṣfaru — Kuning\n🟫 أَسْمَرُ — Asmaru — Cokelat\n🩷 وَرْدِيٌّ — Wardiyyun — Merah muda\n🩶 رَمَادِيٌّ — Ramādiyyun — Abu-abu\n🟧 بُرْتُقَالِيٌّ — Burtuqāliyyun — Oranye\n🟪 بَنَفْسَجِيٌّ — Banafsajiyyun — Ungu",
+      "example": "🟥 أَحْمَرُ — Aḥmaru — Merah\n🟩 أَخْضَرُ — Akhdaru — Hijau\n🟦 أَزْرَقُ — Azraqu — Biru",
+      "vocabulary": [
+        {
+          "arabic": "أَحْمَرُ",
+          "latin": "Aḥmaru",
+          "meaning": "Merah",
+          "visual": "🟥"
+        },
+        {
+          "arabic": "أَبْيَضُ",
+          "latin": "Abyaḍu",
+          "meaning": "Putih",
+          "visual": "⬜"
+        },
+        {
+          "arabic": "أَخْضَرُ",
+          "latin": "Akhdaru",
+          "meaning": "Hijau",
+          "visual": "🟩"
+        },
+        {
+          "arabic": "أَزْرَقُ",
+          "latin": "Azraqu",
+          "meaning": "Biru",
+          "visual": "🟦"
+        },
+        {
+          "arabic": "أَسْوَدُ",
+          "latin": "Aswadu",
+          "meaning": "Hitam",
+          "visual": "⬛"
+        },
+        {
+          "arabic": "أَصْفَرُ",
+          "latin": "Aṣfaru",
+          "meaning": "Kuning",
+          "visual": "🟨"
+        },
+        {
+          "arabic": "أَسْمَرُ",
+          "latin": "Asmaru",
+          "meaning": "Cokelat",
+          "visual": "🟫"
+        },
+        {
+          "arabic": "وَرْدِيٌّ",
+          "latin": "Wardiyyun",
+          "meaning": "Merah muda",
+          "visual": "🩷"
+        },
+        {
+          "arabic": "رَمَادِيٌّ",
+          "latin": "Ramādiyyun",
+          "meaning": "Abu-abu",
+          "visual": "🩶"
+        },
+        {
+          "arabic": "بُرْتُقَالِيٌّ",
+          "latin": "Burtuqāliyyun",
+          "meaning": "Oranye",
+          "visual": "🟧"
+        },
+        {
+          "arabic": "بَنَفْسَجِيٌّ",
+          "latin": "Banafsajiyyun",
+          "meaning": "Ungu",
+          "visual": "🟪"
+        }
+      ],
       "question_bank": [
         {
-          "type": "fill",
-          "question": "Isilah dengan jawaban yang tepat: أَخْضَرُ artinya ...",
-          "answer": "hijau",
-          "explanation": "Jawaban yang tepat: hijau. Pelajari kembali bagian Bab 3 • Kosakata Warna."
-        },
-        {
-          "type": "fill",
-          "question": "Isilah dengan jawaban yang tepat: أَصْفَرُ artinya ...",
-          "answer": "kuning",
-          "explanation": "Jawaban yang tepat: kuning. Pelajari kembali bagian Bab 3 • Kosakata Warna."
+          "type": "mc",
+          "question": "Perhatikan gambar. Apa bahasa Arab dari merah?",
+          "options": [
+            "أَسْوَدُ",
+            "أَخْضَرُ",
+            "أَحْمَرُ"
+          ],
+          "answer": "أَحْمَرُ",
+          "visual": "🟥",
+          "visual_caption": "",
+          "explanation": "Jawaban yang tepat: أَحْمَرُ."
         },
         {
           "type": "mc",
-          "question": "Bacalah dengan teliti, lalu jawab: أَحْمَرُ artinya ...",
-          "answer": "merah",
+          "question": "Perhatikan gambar. Apa bahasa Arab dari putih?",
           "options": [
-            "biru",
-            "merah",
-            "hijau"
+            "أَزْرَقُ",
+            "أَبْيَضُ",
+            "أَصْفَرُ"
           ],
-          "explanation": "Ingat kembali materi Bab 3 • Kosakata Warna. Jawaban yang tepat adalah: merah."
+          "answer": "أَبْيَضُ",
+          "visual": "⬜",
+          "visual_caption": "",
+          "explanation": "Jawaban yang tepat: أَبْيَضُ."
         },
         {
           "type": "mc",
-          "question": "Untuk menguji pemahamanmu, أَزْرَقُ artinya ...",
-          "answer": "biru",
+          "question": "Perhatikan gambar. Apa bahasa Arab dari hijau?",
           "options": [
-            "biru",
-            "hijau",
-            "putih"
+            "أَسْمَرُ",
+            "أَسْوَدُ",
+            "أَخْضَرُ"
           ],
-          "explanation": "Ingat kembali materi Bab 3 • Kosakata Warna. Jawaban yang tepat adalah: biru."
+          "answer": "أَخْضَرُ",
+          "visual": "🟩",
+          "visual_caption": "",
+          "explanation": "Jawaban yang tepat: أَخْضَرُ."
         },
         {
           "type": "mc",
-          "question": "Untuk menguji pemahamanmu, أَصْفَرُ artinya ...",
-          "answer": "kuning",
+          "question": "Perhatikan gambar. Apa bahasa Arab dari biru?",
           "options": [
-            "hitam",
-            "kuning",
-            "merah"
+            "أَزْرَقُ",
+            "أَصْفَرُ",
+            "وَرْدِيٌّ"
           ],
-          "explanation": "Ingat kembali materi Bab 3 • Kosakata Warna. Jawaban yang tepat adalah: kuning."
+          "answer": "أَزْرَقُ",
+          "visual": "🟦",
+          "visual_caption": "",
+          "explanation": "Jawaban yang tepat: أَزْرَقُ."
         },
         {
           "type": "mc",
-          "question": "Pilih jawaban yang paling tepat: أَحْمَرُ artinya ...",
-          "answer": "merah",
+          "question": "Perhatikan gambar. Apa bahasa Arab dari hitam?",
           "options": [
-            "biru",
-            "merah",
-            "hijau"
+            "أَسْمَرُ",
+            "رَمَادِيٌّ",
+            "أَسْوَدُ"
           ],
-          "explanation": "Ingat kembali materi Bab 3 • Kosakata Warna. Jawaban yang tepat adalah: merah."
+          "answer": "أَسْوَدُ",
+          "visual": "⬛",
+          "visual_caption": "",
+          "explanation": "Jawaban yang tepat: أَسْوَدُ."
+        },
+        {
+          "type": "mc",
+          "question": "Perhatikan gambar. Apa bahasa Arab dari kuning?",
+          "options": [
+            "أَصْفَرُ",
+            "وَرْدِيٌّ",
+            "بُرْتُقَالِيٌّ"
+          ],
+          "answer": "أَصْفَرُ",
+          "visual": "🟨",
+          "visual_caption": "",
+          "explanation": "Jawaban yang tepat: أَصْفَرُ."
+        },
+        {
+          "type": "mc",
+          "question": "Perhatikan gambar. Apa bahasa Arab dari cokelat?",
+          "options": [
+            "أَسْمَرُ",
+            "رَمَادِيٌّ",
+            "بَنَفْسَجِيٌّ"
+          ],
+          "answer": "أَسْمَرُ",
+          "visual": "🟫",
+          "visual_caption": "",
+          "explanation": "Jawaban yang tepat: أَسْمَرُ."
+        },
+        {
+          "type": "mc",
+          "question": "Perhatikan gambar. Apa bahasa Arab dari merah muda?",
+          "options": [
+            "أَحْمَرُ",
+            "بُرْتُقَالِيٌّ",
+            "وَرْدِيٌّ"
+          ],
+          "answer": "وَرْدِيٌّ",
+          "visual": "🩷",
+          "visual_caption": "",
+          "explanation": "Jawaban yang tepat: وَرْدِيٌّ."
+        },
+        {
+          "type": "mc",
+          "question": "Perhatikan gambar. Apa bahasa Arab dari abu-abu?",
+          "options": [
+            "بَنَفْسَجِيٌّ",
+            "أَبْيَضُ",
+            "رَمَادِيٌّ"
+          ],
+          "answer": "رَمَادِيٌّ",
+          "visual": "🩶",
+          "visual_caption": "",
+          "explanation": "Jawaban yang tepat: رَمَادِيٌّ."
+        },
+        {
+          "type": "mc",
+          "question": "Perhatikan gambar. Apa bahasa Arab dari oranye?",
+          "options": [
+            "أَخْضَرُ",
+            "بُرْتُقَالِيٌّ",
+            "أَحْمَرُ"
+          ],
+          "answer": "بُرْتُقَالِيٌّ",
+          "visual": "🟧",
+          "visual_caption": "",
+          "explanation": "Jawaban yang tepat: بُرْتُقَالِيٌّ."
         },
         {
           "type": "fill",
-          "question": "Tulis istilah atau jawaban yang paling tepat: أَصْفَرُ artinya ...",
-          "answer": "kuning",
-          "explanation": "Jawaban yang tepat: kuning. Pelajari kembali bagian Bab 3 • Kosakata Warna."
-        },
-        {
-          "type": "fill",
-          "question": "Tuliskan jawaban singkat untuk pertanyaan berikut: أَزْرَقُ artinya ...",
-          "answer": "biru",
-          "explanation": "Jawaban yang tepat: biru. Pelajari kembali bagian Bab 3 • Kosakata Warna."
-        },
-        {
-          "type": "fill",
-          "question": "Tulis istilah atau jawaban yang paling tepat: أَخْضَرُ artinya ...",
-          "answer": "hijau",
-          "explanation": "Jawaban yang tepat: hijau. Pelajari kembali bagian Bab 3 • Kosakata Warna."
-        },
-        {
-          "type": "fill",
-          "question": "Jawablah tanpa melihat catatan: أَخْضَرُ artinya ...",
-          "answer": "hijau",
-          "explanation": "Jawaban yang tepat: hijau. Pelajari kembali bagian Bab 3 • Kosakata Warna."
-        },
-        {
-          "type": "mc",
-          "question": "Perhatikan materi pada bab ini. أَصْفَرُ artinya ...",
-          "answer": "kuning",
-          "options": [
-            "hitam",
-            "kuning",
-            "merah"
+          "question": "Tuliskan kosakata bahasa Arab untuk merah.",
+          "answer": "أَحْمَرُ",
+          "accepted_answers": [
+            "أَحْمَرُ",
+            "Aḥmaru",
+            "aḥmaru"
           ],
-          "explanation": "Ingat kembali materi Bab 3 • Kosakata Warna. Jawaban yang tepat adalah: kuning."
-        },
-        {
-          "type": "mc",
-          "question": "Manakah jawaban yang benar untuk soal berikut? أَخْضَرُ artinya ...",
-          "answer": "hijau",
-          "options": [
-            "kuning",
-            "putih",
-            "hijau"
-          ],
-          "explanation": "Ingat kembali materi Bab 3 • Kosakata Warna. Jawaban yang tepat adalah: hijau."
-        },
-        {
-          "type": "mc",
-          "question": "Pilih jawaban yang paling tepat: أَخْضَرُ artinya ...",
-          "answer": "hijau",
-          "options": [
-            "kuning",
-            "putih",
-            "hijau"
-          ],
-          "explanation": "Ingat kembali materi Bab 3 • Kosakata Warna. Jawaban yang tepat adalah: hijau."
-        },
-        {
-          "type": "mc",
-          "question": "Manakah jawaban yang benar untuk soal berikut? أَحْمَرُ artinya ...",
-          "answer": "merah",
-          "options": [
-            "biru",
-            "merah",
-            "hijau"
-          ],
-          "explanation": "Ingat kembali materi Bab 3 • Kosakata Warna. Jawaban yang tepat adalah: merah."
-        },
-        {
-          "type": "mc",
-          "question": "Bacalah dengan teliti, lalu jawab: أَزْرَقُ artinya ...",
-          "answer": "biru",
-          "options": [
-            "biru",
-            "hijau",
-            "putih"
-          ],
-          "explanation": "Ingat kembali materi Bab 3 • Kosakata Warna. Jawaban yang tepat adalah: biru."
+          "visual": "🟥",
+          "visual_caption": "",
+          "explanation": "Jawaban yang tepat: أَحْمَرُ."
         },
         {
           "type": "fill",
-          "question": "Lengkapi jawaban berdasarkan materi: أَزْرَقُ artinya ...",
-          "answer": "biru",
-          "explanation": "Jawaban yang tepat: biru. Pelajari kembali bagian Bab 3 • Kosakata Warna."
-        },
-        {
-          "type": "fill",
-          "question": "Tuliskan jawaban singkat untuk pertanyaan berikut: أَصْفَرُ artinya ...",
-          "answer": "kuning",
-          "explanation": "Jawaban yang tepat: kuning. Pelajari kembali bagian Bab 3 • Kosakata Warna."
-        },
-        {
-          "type": "fill",
-          "question": "Jawablah tanpa melihat catatan: أَحْمَرُ artinya ...",
-          "answer": "merah",
-          "explanation": "Jawaban yang tepat: merah. Pelajari kembali bagian Bab 3 • Kosakata Warna."
-        },
-        {
-          "type": "fill",
-          "question": "Lengkapi jawaban berdasarkan materi: أَحْمَرُ artinya ...",
-          "answer": "merah",
-          "explanation": "Jawaban yang tepat: merah. Pelajari kembali bagian Bab 3 • Kosakata Warna."
-        },
-        {
-          "type": "mc",
-          "question": "Perhatikan materi pada bab ini. أَخْضَرُ artinya ...",
-          "answer": "hijau",
-          "options": [
-            "kuning",
-            "putih",
-            "hijau"
+          "question": "Tuliskan kosakata bahasa Arab untuk putih.",
+          "answer": "أَبْيَضُ",
+          "accepted_answers": [
+            "أَبْيَضُ",
+            "Abyaḍu",
+            "abyaḍu"
           ],
-          "explanation": "Ingat kembali materi Bab 3 • Kosakata Warna. Jawaban yang tepat adalah: hijau."
+          "visual": "⬜",
+          "visual_caption": "",
+          "explanation": "Jawaban yang tepat: أَبْيَضُ."
+        },
+        {
+          "type": "fill",
+          "question": "Tuliskan kosakata bahasa Arab untuk hijau.",
+          "answer": "أَخْضَرُ",
+          "accepted_answers": [
+            "أَخْضَرُ",
+            "Akhdaru",
+            "akhdaru"
+          ],
+          "visual": "🟩",
+          "visual_caption": "",
+          "explanation": "Jawaban yang tepat: أَخْضَرُ."
+        },
+        {
+          "type": "fill",
+          "question": "Tuliskan kosakata bahasa Arab untuk biru.",
+          "answer": "أَزْرَقُ",
+          "accepted_answers": [
+            "أَزْرَقُ",
+            "Azraqu",
+            "azraqu"
+          ],
+          "visual": "🟦",
+          "visual_caption": "",
+          "explanation": "Jawaban yang tepat: أَزْرَقُ."
+        },
+        {
+          "type": "fill",
+          "question": "Tuliskan kosakata bahasa Arab untuk hitam.",
+          "answer": "أَسْوَدُ",
+          "accepted_answers": [
+            "أَسْوَدُ",
+            "Aswadu",
+            "aswadu"
+          ],
+          "visual": "⬛",
+          "visual_caption": "",
+          "explanation": "Jawaban yang tepat: أَسْوَدُ."
+        },
+        {
+          "type": "fill",
+          "question": "Tuliskan kosakata bahasa Arab untuk kuning.",
+          "answer": "أَصْفَرُ",
+          "accepted_answers": [
+            "أَصْفَرُ",
+            "Aṣfaru",
+            "aṣfaru"
+          ],
+          "visual": "🟨",
+          "visual_caption": "",
+          "explanation": "Jawaban yang tepat: أَصْفَرُ."
+        },
+        {
+          "type": "fill",
+          "question": "Tuliskan kosakata bahasa Arab untuk cokelat.",
+          "answer": "أَسْمَرُ",
+          "accepted_answers": [
+            "أَسْمَرُ",
+            "Asmaru",
+            "asmaru"
+          ],
+          "visual": "🟫",
+          "visual_caption": "",
+          "explanation": "Jawaban yang tepat: أَسْمَرُ."
+        },
+        {
+          "type": "fill",
+          "question": "Tuliskan kosakata bahasa Arab untuk merah muda.",
+          "answer": "وَرْدِيٌّ",
+          "accepted_answers": [
+            "وَرْدِيٌّ",
+            "Wardiyyun",
+            "wardiyyun"
+          ],
+          "visual": "🩷",
+          "visual_caption": "",
+          "explanation": "Jawaban yang tepat: وَرْدِيٌّ."
+        },
+        {
+          "type": "fill",
+          "question": "Tuliskan kosakata bahasa Arab untuk abu-abu.",
+          "answer": "رَمَادِيٌّ",
+          "accepted_answers": [
+            "رَمَادِيٌّ",
+            "Ramādiyyun",
+            "ramādiyyun"
+          ],
+          "visual": "🩶",
+          "visual_caption": "",
+          "explanation": "Jawaban yang tepat: رَمَادِيٌّ."
+        },
+        {
+          "type": "fill",
+          "question": "Tuliskan kosakata bahasa Arab untuk oranye.",
+          "answer": "بُرْتُقَالِيٌّ",
+          "accepted_answers": [
+            "بُرْتُقَالِيٌّ",
+            "Burtuqāliyyun",
+            "burtuqāliyyun"
+          ],
+          "visual": "🟧",
+          "visual_caption": "",
+          "explanation": "Jawaban yang tepat: بُرْتُقَالِيٌّ."
         }
       ]
     }
   ],
   "semester_exam": [
     {
-      "type": "mc",
-      "question": "Untuk menguji pemahamanmu, السِّبَاحَةُ artinya ...",
-      "answer": "berenang",
-      "options": [
-        "menulis",
-        "olahraga",
-        "berenang"
-      ],
-      "explanation": "Ingat kembali materi Bab I • Kosakata Hobiku. Jawaban yang tepat adalah: berenang.",
-      "chapter": "Bab I • Kosakata Hobiku"
-    },
-    {
       "type": "fill",
-      "question": "Isilah dengan jawaban yang tepat: مَوْزٌ artinya ...",
-      "answer": "pisang",
-      "options": null,
-      "explanation": "Jawaban yang tepat: pisang. Pelajari kembali bagian Bab 2 • Kosakata Buah-buahan.",
-      "chapter": "Bab 2 • Kosakata Buah-buahan"
+      "question": "Tuliskan kosakata bahasa Arab untuk stroberi.",
+      "answer": "فَرَاوِلَةٌ",
+      "accepted_answers": [
+        "فَرَاوِلَةٌ",
+        "Farāwilah",
+        "farāwilah"
+      ],
+      "visual": "🍓",
+      "visual_caption": "",
+      "explanation": "Jawaban yang tepat: فَرَاوِلَةٌ.",
+      "chapter": "BAB 2 • Kosakata Buah-buahan"
     },
     {
       "type": "mc",
-      "question": "Perhatikan materi pada bab ini. أَصْفَرُ artinya ...",
-      "answer": "kuning",
+      "question": "Perhatikan gambar. Apa bahasa Arab dari apel?",
       "options": [
-        "hitam",
-        "kuning",
-        "merah"
+        "تَمْرٌ",
+        "بِطِّيخٌ",
+        "تُفَّاحٌ"
       ],
-      "explanation": "Ingat kembali materi Bab 3 • Kosakata Warna. Jawaban yang tepat adalah: kuning.",
-      "chapter": "Bab 3 • Kosakata Warna"
+      "answer": "تُفَّاحٌ",
+      "visual": "🍎",
+      "visual_caption": "",
+      "explanation": "Jawaban yang tepat: تُفَّاحٌ.",
+      "chapter": "BAB 2 • Kosakata Buah-buahan"
+    },
+    {
+      "type": "fill",
+      "question": "Tuliskan kosakata bahasa Arab untuk mangga.",
+      "answer": "مَانْجَا",
+      "accepted_answers": [
+        "مَانْجَا",
+        "Mānjā",
+        "mānjā"
+      ],
+      "visual": "🥭",
+      "visual_caption": "",
+      "explanation": "Jawaban yang tepat: مَانْجَا.",
+      "chapter": "BAB 2 • Kosakata Buah-buahan"
     },
     {
       "type": "mc",
-      "question": "Untuk menguji pemahamanmu, أَزْرَقُ artinya ...",
-      "answer": "biru",
+      "question": "Perhatikan gambar. Apa bahasa Arab dari putih?",
       "options": [
-        "biru",
-        "hijau",
-        "putih"
+        "أَزْرَقُ",
+        "أَبْيَضُ",
+        "أَصْفَرُ"
       ],
-      "explanation": "Ingat kembali materi Bab 3 • Kosakata Warna. Jawaban yang tepat adalah: biru.",
-      "chapter": "Bab 3 • Kosakata Warna"
+      "answer": "أَبْيَضُ",
+      "visual": "⬜",
+      "visual_caption": "",
+      "explanation": "Jawaban yang tepat: أَبْيَضُ.",
+      "chapter": "BAB 3 • Kosakata Warna"
     },
     {
       "type": "mc",
-      "question": "Untuk menguji pemahamanmu, تُفَّاحٌ artinya ...",
-      "answer": "apel",
+      "question": "Perhatikan gambar. Apa bahasa Arab dari merah muda?",
       "options": [
-        "apel",
-        "jeruk",
-        "stroberi"
+        "أَحْمَرُ",
+        "بُرْتُقَالِيٌّ",
+        "وَرْدِيٌّ"
       ],
-      "explanation": "Ingat kembali materi Bab 2 • Kosakata Buah-buahan. Jawaban yang tepat adalah: apel.",
-      "chapter": "Bab 2 • Kosakata Buah-buahan"
-    },
-    {
-      "type": "fill",
-      "question": "Lengkapi jawaban berdasarkan materi: مَوْزٌ artinya ...",
-      "answer": "pisang",
-      "options": null,
-      "explanation": "Jawaban yang tepat: pisang. Pelajari kembali bagian Bab 2 • Kosakata Buah-buahan.",
-      "chapter": "Bab 2 • Kosakata Buah-buahan"
+      "answer": "وَرْدِيٌّ",
+      "visual": "🩷",
+      "visual_caption": "",
+      "explanation": "Jawaban yang tepat: وَرْدِيٌّ.",
+      "chapter": "BAB 3 • Kosakata Warna"
     },
     {
       "type": "mc",
-      "question": "Pilih jawaban yang paling tepat: مَوْزٌ artinya ...",
-      "answer": "pisang",
+      "question": "Perhatikan gambar. Apa bahasa Arab dari mangga?",
       "options": [
-        "apel",
-        "pisang",
-        "anggur"
+        "بُرْتُقَالٌ",
+        "مَانْجَا",
+        "مَوْزٌ"
       ],
-      "explanation": "Ingat kembali materi Bab 2 • Kosakata Buah-buahan. Jawaban yang tepat adalah: pisang.",
-      "chapter": "Bab 2 • Kosakata Buah-buahan"
+      "answer": "مَانْجَا",
+      "visual": "🥭",
+      "visual_caption": "",
+      "explanation": "Jawaban yang tepat: مَانْجَا.",
+      "chapter": "BAB 2 • Kosakata Buah-buahan"
+    },
+    {
+      "type": "fill",
+      "question": "Tuliskan kosakata bahasa Arab untuk biru.",
+      "answer": "أَزْرَقُ",
+      "accepted_answers": [
+        "أَزْرَقُ",
+        "Azraqu",
+        "azraqu"
+      ],
+      "visual": "🟦",
+      "visual_caption": "",
+      "explanation": "Jawaban yang tepat: أَزْرَقُ.",
+      "chapter": "BAB 3 • Kosakata Warna"
+    },
+    {
+      "type": "fill",
+      "question": "Tuliskan kosakata bahasa Arab untuk hijau.",
+      "answer": "أَخْضَرُ",
+      "accepted_answers": [
+        "أَخْضَرُ",
+        "Akhdaru",
+        "akhdaru"
+      ],
+      "visual": "🟩",
+      "visual_caption": "",
+      "explanation": "Jawaban yang tepat: أَخْضَرُ.",
+      "chapter": "BAB 3 • Kosakata Warna"
+    },
+    {
+      "type": "fill",
+      "question": "Tuliskan kosakata bahasa Arab untuk merah.",
+      "answer": "أَحْمَرُ",
+      "accepted_answers": [
+        "أَحْمَرُ",
+        "Aḥmaru",
+        "aḥmaru"
+      ],
+      "visual": "🟥",
+      "visual_caption": "",
+      "explanation": "Jawaban yang tepat: أَحْمَرُ.",
+      "chapter": "BAB 3 • Kosakata Warna"
+    },
+    {
+      "type": "fill",
+      "question": "Tuliskan kosakata bahasa Arab untuk memotret.",
+      "answer": "التَّصْوِيرُ",
+      "accepted_answers": [
+        "التَّصْوِيرُ",
+        "At-taṣwīru",
+        "at-taṣwīru"
+      ],
+      "visual": "📷",
+      "visual_caption": "",
+      "explanation": "Jawaban yang tepat: التَّصْوِيرُ.",
+      "chapter": "BAB 1 • Kosakata Hobiku"
     },
     {
       "type": "mc",
-      "question": "Bacalah dengan teliti, lalu jawab: الرَّسْمُ artinya ...",
-      "answer": "menggambar",
+      "question": "Perhatikan gambar. Apa bahasa Arab dari kurma?",
       "options": [
-        "membaca",
-        "menggambar",
-        "berenang"
+        "تَمْرٌ",
+        "بَابَايَا",
+        "جَوَّافَةٌ"
       ],
-      "explanation": "Ingat kembali materi Bab I • Kosakata Hobiku. Jawaban yang tepat adalah: menggambar.",
-      "chapter": "Bab I • Kosakata Hobiku"
+      "answer": "تَمْرٌ",
+      "visual": "🌴",
+      "visual_caption": "",
+      "explanation": "Jawaban yang tepat: تَمْرٌ.",
+      "chapter": "BAB 2 • Kosakata Buah-buahan"
     },
     {
       "type": "fill",
-      "question": "Tulis istilah atau jawaban yang paling tepat: القِرَاءَةُ artinya ...",
-      "answer": "membaca",
-      "options": null,
-      "explanation": "Jawaban yang tepat: membaca. Pelajari kembali bagian Bab I • Kosakata Hobiku.",
-      "chapter": "Bab I • Kosakata Hobiku"
+      "question": "Tuliskan kosakata bahasa Arab untuk pisang.",
+      "answer": "مَوْزٌ",
+      "accepted_answers": [
+        "مَوْزٌ",
+        "Mauz",
+        "mauz"
+      ],
+      "visual": "🍌",
+      "visual_caption": "",
+      "explanation": "Jawaban yang tepat: مَوْزٌ.",
+      "chapter": "BAB 2 • Kosakata Buah-buahan"
+    },
+    {
+      "type": "fill",
+      "question": "Tuliskan kosakata bahasa Arab untuk kurma.",
+      "answer": "تَمْرٌ",
+      "accepted_answers": [
+        "تَمْرٌ",
+        "Tamr",
+        "tamr"
+      ],
+      "visual": "🌴",
+      "visual_caption": "",
+      "explanation": "Jawaban yang tepat: تَمْرٌ.",
+      "chapter": "BAB 2 • Kosakata Buah-buahan"
+    },
+    {
+      "type": "fill",
+      "question": "Tuliskan kosakata bahasa Arab untuk menari.",
+      "answer": "الرَّقْصُ",
+      "accepted_answers": [
+        "الرَّقْصُ",
+        "Ar-raqṣu",
+        "ar-raqṣu"
+      ],
+      "visual": "💃",
+      "visual_caption": "",
+      "explanation": "Jawaban yang tepat: الرَّقْصُ.",
+      "chapter": "BAB 1 • Kosakata Hobiku"
     },
     {
       "type": "mc",
-      "question": "Pilih jawaban yang paling tepat: القِرَاءَةُ artinya ...",
-      "answer": "membaca",
+      "question": "Perhatikan gambar. Apa bahasa Arab dari hitam?",
       "options": [
-        "membaca",
-        "menggambar",
-        "berlari"
+        "أَسْمَرُ",
+        "رَمَادِيٌّ",
+        "أَسْوَدُ"
       ],
-      "explanation": "Ingat kembali materi Bab I • Kosakata Hobiku. Jawaban yang tepat adalah: membaca.",
-      "chapter": "Bab I • Kosakata Hobiku"
+      "answer": "أَسْوَدُ",
+      "visual": "⬛",
+      "visual_caption": "",
+      "explanation": "Jawaban yang tepat: أَسْوَدُ.",
+      "chapter": "BAB 3 • Kosakata Warna"
     },
     {
       "type": "mc",
-      "question": "Manakah jawaban yang benar untuk soal berikut? تُفَّاحٌ artinya ...",
-      "answer": "apel",
+      "question": "Perhatikan gambar. Apa bahasa Arab dari bernyanyi?",
       "options": [
-        "apel",
-        "jeruk",
-        "stroberi"
+        "كُرَةُ الْقَدَمِ",
+        "التَّصْوِيرُ",
+        "الْغِنَاءُ"
       ],
-      "explanation": "Ingat kembali materi Bab 2 • Kosakata Buah-buahan. Jawaban yang tepat adalah: apel.",
-      "chapter": "Bab 2 • Kosakata Buah-buahan"
+      "answer": "الْغِنَاءُ",
+      "visual": "🎤",
+      "visual_caption": "",
+      "explanation": "Jawaban yang tepat: الْغِنَاءُ.",
+      "chapter": "BAB 1 • Kosakata Hobiku"
+    },
+    {
+      "type": "fill",
+      "question": "Tuliskan kosakata bahasa Arab untuk berenang.",
+      "answer": "سِبَاحَةٌ",
+      "accepted_answers": [
+        "سِبَاحَةٌ",
+        "Sibāḥah",
+        "sibāḥah"
+      ],
+      "visual": "🏊",
+      "visual_caption": "",
+      "explanation": "Jawaban yang tepat: سِبَاحَةٌ.",
+      "chapter": "BAB 1 • Kosakata Hobiku"
+    },
+    {
+      "type": "fill",
+      "question": "Tuliskan kosakata bahasa Arab untuk hitam.",
+      "answer": "أَسْوَدُ",
+      "accepted_answers": [
+        "أَسْوَدُ",
+        "Aswadu",
+        "aswadu"
+      ],
+      "visual": "⬛",
+      "visual_caption": "",
+      "explanation": "Jawaban yang tepat: أَسْوَدُ.",
+      "chapter": "BAB 3 • Kosakata Warna"
     },
     {
       "type": "mc",
-      "question": "Untuk menguji pemahamanmu, أَصْفَرُ artinya ...",
-      "answer": "kuning",
+      "question": "Perhatikan gambar. Apa bahasa Arab dari bulu tangkis?",
       "options": [
-        "hitam",
-        "kuning",
-        "merah"
+        "الرَّسْمُ",
+        "كُرَةُ الرِّيشَةِ",
+        "قِرَاءَةٌ"
       ],
-      "explanation": "Ingat kembali materi Bab 3 • Kosakata Warna. Jawaban yang tepat adalah: kuning.",
-      "chapter": "Bab 3 • Kosakata Warna"
-    },
-    {
-      "type": "fill",
-      "question": "Tulis istilah atau jawaban yang paling tepat: أَصْفَرُ artinya ...",
-      "answer": "kuning",
-      "options": null,
-      "explanation": "Jawaban yang tepat: kuning. Pelajari kembali bagian Bab 3 • Kosakata Warna.",
-      "chapter": "Bab 3 • Kosakata Warna"
+      "answer": "كُرَةُ الرِّيشَةِ",
+      "visual": "🏸",
+      "visual_caption": "",
+      "explanation": "Jawaban yang tepat: كُرَةُ الرِّيشَةِ.",
+      "chapter": "BAB 1 • Kosakata Hobiku"
     },
     {
       "type": "mc",
-      "question": "Pilih jawaban yang paling tepat: عِنَبٌ artinya ...",
-      "answer": "anggur",
+      "question": "Perhatikan gambar. Apa bahasa Arab dari pisang?",
       "options": [
-        "anggur",
-        "pisang",
-        "apel"
+        "مَوْزٌ",
+        "أَنَانَاسٌ",
+        "أَفُوكَادُو"
       ],
-      "explanation": "Ingat kembali materi Bab 2 • Kosakata Buah-buahan. Jawaban yang tepat adalah: anggur.",
-      "chapter": "Bab 2 • Kosakata Buah-buahan"
-    },
-    {
-      "type": "fill",
-      "question": "Isilah dengan jawaban yang tepat: أَخْضَرُ artinya ...",
-      "answer": "hijau",
-      "options": null,
-      "explanation": "Jawaban yang tepat: hijau. Pelajari kembali bagian Bab 3 • Kosakata Warna.",
-      "chapter": "Bab 3 • Kosakata Warna"
-    },
-    {
-      "type": "fill",
-      "question": "Jawablah tanpa melihat catatan: الرَّسْمُ artinya ...",
-      "answer": "menggambar",
-      "options": null,
-      "explanation": "Jawaban yang tepat: menggambar. Pelajari kembali bagian Bab I • Kosakata Hobiku.",
-      "chapter": "Bab I • Kosakata Hobiku"
+      "answer": "مَوْزٌ",
+      "visual": "🍌",
+      "visual_caption": "",
+      "explanation": "Jawaban yang tepat: مَوْزٌ.",
+      "chapter": "BAB 2 • Kosakata Buah-buahan"
     },
     {
       "type": "mc",
-      "question": "Bacalah dengan teliti, lalu jawab: أَحْمَرُ artinya ...",
-      "answer": "merah",
+      "question": "Perhatikan gambar. Apa bahasa Arab dari merah?",
       "options": [
-        "biru",
-        "merah",
-        "hijau"
+        "أَسْوَدُ",
+        "أَخْضَرُ",
+        "أَحْمَرُ"
       ],
-      "explanation": "Ingat kembali materi Bab 3 • Kosakata Warna. Jawaban yang tepat adalah: merah.",
-      "chapter": "Bab 3 • Kosakata Warna"
-    },
-    {
-      "type": "fill",
-      "question": "Tuliskan jawaban singkat untuk pertanyaan berikut: أَزْرَقُ artinya ...",
-      "answer": "biru",
-      "options": null,
-      "explanation": "Jawaban yang tepat: biru. Pelajari kembali bagian Bab 3 • Kosakata Warna.",
-      "chapter": "Bab 3 • Kosakata Warna"
-    },
-    {
-      "type": "fill",
-      "question": "Lengkapi jawaban berdasarkan materi: عِنَبٌ artinya ...",
-      "answer": "anggur",
-      "options": null,
-      "explanation": "Jawaban yang tepat: anggur. Pelajari kembali bagian Bab 2 • Kosakata Buah-buahan.",
-      "chapter": "Bab 2 • Kosakata Buah-buahan"
+      "answer": "أَحْمَرُ",
+      "visual": "🟥",
+      "visual_caption": "",
+      "explanation": "Jawaban yang tepat: أَحْمَرُ.",
+      "chapter": "BAB 3 • Kosakata Warna"
     },
     {
       "type": "mc",
-      "question": "Perhatikan materi pada bab ini. الرَّسْمُ artinya ...",
-      "answer": "menggambar",
+      "question": "Perhatikan gambar. Apa bahasa Arab dari memotret?",
       "options": [
-        "membaca",
-        "menggambar",
-        "berenang"
+        "هَوَايَتِي",
+        "سِبَاحَةٌ",
+        "التَّصْوِيرُ"
       ],
-      "explanation": "Ingat kembali materi Bab I • Kosakata Hobiku. Jawaban yang tepat adalah: menggambar.",
-      "chapter": "Bab I • Kosakata Hobiku"
-    },
-    {
-      "type": "fill",
-      "question": "Isilah dengan jawaban yang tepat: السِّبَاحَةُ artinya ...",
-      "answer": "berenang",
-      "options": null,
-      "explanation": "Jawaban yang tepat: berenang. Pelajari kembali bagian Bab I • Kosakata Hobiku.",
-      "chapter": "Bab I • Kosakata Hobiku"
-    },
-    {
-      "type": "fill",
-      "question": "Isilah dengan jawaban yang tepat: تُفَّاحٌ artinya ...",
-      "answer": "apel",
-      "options": null,
-      "explanation": "Jawaban yang tepat: apel. Pelajari kembali bagian Bab 2 • Kosakata Buah-buahan.",
-      "chapter": "Bab 2 • Kosakata Buah-buahan"
+      "answer": "التَّصْوِيرُ",
+      "visual": "📷",
+      "visual_caption": "",
+      "explanation": "Jawaban yang tepat: التَّصْوِيرُ.",
+      "chapter": "BAB 1 • Kosakata Hobiku"
     },
     {
       "type": "mc",
-      "question": "Pilih jawaban yang paling tepat: أَحْمَرُ artinya ...",
-      "answer": "merah",
+      "question": "Perhatikan gambar. Apa bahasa Arab dari oranye?",
       "options": [
-        "biru",
-        "merah",
-        "hijau"
+        "أَخْضَرُ",
+        "بُرْتُقَالِيٌّ",
+        "أَحْمَرُ"
       ],
-      "explanation": "Ingat kembali materi Bab 3 • Kosakata Warna. Jawaban yang tepat adalah: merah.",
-      "chapter": "Bab 3 • Kosakata Warna"
+      "answer": "بُرْتُقَالِيٌّ",
+      "visual": "🟧",
+      "visual_caption": "",
+      "explanation": "Jawaban yang tepat: بُرْتُقَالِيٌّ.",
+      "chapter": "BAB 3 • Kosakata Warna"
+    },
+    {
+      "type": "fill",
+      "question": "Tuliskan kosakata bahasa Arab untuk bernyanyi.",
+      "answer": "الْغِنَاءُ",
+      "accepted_answers": [
+        "الْغِنَاءُ",
+        "Al-ghinā'u",
+        "al-ghinā'u"
+      ],
+      "visual": "🎤",
+      "visual_caption": "",
+      "explanation": "Jawaban yang tepat: الْغِنَاءُ.",
+      "chapter": "BAB 1 • Kosakata Hobiku"
     },
     {
       "type": "mc",
-      "question": "Perhatikan materi pada bab ini. السِّبَاحَةُ artinya ...",
-      "answer": "berenang",
+      "question": "Perhatikan gambar. Apa bahasa Arab dari nanas?",
       "options": [
-        "menulis",
-        "olahraga",
-        "berenang"
+        "عِنَبٌ",
+        "أَفُوكَادُو",
+        "أَنَانَاسٌ"
       ],
-      "explanation": "Ingat kembali materi Bab I • Kosakata Hobiku. Jawaban yang tepat adalah: berenang.",
-      "chapter": "Bab I • Kosakata Hobiku"
+      "answer": "أَنَانَاسٌ",
+      "visual": "🍍",
+      "visual_caption": "",
+      "explanation": "Jawaban yang tepat: أَنَانَاسٌ.",
+      "chapter": "BAB 2 • Kosakata Buah-buahan"
     },
     {
       "type": "fill",
-      "question": "Tuliskan jawaban singkat untuk pertanyaan berikut: عِنَبٌ artinya ...",
-      "answer": "anggur",
-      "options": null,
-      "explanation": "Jawaban yang tepat: anggur. Pelajari kembali bagian Bab 2 • Kosakata Buah-buahan.",
-      "chapter": "Bab 2 • Kosakata Buah-buahan"
-    },
-    {
-      "type": "fill",
-      "question": "Isilah dengan jawaban yang tepat: الرَّسْمُ artinya ...",
-      "answer": "menggambar",
-      "options": null,
-      "explanation": "Jawaban yang tepat: menggambar. Pelajari kembali bagian Bab I • Kosakata Hobiku.",
-      "chapter": "Bab I • Kosakata Hobiku"
-    },
-    {
-      "type": "fill",
-      "question": "Tuliskan jawaban singkat untuk pertanyaan berikut: القِرَاءَةُ artinya ...",
-      "answer": "membaca",
-      "options": null,
-      "explanation": "Jawaban yang tepat: membaca. Pelajari kembali bagian Bab I • Kosakata Hobiku.",
-      "chapter": "Bab I • Kosakata Hobiku"
-    },
-    {
-      "type": "fill",
-      "question": "Tulis istilah atau jawaban yang paling tepat: أَخْضَرُ artinya ...",
-      "answer": "hijau",
-      "options": null,
-      "explanation": "Jawaban yang tepat: hijau. Pelajari kembali bagian Bab 3 • Kosakata Warna.",
-      "chapter": "Bab 3 • Kosakata Warna"
+      "question": "Tuliskan kosakata bahasa Arab untuk apel.",
+      "answer": "تُفَّاحٌ",
+      "accepted_answers": [
+        "تُفَّاحٌ",
+        "Tuffāḥ",
+        "tuffāḥ"
+      ],
+      "visual": "🍎",
+      "visual_caption": "",
+      "explanation": "Jawaban yang tepat: تُفَّاحٌ.",
+      "chapter": "BAB 2 • Kosakata Buah-buahan"
     },
     {
       "type": "mc",
-      "question": "Manakah jawaban yang benar untuk soal berikut? مَوْزٌ artinya ...",
-      "answer": "pisang",
+      "question": "Perhatikan gambar. Apa bahasa Arab dari sepak bola?",
       "options": [
-        "apel",
-        "pisang",
-        "anggur"
+        "كُرَةُ الْقَدَمِ",
+        "التَّصْوِيرُ",
+        "هَوَايَتِي"
       ],
-      "explanation": "Ingat kembali materi Bab 2 • Kosakata Buah-buahan. Jawaban yang tepat adalah: pisang.",
-      "chapter": "Bab 2 • Kosakata Buah-buahan"
+      "answer": "كُرَةُ الْقَدَمِ",
+      "visual": "⚽",
+      "visual_caption": "",
+      "explanation": "Jawaban yang tepat: كُرَةُ الْقَدَمِ.",
+      "chapter": "BAB 1 • Kosakata Hobiku"
     },
     {
       "type": "fill",
-      "question": "Isilah dengan jawaban yang tepat: أَصْفَرُ artinya ...",
-      "answer": "kuning",
-      "options": null,
-      "explanation": "Jawaban yang tepat: kuning. Pelajari kembali bagian Bab 3 • Kosakata Warna.",
-      "chapter": "Bab 3 • Kosakata Warna"
+      "question": "Tuliskan kosakata bahasa Arab untuk sepak bola.",
+      "answer": "كُرَةُ الْقَدَمِ",
+      "accepted_answers": [
+        "كُرَةُ الْقَدَمِ",
+        "Kuratul-qadami",
+        "kuratul-qadami"
+      ],
+      "visual": "⚽",
+      "visual_caption": "",
+      "explanation": "Jawaban yang tepat: كُرَةُ الْقَدَمِ.",
+      "chapter": "BAB 1 • Kosakata Hobiku"
+    },
+    {
+      "type": "mc",
+      "question": "Perhatikan gambar. Apa bahasa Arab dari menari?",
+      "options": [
+        "قِرَاءَةٌ",
+        "كُرَةُ الرِّيشَةِ",
+        "الرَّقْصُ"
+      ],
+      "answer": "الرَّقْصُ",
+      "visual": "💃",
+      "visual_caption": "",
+      "explanation": "Jawaban yang tepat: الرَّقْصُ.",
+      "chapter": "BAB 1 • Kosakata Hobiku"
+    },
+    {
+      "type": "fill",
+      "question": "Tuliskan kosakata bahasa Arab untuk cokelat.",
+      "answer": "أَسْمَرُ",
+      "accepted_answers": [
+        "أَسْمَرُ",
+        "Asmaru",
+        "asmaru"
+      ],
+      "visual": "🟫",
+      "visual_caption": "",
+      "explanation": "Jawaban yang tepat: أَسْمَرُ.",
+      "chapter": "BAB 3 • Kosakata Warna"
     }
   ]
 }
